@@ -76,6 +76,7 @@ Linija kandidata (Candidate lines), Dvostruki par (Double pairs) i Više linija 
 ## [Napredne tehnike](advanced.md)
 
 Ogoljeni par (Naked Pair), Ogoljena trojka (Naked Triple) i Ogoljena četvorka (Naked Quad)
+
 Skriveni par (Hidden Pair), Skrivena trojka (Hidden Triple) i Skrivena četvorka (Hidden Quad)
 
 ## Tehnike pogađanja
