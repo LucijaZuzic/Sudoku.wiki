@@ -1,3 +1,12 @@
+# Model procesa razvoja programskog proizvoda - SCRUM/Kanban
+
+ | Scrum | Kanban |
+ |---|---|
+| Kraće iteracije | Vizualizacija na GitHub-u (stupci To do, Doing, Done) |
+| Planiranje na zahtjev i prioriteti zadataka (issues unutar milestones) | Ograničenje na Work in Progress (WIP) |
+| Scrum Master (voditelj projekta) dodjeljuje zadatke | Dodatna faza (Code Review za pull request) |
+| Kratki sastanci i retrospektive (tjedno ili češće) | Točka predaje ili isporuke (due by, deliverables) |
+
 # Specifičnosti
 
 - Napomena: Faze testiranja i dokumentiranja vršit će se za svaki milestone i deliverable pa nisu zasebno definirane na PERT i WEB prikazu
@@ -83,15 +92,6 @@ D - Trajanje u radnim danima, PAD - Početno apsolutno vrijeme (dan), ZAD - Zavr
 
 ![PERT_osobe](images/PERT_osobe.png)
 
-# Model procesa razvoja programskog proizvoda - SCRUM/Kanban
-
- | Scrum | Kanban |
- |---|---|
-| Kraće iteracije | Vizualizacija na GitHub-u (stupci To do, Doing, Done) |
-| Planiranje na zahtjev i prioriteti zadataka (issues unutar milestones) | Ograničenje na Work in Progress (WIP) |
-| Scrum Master (voditelj projekta) dodjeljuje zadatke | Dodatna faza (Code Review za pull request) |
-| Kratki sastanci i retrospektive (tjedno ili češće) | Točka predaje ili isporuke (due by, deliverables) |
-
 # Optimistična, pesimistična i realistična predviđanja trajanja zadataka te izračun varijance i rizika
 
 | I | Opis zadatka | O | R | P | Dur. | Risk | Var. |
@@ -123,7 +123,7 @@ Oznaka zadatka, O - Optimistično trajanje u radnim satima, R - Realistično tra
 
 P- Pesimistično trajanje u radnim satima, Dur. - Trajanje u radnim satima, Risk - Rizik, Var. - Varijanca
 
-Procjena trajanja pomoću tri točke
+# Procjena trajanja pomoću tri točke
 | Pouzdanost |  Minimalno trajanje |  Maksimalno trajanje |
 |---|---|---|  
 | 1 Sigma - 68\% |  162.00 |  210.00 |  
