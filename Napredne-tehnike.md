@@ -1,5 +1,4 @@
-# Napredne tehnike
-## Ogoljeni par (Naked Pair) 
+# Ogoljeni par (Naked Pair) 
 U retku 9 skup ćelija (9, 2) i (9, 7) zajedno može sadržavati jedino vrijednosti iz skupa {1, 5}, pa se taj skup vrijednosti sigurno nalazi unutar tog skupa ćelija u tom retku.
 
 ![np1](images/np1.png)
@@ -10,11 +9,11 @@ Možemo ukloniti mogućnost 1 iz ćelija (9, 1) i (9, 8).
 
 Slično pravilo vrijedi i za stupce, ne samo za retke, te za skupove ćelija i vrijednosti veće od 2. Bitno je samo da je veličina skupa ćelija jednaka veličini skupa mogućih vrijednosti koje one zajedno pokrivaju.
 
-## Ogoljena trojka (Naked Triple)
+# Ogoljena trojka (Naked Triple)
 Evo primjera sa skupom vrijednosti {1, 3, 8} u ćelijama (2, 2), (4, 2) i (7, 2). Vrijednost 1 se može ukloniti iz ćelija (1, 2) i (3, 2), a vrijednost 3 se može ukloniti iz ćelije (5, 2).
 
 ![nt](images/nt.png)
-## Ogoljena četvorka (Naked Quad)
+# Ogoljena četvorka (Naked Quad)
 Slično pravilo vrijedi i za kutije. U kutiji 3 skup četiri vrijednosti {1, 3, 5, 7} pokriven je ćelijama (1, 7), (1, 8), (1, 9) i (3, 9). Mogućnost 3 se može ukloniti iz ćelije (3, 8), vrijednost 5 se može ukloniti iz ćelija (2, 7) i (2, 8), a vrijednost 7 iz ćelije (3, 7).
 
 
@@ -330,10 +329,10 @@ public int nakedSet() {
 }
 ```
 
-## Skriveni par (Hidden Pair)	
+# Skriveni par (Hidden Pair)	
 
 
-## Skrivena trojka (Hidden Triple)	
+# Skrivena trojka (Hidden Triple)	
 
 
 ```java
