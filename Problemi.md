@@ -6,5 +6,5 @@ Problemi za rješavanje:
 - [ ] Implementirati algoritam X krilo (X-Wing) @LucijaZuzic
 - [ ] Implementirati algoritam Forsiranje ulančavanjem (Forcing Chains) @LucijaZuzic
 - [ ] Implementirati algoritam Sabljarka (Swordfish) @LucijaZuzic
-- [ ] Dodati opis algoritma za Skrivne skupove na wiki @baobab1808
-- [ ] Dodati slike sučelja na wiki @baobab1808
+- [x] Dodati opis algoritma za Skrivne skupove na wiki @baobab1808
+- [x] Dodati slike sučelja na wiki @baobab1808
