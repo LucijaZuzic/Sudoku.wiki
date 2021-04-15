@@ -1,6 +1,6 @@
 Problemi za rješavanje:
 
-- [ ] Prevesti upute za rješavanje na hrvatski jezik @baobab1808
+- [x] Prevesti upute za rješavanje na hrvatski jezik @DJassassin4u
 - [ ] Implementirati isključivanje prikaza rezultata provjere ispravnosti prilikom rješavanja @baobab1808
 - [ ] Implementirati algoritam Dvostruki par (Double pairs) @LucijaZuzic
 - [ ] Implementirati algoritam X krilo (X-Wing) @LucijaZuzic
