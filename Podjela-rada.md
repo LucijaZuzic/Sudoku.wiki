@@ -1,12 +1,10 @@
 # Specifičnosti
 
-Napomena: Faze testiranja i dokumentiranja vršit će se za svaki milestone i deliverable pa nisu zasebno definirane na PERT i WEB prikazu.
-
-Datumi su određeni da implemetacija bude gotova do KT2. Slijedi dokumentacija, testiranje i vraćanje u slučaju greški.
-
-Testiranje prije merge za pullrequest: @LucijaZuzic i @baobab1808
-Merge za pull request i scrum master (daje assignments): @LucijaZuzic
-Dokumentacija: @everyone
+- Napomena: Faze testiranja i dokumentiranja vršit će se za svaki milestone i deliverable pa nisu zasebno definirane na PERT i WEB prikazu.
+- Datumi su određeni da implemetacija bude gotova do KT2. Slijedi dokumentacija, testiranje i vraćanje u slučaju greški.
+- Testiranje prije merge za pullrequest: @LucijaZuzic i @baobab1808
+- Merge za pull request i scrum master (daje assignments): @LucijaZuzic
+- Dokumentacija: @everyone
 
 # WBS
 
