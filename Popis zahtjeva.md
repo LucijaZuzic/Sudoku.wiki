@@ -49,6 +49,9 @@ Možemo provjeriti je li naša dizajnirana zagonetka rješiva i pročitati upute
 
 Možemo spremiti zagonetku na kojoj radimo da ju drugi rješavaju ili da mi ili netko drugi nastavimo rad kasnije, a možemo i učitati spremljene zagonetke. 
 
+![box2](images/box2.jpg)
+
+
 ## Alat za dizajn zagonetki
 
 Alat za dizajn zagonetki koristi alat za učitavanje i spremanje zagonetki da bi dizajner mogao neometano prekidati ili nastavljati rad, a prilikom rada na zagonetki koristi se sučelje za zadavanje zagonetki koje implementira algoritme za provjeru ispravnosti zadane zagonetke i nasumičnu nadopunu djelomično generirane mreže.
@@ -87,6 +90,9 @@ Korisnik nakon odabira dimenzija mreže dobiva sučelje koje sadrži navedenu mr
 ;">siva</span>, <span style="color: rgb(64, 64, 64);">tamno siva</span> i <span style="color: rgb(192, 192, 192)
 ;">svjetlo siva</span>. Ukoliko korisnik odredi premaleni ili preveliki broj kutija ili u nekoj kutiji ima premalo ili previše znamenki, bit će mu onemogućen nastavak dizajniranja zagonetke dok ne ispravi grešku. Novi prozor će se pojaviti i upozoriti ga na to. 
 
+![box1](images/box1.jpg)
+
+
 ## Algoritam za provjeru pripadnosti bloku
 
 Svaki put kada korisnik promijeni boju neke ćelije, odnosno njenu pripadnost bloku, pokreće se algoritam koji se širi mrežom na sve susjedne ćelije u smjeru gore, dolje, lijevo ili desno koje su iste boje. Kada se širenje zaustavi, algoritam je saznao veličinu kutije te provjerava ima li kutija više ili manje ćelija nego što ima mogućih različitih znamenki u zagonetki. Ako je tome slučaj, zagonetka nije ispravno zadana i upozorava se korisnika na grešku. 
@@ -108,7 +114,9 @@ Moduli rada se mjenjaju pomoću gumba koji uključuje ili isključuje bilješke 
 
 Kada se korisnik odluči na završetak igre, može zatražiti da mu se korak po korak postepeno objasni točno rješenje uz metode rješavanja te potvrdu za nastavak na idući korak, ali u tom slučaju rješenje korisnika se ne boduje. Kada se ova mogućnost odabere, više se ne može vršiti daljnje ispunjavanje zagonetke.
 
-Može i odabrati bodovanje svog rješenja, gdje mu se otkriju njegov rezultat, njegove greške i točno rješenje uz metode rješavanja, ali rješenje je vidljivo odjednom, a ne korak po korak. Polja koja su zadana imaju <span style="color: rgb(0, 255, 255);">svjetlo plavi (cyan)</span> tekst, polja koja su točno rješena imaju <span style="color: rgb(0,255,0);">zeleni</span> tekst, a polja koju neispravno rješena ili su ostala prazna (ako imaju sadržaj sadrže samo pretpostavke) imaju <span style="color: rgb(255, 0, 255);">mahentljubičastia (magenta)</span> tekst. Kao i rješenju korak po korak, više se ne može vršiti daljnje ispunjavanje zagonetke.
+Može i odabrati bodovanje svog rješenja, gdje mu se otkriju njegov rezultat, njegove greške i točno rješenje uz metode rješavanja, ali rješenje je vidljivo odjednom, a ne korak po korak. Polja koja su zadana imaju <span style="color: rgb(0, 255, 255);">svjetlo plavi (cyan)</span> tekst, polja koja su točno rješena imaju <span style="color: rgb(0,255,0);">zeleni</span> tekst, a polja koju neispravno rješena ili su ostala prazna (ako imaju sadržaj sadrže samo pretpostavke) imaju <span style="color: rgb(255, 0, 255);">magenta (ljubičasti)</span> tekst. Kao i rješenju korak po korak, više se ne može vršiti daljnje ispunjavanje zagonetke.
+
+![box3](images/box3.jpg)
 
 ## Algoritam za provjeru ispravnosti riješene zagonetke
 

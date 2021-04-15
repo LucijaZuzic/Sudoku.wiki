@@ -4,5 +4,5 @@ Cilj projekta je izrada sustava za rješavanje i generiranje sudoku zagonetki ra
 
 Prilikom zadavanja sudoku zagonetki, moramo biti posebno pažljivi da ne postavimo zagonetku koja ima više od jednog točnog rješenja prema prethodno postavljenim pravilima. Ovo se lako može dogoditi kada u mreži postoji premalen broj unaprijed zadanih ćelija. Posao provjere mogućih rješenja uvelike nam olakšavaju računalni alati, jer je svaka sudoku zagonetka kombinatorni problem. Otkriveno je da je najmanji mogući broj zadanih ćelija 17. Možemo si priuštiti i isprobavanje rješenja metodom grube sile (brute force) u nekim slučajevima, na primjer kada treba samo jednom pronaći rješenje zagonetke za koju znamo da ima jednoznačno rješenje.
 
-Glavni izvor nadahnuća nam je bilo [Sudoku of the Day](https://www.sudokuoftheday.com/, "Sudoku of the Day - Daily puzzles, tips and tricks").
+Glavni izvor nadahnuća nam je bio [Sudoku of the Day](https://www.sudokuoftheday.com/, "Sudoku of the Day - Daily puzzles, tips and tricks").
 
