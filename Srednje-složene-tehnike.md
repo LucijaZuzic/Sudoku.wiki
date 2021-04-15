@@ -1,7 +1,7 @@
 # Srednje složene tehnike 
 
 ## [Linija kandidata (Candidate Lines)](https://www.sudokuoftheday.com/about/techniques/candidate-line "Candidate Lines")
-## 
+
 U kutiji broj 9 (dolje desno, svjetlo zelena boja) svi kandidati za broj 4 (tamno zelene ćelije), a to su  (7, 8) i (8, 8), nalaze se stupcu 8. To znači da broj 4 mora nalaziti u stupcu 8 unutar kutije 9.,
 
 ![cl1](images/cl1.png) 
