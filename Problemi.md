@@ -7,3 +7,4 @@ Problemi za rješavanje:
 - [ ] Implementirati algoritam Forsiranje ulančavanjem (Forcing Chains) @LucijaZuzic
 - [ ] Implementirati algoritam Sabljarka (Swordfish) @LucijaZuzic
 - [ ] Dodati opis algoritma za Skrivne skupove na wiki @baobab1808
+- [ ] Dodati slike sučelja na wiki @baobab1808
