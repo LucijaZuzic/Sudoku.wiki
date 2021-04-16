@@ -37,13 +37,13 @@ Ovaj alat kombinira sučelja za spremanje i učitavanje zagonetki, te daje mogu�
 
 ## Sučelje za zadavanje zagonetke
 
-Sučelje za zadavanje zagonetke sadrži opcije za odabir znamenke koju upisujemo u mrežu, te odabir opcije za upis praznog polja. Zadnja odabrana znamenka ili prazno polje se postavlja u polje mreže koje odaberemo.  
+Sučelje za zadavanje zagonetke sadrži opcije za odabir znamenke koju upisujemo u mrežu, te odabir opcije za upis praznog polja. Zadnja odabrana znamenka ili prazno polje se postavlja u polje mreže koje odaberemo. Gumb koji pripada zadnjoj odabranoj znamenki je <span style="color: rgb(0, 255, 255);">svjetlo plave (cyan)</span> boje. 
 
 Odabir znamenke vrši se klikom na odgovarajuće gumbe na ekranu ili pritiskom na tipke sa znamenkama na tipovnici.
 
 Polja gdje je upisana 0 prilikom dizajniranja (prazno) označavaju se <span style="color: rgb(250,0,0);">crvenom</span> bojom. Polja gdje je korisnik upisao broj koji ne krši pravila označuju se <span style="color: rgb(0,255,0);">zelenom</span> bojom. Polja gdje je korisnik upisao broj koji krši pravila označuju se <span style="color: rgb(250,200,0);">narančastom</span> bojom.
 
-Polje u koje smo zadnje upisali vrijednost, te polja u istom retku i stupcu, biti će označena <span style="color: pink;">ružičastom</span> bojom, a polja koja imaju istu vrijednost kao zadnja upisana vrijednost biti će **podebljana** i *ukošena*.
+Polje u koje smo zadnje upisali vrijednost, te polja u istom retku i stupcu, biti će označena <span style="color: rgb(119, 136, 153);">nijansom sive boje</span>, a polja koja imaju istu vrijednost kao zadnja upisana vrijednost biti će **podebljana** i *ukošena*.
 
 Možemo provjeriti je li naša dizajnirana zagonetka rješiva i pročitati upute za rješavanju sve odjednom ili pratiti ih korak po korak uz stisak na gumb za nastavak.
 
@@ -104,7 +104,8 @@ Navedeni alat omogućuje dizajneru odabir dimenzija kvadratne mreže u kojoj že
 
 ## Sučelje za rješavanje zagonetke
 
-Sučelje za rješavanje zagonetke sadrži mrežu u koju korisnik može upisivati svoje konačno rješenje ili više vrijednosti koje bi se mogle pojaviti u određenom polju. Korisnik odabire znamenku koju želi upisati, te odabire način rada, odnosno je li rješenje konačno ili samo pretpostavka. Ukoliko korisnik pokušava dodati znamenku kao pretpostavku, a ona već postoji kao pretpostavka ili konačno rješenje u tom polju, pretpostavka ili konačno rješenje će se ukloniti. Konačno rješenje se može ukloniti i dodavanjem drugih pretpostavki u isto polje, a u tom slučaju se konačno rješenje pretvara u jednu od pretpostavki. Pretpostavke su označene <span style="color: rgb(255, 255, 0);">žutom</span> bojom.
+Sučelje za rješavanje zagonetke sadrži mrežu u koju korisnik može upisivati svoje konačno rješenje ili više vrijednosti koje bi se mogle pojaviti u određenom polju. Korisnik odabire znamenku koju želi upisati, te odabire način rada, odnosno je li rješenje konačno ili samo pretpostavka. Gumb koji pripada zadnjoj odabranoj znamenki je <span style="color: rgb(0, 255, 255);">svjetlo plave (cyan)</span> boje. Polje u koje smo zadnje upisali vrijednost ili pretpostavku, te polja u istom retku i stupcu, biti će označena <span style="color: rgb(119, 136, 153);">nijansom sive boje</span>, a polja koja imaju istu vrijednost kao zadnja odabrana vrijednost biti će **podebljana** i *ukošena*.
+ Ukoliko korisnik pokušava dodati znamenku kao pretpostavku, a ona već postoji kao pretpostavka ili konačno rješenje u tom polju, pretpostavka ili konačno rješenje će se ukloniti. Konačno rješenje se može ukloniti i dodavanjem drugih pretpostavki u isto polje, a u tom slučaju se konačno rješenje pretvara u jednu od pretpostavki. Pretpostavke su označene <span style="color: rgb(255, 255, 0);">žutom</span> bojom. 
 
 Korisnik tijekom rješavanja u svakom trenutku vidi težinu zagonetke koju rješava, vrijeme koje je proteklo od početka rješavanja, broj grešaka koje je učinio i broj polja za koja je zatražio pomoć. Greške su označene <span style="color: rgb(250, 200, 0);">narančastom</span> bojom.
 
@@ -114,7 +115,7 @@ Moduli rada se mjenjaju pomoću gumba koji uključuje ili isključuje bilješke 
 
 Kada se korisnik odluči na završetak igre, može zatražiti da mu se korak po korak postepeno objasni točno rješenje uz metode rješavanja te potvrdu za nastavak na idući korak, ali u tom slučaju rješenje korisnika se ne boduje. Kada se ova mogućnost odabere, više se ne može vršiti daljnje ispunjavanje zagonetke.
 
-Može i odabrati bodovanje svog rješenja, gdje mu se otkriju njegov rezultat, njegove greške i točno rješenje uz metode rješavanja, ali rješenje je vidljivo odjednom, a ne korak po korak. Polja koja su zadana imaju <span style="color: rgb(0, 255, 255);">svjetlo plavi (cyan)</span> tekst, polja koja su točno rješena imaju <span style="color: rgb(0,255,0);">zeleni</span> tekst, a polja koju neispravno rješena ili su ostala prazna (ako imaju sadržaj sadrže samo pretpostavke) imaju <span style="color: rgb(255, 0, 255);">magenta (ljubičasti)</span> tekst. Kao i rješenju korak po korak, više se ne može vršiti daljnje ispunjavanje zagonetke.
+Može i odabrati bodovanje svog rješenja, gdje mu se otkriju njegov rezultat, njegove greške i točno rješenje uz metode rješavanja, ali rješenje je vidljivo odjednom, a ne korak po korak. Polja koja su zadana imaju <span style="color: rgb(0, 255, 255);">svjetlo plavi (cyan)</span> tekst, polja koja su točno rješena imaju <span style="color: rgb(0,255,0);">zeleni</span> tekst, a polja koja su neispravno rješena imaju <span style="color: rgb(255,0,0);">crveni</span> tekst. Polja koja su ostala prazna (ako imaju sadržaj sadrže samo pretpostavke) imaju <span style="color: rgb(255, 0, 255);">magenta (ljubičasti)</span> tekst. Kao i rješenju korak po korak, više se ne može vršiti daljnje ispunjavanje zagonetke.
 
 ![box3](images/box3.jpg)
 
@@ -122,13 +123,11 @@ Može i odabrati bodovanje svog rješenja, gdje mu se otkriju njegov rezultat, n
 
 Ovaj algoritam se sastoji od dva dijela, jedan od kojih služi kao nit vodilja korisniku za provjeru drži li se pravila prilikom rješavanja, a drugi služi da bi se evaluiralo korisnikovo rješenje na samom kraju rješavanja.
 
-Prvi dio algoritma provjerava je li korisnik nekim od svojih unosa u polja prekršio osnovna pravila zagonetke. Ovaj algoritam ne provjerava hoće li ga korisnikova pretpostavka u budućnosti prisiliti da počini grešku ili izbriše neka polja i krene ispočetka, već se promatraju samo ona polja koja su otkrivena u postavljenoj zagonetki ili za koja je korisnik do tog trenutka unio svoje konačno rješenje. Ova provjera vrši se svaki put kada korisnik unese ili izbriše konačno rješenje iz nekog od polja, ali ne kada korisnik doda ili ukloni broj s popisa mogućih vrijednosti za određeno polje. ~~Prema preferencijama korisnika, prikaz rezultata ove provjere, zajedno s detaljnim informacijama o mjestu i vrsti greške, može se uključiti ili isključiti. U slučaju da je prikaz isključen, korisnik će vidjeti jedino negativne bodove koje je dobio kada prekrši pravila, a neće biti obaviješten o detaljima niti tekstom niti vizualno.~~ Svaki put kada korisnik upiše novo konačno rješenje u neko polje, bez obzira je li točno ili ne, mogućnosti za tu znamenku se uklanjaju iz polja u istom retku, stupcu i kutiji.
+Prvi dio algoritma provjerava je li korisnik nekim od svojih unosa u polja prekršio osnovna pravila zagonetke. Ovaj algoritam ne provjerava hoće li ga korisnikova pretpostavka u budućnosti prisiliti da počini grešku ili izbriše neka polja i krene ispočetka, već se promatraju samo ona polja koja su otkrivena u postavljenoj zagonetki ili za koja je korisnik do tog trenutka unio svoje konačno rješenje. Ova provjera vrši se svaki put kada korisnik unese ili izbriše konačno rješenje iz nekog od polja, ali ne kada korisnik doda ili ukloni broj s popisa mogućih vrijednosti za određeno polje. Prema preferencijama korisnika, prikaz rezultata ove provjere, zajedno s detaljnim informacijama o mjestu i vrsti greške, može se uključiti ili isključiti. U slučaju da je prikaz isključen, korisnik će vidjeti jedino negativne bodove koje je dobio kada prekrši pravila, a neće biti obaviješten o detaljima niti tekstom niti vizualno. Svaki put kada korisnik upiše novo konačno rješenje u neko polje, ako je uključeno upozoravanje na greške, bez obzira je li rješenje točno ili ne, mogućnosti za tu znamenku se uklanjaju iz polja u istom retku, stupcu i kutiji.
 
-Drugi dio uspoređuje korisnikov unos u neispunjena polja mreže s točnim rješenjem zagonetke nakon što korisnik pretpostavlja da je točno riješio zagonetku ili je odlučio odustati i pogledati rješenje. Ukoliko se točno rješenje i uneseno rješenje razlikuju, ta će polja označena drugačije nego ona polja u koja je korisnik unio točno rješenje, ali u svim će poljima biti prikazana točna vrijednost rješenja. 
+Drugi dio uspoređuje korisnikov unos u neispunjena polja mreže s točnim rješenjem zagonetke nakon što korisnik pretpostavlja da je točno riješio zagonetku ili je odlučio odustati i pogledati rješenje. Ukoliko se točno rješenje i uneseno rješenje razlikuju, ta će polja označena drugačije nego ona polja u koja je korisnik unio točno rješenje, ali za sva će poljima biti prikazana točna vrijednost rješenja i metoda rješavanja pomoću tekstualnog okvira. 
 
 Prilikom obje provjere, polja u koja je korisnik unio samo popis mogućih vrijednosti, a ne konačno rješenje, tretiraju se kao da su prazna. 
-
-Napomena: Moram još implementirati isključivanje prikaza rezultata provjere ispravnosti prilikom rješavanja, prije predaje rješenja. Za sada je prikaz, odnosno ova vrsta pomoći, uključen.
 
 ## Algoritam za bodovanje rješenja
 

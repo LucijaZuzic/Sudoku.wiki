@@ -1,7 +1,7 @@
 Problemi za rješavanje:
 
 - [x] Prevesti upute za rješavanje na hrvatski jezik @DJassassin4u
-- [ ] Implementirati isključivanje prikaza rezultata provjere ispravnosti prilikom rješavanja @baobab1808
+- [x] Implementirati isključivanje prikaza rezultata provjere ispravnosti prilikom rješavanja @DJassassin4u
 - [ ] Implementirati algoritam Dvostruki par (Double pairs) @LucijaZuzic
 - [ ] Implementirati algoritam X krilo (X-Wing) @LucijaZuzic
 - [ ] Implementirati algoritam Forsiranje ulančavanjem (Forcing Chains) @LucijaZuzic
