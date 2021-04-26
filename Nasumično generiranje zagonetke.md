@@ -12,7 +12,7 @@
 
 Napomena: Ovi rasponi vrijede za standardnu 9 * 9 zagonetku.
 
-Za evaluaciju težine, vidjeti [tehnike](tehnike.md).
+Za evaluaciju težine, vidjeti [tehnike](Tehnike-rješavanja.md).
 
 # Kako se stvara nasumična zagonetka tražene težine?
 

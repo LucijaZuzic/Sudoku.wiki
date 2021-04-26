@@ -65,15 +65,15 @@ Napomena 1: ~~Prekrižene~~ tehnike nisu još implementirane.
 
 Napomena 2: Ogoljenim i skrivenim kupovima većim od 4 nisu dodjeljeni kodovi i troškovi na izvoru koji smo koristili, ali mi smo im odlučili dodjeliti težinu koju imaju ogoljene odnosno skrivene četvorke i brojimo njihova pojavljivanja zajedno sa  ogoljenim odnosno skrivenim četvorkama prilikom određivanja prvog korištenja. Ovo je moguće jer jedan algoritam traži sve ogoljene, a drugi sve skrivene skupove, bez obzira na njihovu veličinu. Naša aplikacija podržava promjenu veličine zagonetke, pa raste mogućnost za pojavu većih ogoljenih i skrivenih skupova i nekako smo ih morali uključiti da održimo rješivost. 
 
-## [Jednostavne tehnike](simple.md)
+## [Jednostavne tehnike](Jednostavne-tehnike.md)
 
 Jedina znamenka (Single Candidate) i Jedina pozicija (Single Position) 
 
-## [Srednje složene tehnike](medium.md)
+## [Srednje složene tehnike](Srednje-složene-tehnike.md)
 
 Linija kandidata (Candidate lines), Dvostruki par (Double pairs) i Više linija (Multiple lines)
 
-## [Napredne tehnike](advanced.md)
+## [Napredne tehnike](Napredne-tehnike.md)
 
 Ogoljeni par (Naked Pair), Ogoljena trojka (Naked Triple) i Ogoljena četvorka (Naked Quad)
 
