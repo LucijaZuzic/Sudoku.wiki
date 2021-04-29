@@ -47,25 +47,27 @@ public int sequence() {
 Jedina znamenka (Single Candidate) | sct | 100 | 100 |
 Jedina pozicija (Single Position) | spt | 100 | 100 |
 Linija kandidata (Candidate lines) | clt |350 | 200 |
-~~Dvostruki par (Double pairs)~~ | dpt | 500 | 250|
+Dvostruki par (Double pairs) | dpt | 500 | 250|
 Više linija (Multiple lines) | mlt | 700 | 400 |
 Ogoljeni par (Naked Pair) | dj2 | 750 | 500 |
 Skriveni par (Hidden Pair) |us2 |1500 | 1200 |	
 Ogoljena trojka (Naked Triple) | dj3 | 2000 | 1400 |
 Skrivena trojka (Hidden Triple)	| us3 | 2400 | 1600 | 
-~~X krilo (X-Wing)~~ | xwg | 2800 | 1600 |
-~~Forsiranje ulančavanjem (Forcing Chains)~~ | fct | 4200 | 2100 |
+X krilo (X-Wing) | xwg | 2800 | 1600 |
+Forsiranje ulančavanjem (Forcing Chains) | fct | 4200 | 2100 |
 Ogoljena četvorka (Naked Quad) | dj4 | 5000 | 4000 |
 Skrivena četvorka (Hidden Quad)	| us4 | 7000 | 5000 |
-~~Sabljarka (Swordfish)~~ |	sf4 | 8000 | 6000 |
+Sabljarka (Swordfish) |	sf4 | 8000 | 6000 |
 Ogoljeni skup >4 | / | 5000 | 4000 |
 Skriveni skup >4 | / | 7000 | 5000 |
 
-Napomena 1: ~~Prekrižene~~ tehnike nisu još implementirane.
+Napomena 1: Dovstruki par i više linija implementirani su u jednoj funkciji, ali s različitom širiom skupa ćelija koji je obuhvaćen. Isto vrijedi za sve ogoljene skupove koji imaju zajedničku funkciju s različitom dubinom rekurzije, a tako je i za skrivene skupove. Skriveni skupovi i ogoljeni skupovi su zbog razumljivosti koda odvojeni u funkcije za skupove u redu, stupcu ili kutiji.
 
 Napomena 2: Ogoljenim i skrivenim kupovima većim od 4 nisu dodjeljeni kodovi i troškovi na izvoru koji smo koristili, ali mi smo im odlučili dodjeliti težinu koju imaju ogoljene odnosno skrivene četvorke i brojimo njihova pojavljivanja zajedno sa  ogoljenim odnosno skrivenim četvorkama prilikom određivanja prvog korištenja. Ovo je moguće jer jedan algoritam traži sve ogoljene, a drugi sve skrivene skupove, bez obzira na njihovu veličinu. Naša aplikacija podržava promjenu veličine zagonetke, pa raste mogućnost za pojavu većih ogoljenih i skrivenih skupova i nekako smo ih morali uključiti da održimo rješivost. 
 
 ## [Jednostavne tehnike](Jednostavne-tehnike.md)
+
+Jedino ove tehnike otkrivaju točnu vrijednost u ćeliji, ostale samo eliminiraju mogućnosti. Većina zagonetki može se riješiti primjenom samo ove dvije tehnike.
 
 Jedina znamenka (Single Candidate) i Jedina pozicija (Single Position) 
 
