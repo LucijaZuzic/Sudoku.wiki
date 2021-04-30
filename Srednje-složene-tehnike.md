@@ -1,4 +1,4 @@
-# [Linija kandidata (Candidate Lines)](https://www.sudokuoftheday.com/about/techniques/candidate-line "Candidate Lines")
+# [Linija kandidata (Candidate Lines)](https://www.sudokuoftheday.com/techniques/candidate-line "Candidate Lines")
 
 U kutiji broj 9 (dolje desno, svjetlo zelena boja) svi kandidati za broj 4 (tamno zelene ćelije), a to su  (7, 8) i (8, 8), nalaze se stupcu 8. To znači da broj 4 mora nalaziti u stupcu 8 unutar kutije 9.,
 
@@ -135,7 +135,7 @@ public int candidateLines() {
 
 ![dp1](images/dp1.png)
 ![dp2](images/dp2.png)
-# [Više linija (Multiple lines)](https://www.sudokuoftheday.com/about/techniques/multiple-lines "Multiple Lines")
+# [Više linija (Multiple lines)](https://www.sudokuoftheday.com/techniques/multiple-lines "Multiple Lines")
 Svi kandidati za broj 5 (tamno zelena boja) u kutijama 1 i 7 (svjetlo zelena boja) nalaze se u stupcu 1 ili stupcu 2. To znači da broj 5 ne može biti unutar tih stupaca (stupca 1 ili 2) u nekoj kutiji osim kutije 1 ili kutije 7. 
 
 ![ml](images/ml.png)

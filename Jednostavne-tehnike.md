@@ -1,6 +1,6 @@
 Ove dvije jednostavne tehnike omogućavaju da rješimo većinu zagonetki, a ujedno su jedinke koje eksplicitno definiraju vrijednosti u ćelijama, dok ostale tehnike samo eliminiraju mogućnosti. 
 
-# [Jedina pozicija (Single Position)](https://www.sudokuoftheday.com/about/techniques/single-position "Single Position")
+# [Jedina pozicija (Single Position)](https://www.sudokuoftheday.com/techniques/single-position "Single Position")
 
 U promatranu zelenu ćeliju (4, 8) može se upisati vrijednost 7 jer smo ju pomoću crveno označenih već poznatih vrijednosti 7 u drugim ćelijama eliminirali iz svih narančastih neispunjenih ćelija u istom retku (retku 4) kao i iz žutih neispunjenih ćelija koje se nalaze u drugim retcima. 
 
@@ -158,7 +158,7 @@ public int singlePosition() {
 		return 0;
 	}
 ```
-# [Jedina znamenka (Single Candidate)](https://www.sudokuoftheday.com/about/techniques/single-position "Single Candidate")
+# [Jedina znamenka (Single Candidate)](https://www.sudokuoftheday.com/techniques/single-position "Single Candidate")
 
 Nakon što smo upisali sve dozvoljene mogućnosti u sve ćelije mreže, možemo uočiti da se u svjetlo zelene ćelije na slici može upisati samo jedna vrijednost jer su sve ostale vrijednosti već upisane drugdje u isti redak, stupac ili kutiju.
 

@@ -1,4 +1,4 @@
-# [Tehnike rješavanja](https://www.sudokuoftheday.com/about/techniques/ "Sudoku Techniques - Sudoku of the Day")
+# [Tehnike rješavanja](https://www.sudokuoftheday.com/techniques/ "Sudoku Techniques - Sudoku of the Day")
 
 ## Motivacija
 
