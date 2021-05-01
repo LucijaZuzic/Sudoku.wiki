@@ -11,9 +11,21 @@
 
 - Napomena: Faze testiranja i dokumentiranja vršit će se za svaki milestone i deliverable pa nisu zasebno definirane na PERT i WEB prikazu
 - Datumi su određeni da implemetacija bude gotova do KT2, slijedi dokumentacija, testiranje i vraćanje u slučaju greški
-- Testiranje prije merge za pull request: @LucijaZuzic i @baobab1808
-- Merge za pull request i scrum master (daje assignments): @LucijaZuzic
+- Testiranje prije merge za pull request: @LucijaZuzic (Lucija Žužić) i @baobab1808 (Barbara Breš)
+- Merge za pull request i scrum master (daje assignments): @LucijaZuzic (Barbara Breš)
 - Dokumentacija: @everyone
+
+# Naknadni zahtjevi i zaduženja koja nisu uključena u navedeni WBS i PERT
+
+- Prijevod teksta uputa za rješavanje na hrvatski @DJassassin4u (Dorian Janžetić)
+- Isključivanje/uključivanje prikaza rezultata provjere ispravnosti prilikom rješavanja @DJassassin4u (Dorian Janžetić)
+- Omogućavanje uključivanja/isključivanja automatskog pisanja bilješki pri rješavanju @bsila (Borna Sila)
+- Skaliranje aplikacije za različite veličine ekrana @MPetranovic (Mihael Petranović)
+- Dodati osjenčavanje znamenki koje su iskorištene maksimalan broj puta @MPetranovic (Mihael Petranović)
+- Povećati font korisničkog sučelja i prilagoditi veličine elemenata @baobab1808 (Barbara Breš)
+- UML Class dijagram @baobab1808 (Barbara Breš)
+- Dodati uvjet dijagonale @baobab1808 (Barbara Breš)
+- Dodati uvjete veće-manje @baobab1808 (Barbara Breš)
 
 # WBS
 
