@@ -36,7 +36,8 @@
 - [ ] Zamjena fiksno definiranih pozicija i dimenzija elemenata layout managerom <img src="images/bug.jpg">
 - [ ] Dodati skriveni i ogoljeni skup unutar dijagonale <img src="images/enhancement.jpg">
 - [ ] Dodati spremanje i usporedbu rezultata korisnika <img src="images/enhancement.jpg">
-- [ ] Dodati snačin za razmjenu zagonetki <img src="images/enhancement.jpg">
+- [ ] Dodati način za razmjenu zagonetki <img src="images/enhancement.jpg">
+- [ ] Prilagoditi procjenu težina da se smanji varijacija od očekivane težine <img src="images/bug.jpg">
 
 ## Miljokazi (Milestones) (sortirani padajuće po datumu ažuriranja)
 
