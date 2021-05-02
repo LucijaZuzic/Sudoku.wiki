@@ -33,13 +33,13 @@ Ovaj alat kombinira sučelja za spremanje i učitavanje zagonetki, te daje mogu�
 ![openfile](images/openfile.jpg)
 ## Sučelje za zadavanje zagonetke
 
-Sučelje za zadavanje zagonetke sadrži opcije za odabir znamenke koju upisujemo u mrežu, te odabir opcije za upis praznog polja. Zadnja odabrana znamenka ili prazno polje postavlja se u polje mreže koje odaberemo. Gumb koji pripada zadnjoj odabranoj znamenki ima <span style="color: rgb(0, 255, 255);">svjetlu plavu (cyan)</span> boju pozadine. 
+Sučelje za zadavanje zagonetke sadrži opcije za odabir znamenke koju upisujemo u mrežu, te odabir opcije za upis praznog polja. Zadnja odabrana znamenka ili prazno polje postavlja se u polje mreže koje odaberemo. Gumb koji pripada zadnjoj odabranoj znamenki ima svjetlo plavu (cyan) boju pozadine. 
 
 Odabir znamenke vrši se klikom na odgovarajuće gumbe na ekranu ili pritiskom na tipke sa znamenkama na tipkovnici.
 
-Polja gdje je upisana 0 prilikom dizajniranja (prazno) označavaju se <span style="color: rgb(250,0,0);">crvenom</span> bojom teksta. Polja gdje je korisnik upisao broj koji ne krši pravila označuju se <span style="color: rgb(0,255,0);">zelenom</span> bojom teksta. Polja gdje je korisnik upisao broj koji krši pravila označuju se <span style="color: rgb(250,200,0);">narančastom</span> bojom teksta. 
+Polja gdje je upisana 0 prilikom dizajniranja (prazno) označavaju se crvenom bojom teksta. Polja gdje je korisnik upisao broj koji ne krši pravila označuju se zelenom bojom teksta. Polja gdje je korisnik upisao broj koji krši pravila označuju se narančastom bojom teksta. 
 
-Polje u koje smo zadnje upisali vrijednost, te polja u istom retku i stupcu, bit će označena <span style="color: rgb(119, 136, 153);">nijansom sive boje</span> u pozadini, a polja koja imaju istu vrijednost kao zadnja upisana vrijednost imat će **podebljani** i *ukošeni* tekst.
+Polje u koje smo zadnje upisali vrijednost, te polja u istom retku i stupcu, bit će označena nijansom sive boje u pozadini, a polja koja imaju istu vrijednost kao zadnja upisana vrijednost imat će **podebljani** i *ukošeni* tekst.
 
 Možemo provjeriti je li naša dizajnirana zagonetka rješiva i pročitati upute za rješavanje sve odjednom ili pratiti ih korak po korak uz stisak na gumb za nastavak.
 
@@ -82,9 +82,7 @@ Alat za dizajn zagonetki zadane težine dodaje alatu za dizajn rješivih zagonet
 
 ## Sučelje za definiranje granica blokova 
 
-Korisnik, nakon odabira dimenzija mreže, dobiva sučelje koje sadrži navedenu mrežu podijeljenu na pravilne kutije, ali bez upisanih vrijednosti. Na raspolaganju ima odabir između više boja pa naizmjeničnim bojanjem pozadine ćelija odredi kutije u mreži. Trenutačno su na raspolaganju korisniku četiri boje pozadine, svaka sa pripadajućim gumbom. Boje su  <span style="color: black;">crna</span>, <span style="color: rgb(128, 128, 128)
-;">siva</span>, <span style="color: rgb(64, 64, 64);">tamno siva</span> i <span style="color: rgb(192, 192, 192)
-;">svjetlo siva</span>. Ukoliko korisnik odredi premaleni ili preveliki broj kutija ili u nekoj kutiji ima premalo ili previše znamenki, bit će mu onemogućen nastavak dizajniranja zagonetke dok ne ispravi grešku. Novi prozor će se pojaviti i upozoriti ga na to. 
+Korisnik, nakon odabira dimenzija mreže, dobiva sučelje koje sadrži navedenu mrežu podijeljenu na pravilne kutije, ali bez upisanih vrijednosti. Na raspolaganju ima odabir između više boja pa naizmjeničnim bojanjem pozadine ćelija odredi kutije u mreži. Trenutačno su na raspolaganju korisniku četiri boje pozadine, svaka sa pripadajućim gumbom. Boje su crna, siva, tamno siva i svjetlo siva. Ukoliko korisnik odredi premaleni ili preveliki broj kutija ili u nekoj kutiji ima premalo ili previše znamenki, bit će mu onemogućen nastavak dizajniranja zagonetke dok ne ispravi grešku. Novi prozor će se pojaviti i upozoriti ga na to. 
 
 ![box1](images/box1.jpg)
 
@@ -100,13 +98,13 @@ Navedeni alat omogućuje dizajneru odabir dimenzija kvadratne mreže u kojoj že
 
 ## Sučelje za rješavanje zagonetke
 
-Sučelje za rješavanje zagonetke sadrži mrežu u koju korisnik može upisivati svoje konačno rješenje ili više vrijednosti koje bi se mogle pojaviti u određenom polju. Korisnik odabire znamenku koju želi upisati, te odabire način rada, odnosno je li rješenje konačno ili samo pretpostavka. Gumb koji pripada zadnjoj odabranoj znamenki ima <span style="color: rgb(0, 255, 255);">svjetlo plavu (cyan)</span> boju pozadine. Polje u koje smo zadnje upisali vrijednost ili pretpostavku, te polja u istom retku i stupcu, bit će označena <span style="color: rgb(119, 136, 153);">nijansom sive boje</span> u pozadini, a polja koja imaju istu vrijednost kao zadnja odabrana vrijednost imat će **podebljani** i *ukošeni* tekst.
+Sučelje za rješavanje zagonetke sadrži mrežu u koju korisnik može upisivati svoje konačno rješenje ili više vrijednosti koje bi se mogle pojaviti u određenom polju. Korisnik odabire znamenku koju želi upisati, te odabire način rada, odnosno je li rješenje konačno ili samo pretpostavka. Gumb koji pripada zadnjoj odabranoj znamenki ima svjetlo plavu (cyan) boju pozadine. Polje u koje smo zadnje upisali vrijednost ili pretpostavku, te polja u istom retku i stupcu, bit će označena nijansom sive boje u pozadini, a polja koja imaju istu vrijednost kao zadnja odabrana vrijednost imat će **podebljani** i *ukošeni* tekst.
  
-Ukoliko korisnik pokušava dodati znamenku kao pretpostavku, a ona već postoji kao pretpostavka ili konačno rješenje u tom polju, pretpostavka ili konačno rješenje će se ukloniti. Konačno rješenje može se ukloniti i dodavanjem drugih pretpostavki u isto polje, a u tom slučaju konačno se rješenje pretvara u jednu od pretpostavki. Pretpostavke su označene <span style="color: rgb(255, 255, 0);">žutom</span> bojom teksta. 
+Ukoliko korisnik pokušava dodati znamenku kao pretpostavku, a ona već postoji kao pretpostavka ili konačno rješenje u tom polju, pretpostavka ili konačno rješenje će se ukloniti. Konačno rješenje može se ukloniti i dodavanjem drugih pretpostavki u isto polje, a u tom slučaju konačno se rješenje pretvara u jednu od pretpostavki. Pretpostavke su označene žutom bojom teksta. 
 
-Korisnik tijekom rješavanja u svakom trenutku vidi težinu zagonetke koju rješava, vrijeme koje je proteklo od početka rješavanja, broj grešaka koje je učinio i broj polja za koja je zatražio pomoć. Greške su označene <span style="color: rgb(250, 200, 0);">narančastom</span> bojom teksta.
+Korisnik tijekom rješavanja u svakom trenutku vidi težinu zagonetke koju rješava, vrijeme koje je proteklo od početka rješavanja, broj grešaka koje je učinio i broj polja za koja je zatražio pomoć. Greške su označene narančastom bojom teksta.
 
-Korisnik može i zatražiti pomoć u obliku otkrivanja jednog nasumičnog dodatnog polja ili dodatnog polja koje korisnik označi. Polje za koje tražimo pomoć mora biti jedno od polja u koje korisnik još nije upisao svoje konačno rješenje i koje nije zadano u početnoj zagonetki. Ovo je moguće samo prilikom rješavanja zagoentke, a ne prilikom zadavanja. Polja za koja je iskorišena pomoć imat će <span style="color: rgb(0, 0, 255);">plavu</span> pozadinu, a <span style="color: rgb(0, 255, 255);">svjetlo plavi (cyan)</span> tekst. Polja koja su zadana u početnoj zagonetki također imaju <span style="color: rgb(0, 255, 255);">svjetlo plavi (cyan)</span> tekst. 
+Korisnik može i zatražiti pomoć u obliku otkrivanja jednog nasumičnog dodatnog polja ili dodatnog polja koje korisnik označi. Polje za koje tražimo pomoć mora biti jedno od polja u koje korisnik još nije upisao svoje konačno rješenje i koje nije zadano u početnoj zagonetki. Ovo je moguće samo prilikom rješavanja zagoentke, a ne prilikom zadavanja. Polja za koja je iskorišena pomoć imat će plavu pozadinu, a svjetlo plavi (cyan) tekst. Polja koja su zadana u početnoj zagonetki također imaju svjetlo plavi (cyan) tekst. 
 
 Korisnik tijekom rješavanja u svakom trenutku može uključiti ili isključiti automatsko ažuriranje pretpostavki u poljima bez konačnog rješenja prema poljima koja imaju zadanu vrijednost, koja su otkrivena traženjem pomoći te u koja je unesena konačna vrijednost.
 
@@ -114,7 +112,7 @@ Moduli rada mijenjaju se pomoću gumba koji uključuje ili isključuje bilješke
 
 Kada se korisnik odluči na završetak igre, može zatražiti da mu se korak po korak postepeno objasni točno rješenje uz metode rješavanja te potvrdu za nastavak na idući korak, ali u tom slučaju rješenje korisnika se ne boduje. Kada se ova mogućnost odabere, više se ne može vršiti daljnje ispunjavanje zagonetke.
 
-Korisnik može odabrati i bodovanje svog rješenja, gdje mu se otkrije njegov rezultat, njegove greške i točno rješenje uz metode rješavanja, ali rješenje je vidljivo odjednom, a ne korak po korak. Polja koja su zadana imaju <span style="color: rgb(0, 255, 255);">svjetlo plavi (cyan)</span> tekst, polja koja su točno riješena imaju <span style="color: rgb(0,255,0);">zeleni</span> tekst, a polja koja su neispravno riješena imaju <span style="color: rgb(255,0,0);">crveni</span> tekst. Polja koja su ostala prazna (ako imaju sadržaj sadrže samo pretpostavke) imaju <span style="color: rgb(255, 0, 255);">magenta (ljubičasti)</span> tekst. Kao i kod rješavanja korak po korak, više se ne može vršiti daljnje ispunjavanje zagonetke.
+Korisnik može odabrati i bodovanje svog rješenja, gdje mu se otkrije njegov rezultat, njegove greške i točno rješenje uz metode rješavanja, ali rješenje je vidljivo odjednom, a ne korak po korak. Polja koja su zadana imaju svjetlo plavi (cyan) tekst, polja koja su točno riješena imaju zeleni tekst, a polja koja su neispravno riješena imaju crvenitekst. Polja koja su ostala prazna (ako imaju sadržaj sadrže samo pretpostavke) imaju magenta (ljubičasti) tekst. Kao i kod rješavanja korak po korak, više se ne može vršiti daljnje ispunjavanje zagonetke.
 
 ![box3](images/box3.jpg)
 
@@ -137,4 +135,8 @@ Korisnik ima mogućnost, u zamjenu za određeni iznos kaznenih bodova, otkriti j
 Ukoliko korisnik, na primjer, dvaput za redom stisne na isto polje i postavi vrijednost koja se već pojavljuje u tom retku, stupcu ili kutiji, samo jednom će dobiti kaznene bodove, ali ukoliko upiše vrijednost koja krši pravila, ukloni ju, pa ju ponovno upiše, više puta će dobiti kaznene bodove. 
 
 Ovime se sprječava višestruko kažnjavanje nenamjernog dvostrukog upisa vrijednosti koja uzrokuje grešku, ali se višestruko kažnjava krivo razmišljanje ako korisnik dođe više puta do istog netočnog zaključka. 
+
+## Alat za rješavanje zagonetki
+
+Alat za rješavanje zagonetki kombinira zagonetke različitih oblika i težina koje se učitavaju i spremaju te dizajniraju da bi ih se moglo rješavati. Kada korisnik završi s rješavanjem i ako je rješenje ispravno, dodijeljeni bodovi se spremaju u bazu podataka i korisnik može pregledati svoju arhivu rezultata.
 
