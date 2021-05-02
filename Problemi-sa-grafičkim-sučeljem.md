@@ -30,3 +30,32 @@ instructionPanel.setBackground(Color.WHITE);
 instructionScroll.setVisible(true);  
 frame.setLayout(null);  
 ```
+# [Dio teksta JButton elementa stilizirati drugačije (**podebljano** i *ukošeno*, novi red) od ostatka teksta istog elementa](https://docs.oracle.com/javase/tutorial/uiswing/components/html.html)
+
+Rješenje: Od Java SE 9 nadalje, možemo dodati HTML oznake u tekst elementata, što dozvoljava veliku slobodu stila.
+Primjer našeg koda koji ispisuje sve moguće vrijednosti u ćeliji, dodaje novi red nakon 3 mogućnosti, te odabranu znamenaku prikazuje **podebljano** i *ukošeno*.
+```java
+String text = "<html><font color = yellow>";
+int numberOptions = 0;
+for (int val = 0; val < cols; val++) {
+   if (options[numCell][val] == 1) {
+						    			numberOptions++;
+						    			if (val == selectedDigit - 1) {
+						    				text += "<row><b><i>";
+						    			}
+						    			text += String.valueOf(val + 1);
+						    			if (val == selectedDigit - 1) {
+						    				text += "</row></b></i>";
+						    			}
+						    			if (numberOptions % 3 == 0) {
+						    				text += "<br />";
+						    			} else {
+						    				text += " ";
+						    			}
+						    		}
+							    }
+						    	if (numberOptions != 0) {
+						    		text = text.substring(0, text.length() - 1) + "</font></html>";
+						    	} else {
+						    		text = "";
+						    	}
