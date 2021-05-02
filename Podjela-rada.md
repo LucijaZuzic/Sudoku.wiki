@@ -35,7 +35,7 @@
 - [x] Prijevod teksta uputa za rješavanje na hrvatski <img src="images/enhancement.jpg"> <img src="images/dorijan.png" width="20">@DJassassin4u (Dorian Janžetić)
 - [x] Provjera rješivost metodama pokušavanja <img src="images/enhancement.jpg"> <img src="images/lucija.jfif" width="20">@LucijaZuzic (Lucija Žužić)
 - [x] Ispraviti algoritam Hidden Set <img src="images/bug.jpg"> <img src="images/lucija.jfif" width="20">@LucijaZuzic (Lucija Žužić)
-
+# WBS
 ![WBS](images/WBS.png)
 
 # PERT prije podjele rada po osobama
