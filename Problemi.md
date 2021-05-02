@@ -40,7 +40,7 @@
 - [ ] Dodati način za razmjenu zagonetki <img src="images/enhancement.jpg">
 - [ ] Prilagoditi procjenu težina da se smanji varijacija od očekivane težine <img src="images/bug.jpg">
 
-## Miljokazi (Milestones) (sortirani padajuće po datumu ažuriranja)
+## Miljokazi (Milestones)
 
 - [x] Alat za dizajn različitih oblika zagonetki <img src="images/borna.png" width="20">@bsila (Borna Sila)
     - [x] Dodati uvjete veće-manje <img src="images/enhancement.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
@@ -48,6 +48,7 @@
     - [x] Algoritam za provjeru pripadnosti bloku <img src="images/enhancement.jpg"> <img src="images/borna.png" width="20">@bsila (Borna Sila)
     - [x] Sučelje za definiranje granica blokova <img src="images/enhancement.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
 - [x] Alat za rješavanje zagonetki <img src="images/dorijan.png" width="20">@DJassassin4u (Dorian Janžetić)
+    - [x] Prevesti gumbe za potvrdu opcije na hrvatski <img src="images/bug.jpg"> <img src="images/borna.png" width="20">@bsila (Borna Sila)
     - [x] UML Class dijagram <img src="images/enhancement.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
     - [x] Povećati font korisničkog sučelja i prilagoditi veličine elemenata <img src="images/bug.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
     - [x] Dodati osjenčavanje znamenki koje su iskorištene maksimalan broj puta <img src="images/enhancement.jpg"> <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
