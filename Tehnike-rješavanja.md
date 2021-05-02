@@ -116,20 +116,20 @@ public int sequence() {
 
 | Tehnika | Kod | Trošak za prvo korištenje | Daljni trošak po korištenju |
 |---|---|---|---| 
-Jedina znamenka (Single Candidate) | sct | 100 | 100 |
-Jedina pozicija (Single Position) | spt | 100 | 100 |
-Linija kandidata (Candidate lines) | clt |350 | 200 |
-Dvostruki par (Double pairs) | dpt | 500 | 250|
-Više linija (Multiple lines) | mlt | 700 | 400 |
-Ogoljeni par (Naked Pair) | dj2 | 750 | 500 |
-Skriveni par (Hidden Pair) |us2 |1500 | 1200 |	
-Ogoljena trojka (Naked Triple) | dj3 | 2000 | 1400 |
-Skrivena trojka (Hidden Triple)	| us3 | 2400 | 1600 | 
-X krilo (X-Wing) | xwg | 2800 | 1600 |
-Forsiranje ulančavanjem (Forcing Chains) | fct | 4200 | 2100 |
-Ogoljena četvorka (Naked Quad) | dj4 | 5000 | 4000 |
-Skrivena četvorka (Hidden Quad)	| us4 | 7000 | 5000 |
-Sabljarka (Swordfish) |	sf4 | 8000 | 6000 |
+Jedina znamenka (engl. *Single Candidate*) | sct | 100 | 100 |
+Jedina pozicija (engl. *Single Position*) | spt | 100 | 100 |
+Linija kandidata (engl. *Candidate lines*) | clt |350 | 200 |
+Dvostruki par (engl. *Double pairs*) | dpt | 500 | 250|
+Više linija (engl. *Multiple lines*) | mlt | 700 | 400 |
+Ogoljeni par (engl. *Naked Pair*) | dj2 | 750 | 500 |
+Skriveni par (engl. *Hidden Pair*) |us2 |1500 | 1200 |	
+Ogoljena trojka (engl. *Naked Triple*) | dj3 | 2000 | 1400 |
+Skrivena trojka (engl. *Hidden Triple*)	| us3 | 2400 | 1600 | 
+X krilo (engl. *X-Wings*) | xwg | 2800 | 1600 |
+Forsiranje ulančavanjem (engl. *Forcing Chains*) | fct | 4200 | 2100 |
+Ogoljena četvorka (engl. *Naked Quad*) | dj4 | 5000 | 4000 |
+Skrivena četvorka (engl. *Hidden Quad*)	| us4 | 7000 | 5000 |
+Sabljarka (engl. *Swordfish*) |	sf4 | 8000 | 6000 |
 Ogoljeni skup >4 | / | 5000 | 4000 |
 Skriveni skup >4 | / | 7000 | 5000 |
 
@@ -137,25 +137,25 @@ Napomena 1: Dovstruki par i više linija implementirani su u jednoj funkciji, al
 
 Napomena 2: Ogoljenim i skrivenim kupovima većim od 4 nisu dodjeljeni kodovi i troškovi na izvoru koji smo koristili, ali mi smo im odlučili dodjeliti težinu koju imaju ogoljene odnosno skrivene četvorke i brojimo njihova pojavljivanja zajedno sa  ogoljenim odnosno skrivenim četvorkama prilikom određivanja prvog korištenja. Ovo je moguće jer jedan algoritam traži sve ogoljene, a drugi sve skrivene skupove, bez obzira na njihovu veličinu. Naša aplikacija podržava promjenu veličine zagonetke, pa raste mogućnost za pojavu većih ogoljenih i skrivenih skupova i nekako smo ih morali uključiti da održimo rješivost. 
 
-## [Jednostavne (Easy) tehnike](Jednostavne-tehnike.md)
+## [Jednostavne (engl. *Easy*) tehnike](https://github.com/LucijaZuzic/Sudoku/wiki/Jednostavne-tehnike)
 
 Jedino ove tehnike otkrivaju točnu vrijednost u ćeliji, ostale samo eliminiraju mogućnosti. Većina zagonetki može se riješiti primjenom samo ove dvije tehnike.
 
-Jedina znamenka (Single Candidate) i Jedina pozicija (Single Position) 
+Jedina znamenka (engl. *Single Candidate*) i Jedina pozicija (engl. *Single Position*) 
 
-## [Srednje složene (Medium) tehnike](Srednje-složene-tehnike.md)
+## [Srednje složene (engl. *Medium*) tehnike](https://github.com/LucijaZuzic/Sudoku/wiki/Srednje-složene-tehnike)
 
-Linija kandidata (Candidate lines), Dvostruki par (Double pairs) i Više linija (Multiple lines)
+Linija kandidata (engl. *Candidate Lines*), Dvostruki par (engl. *Double Pairs*) i Više linija (engl. *Multiple Lines*)
 
-## [Napredne (Advanced) tehnike](Napredne-tehnike.md)
+## [Napredne (engl. *Advanced*) tehnike](https://github.com/LucijaZuzic/Sudoku/wiki/Napredne-tehnike)
 
-Ogoljeni par (Naked Pair), Ogoljena trojka (Naked Triple) i Ogoljena četvorka (Naked Quad)
+Ogoljeni par (engl. *Naked Pair*), Ogoljena trojka (engl. *Naked Triple*) i Ogoljena četvorka (engl. *Naked Quad*)
 
-Skriveni par (Hidden Pair), Skrivena trojka (Hidden Triple) i Skrivena četvorka (Hidden Quad)
+Skriveni par (engl. *Hidden Pair*), Skrivena trojka (engl. *Hidden Triple*) i Skrivena četvorka (engl. *Hidden Quad*)
 
-## [Majstorske (Master) tehnike](Majstorske-tehnike.md)
+## [Majstorske (engl. *Master*) tehnike](https://github.com/LucijaZuzic/Sudoku/wiki/Majstorske-tehnike)
 
-X-krilo (X-Wing), Sabljarka (Swordfish), Forsiranje ulančavanjem (Forcing Chains)
+X-krilo (engl. *X-Wings*), Sabljarka (engl. *Swordfish*), Forsiranje ulančavanjem (engl. *Forcing Chains*)
 
 ## Tehnike pogađanja
 

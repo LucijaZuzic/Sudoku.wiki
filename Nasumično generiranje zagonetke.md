@@ -3,16 +3,16 @@
 
 | Razina | Prosječna težina | Najmanja težina | Najveća težina |
 |---|---|---|---| 
-| Početnička | 4000 | 3600 | 4500 |
-| Lagano | 4900 | 4300 | 5500 | 
-| Srednje | 6000 | 5300 | 6900 |
-| Zakučasto | 7600 | 6500 | 9300 |
-| Neprijateljski | 10000 | 8300 | 14000 |
-| Pakleno | 18000 | 11000 | 25000 |
+| Početnička (engl. *Beginner*) | 4000 | 3600 | 4500 |
+| Lagano (engl. *Easy*) | 4900 | 4300 | 5500 | 
+| Srednje (engl. *Medium*) | 6000 | 5300 | 6900 |
+| Zahtjevno (engl. *Tricky*) | 7600 | 6500 | 9300 |
+| Izazovno (engl. *Fiendish*)| 10000 | 8300 | 14000 |
+| Pakleno (engl. *Diabolical*)| 18000 | 11000 | 25000 |
 
 Napomena: Ovi rasponi vrijede za standardnu 9 * 9 zagonetku.
 
-Za evaluaciju težine, vidjeti [tehnike](Tehnike-rješavanja.md).
+Za evaluaciju težine, vidjeti [tehnike](https://github.com/LucijaZuzic/Sudoku/wiki/Tehnike-rješavanja).
 
 # Kako se stvara nasumična zagonetka tražene težine?
 

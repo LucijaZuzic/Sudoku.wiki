@@ -1,4 +1,4 @@
-# [Ogoljeni par (Naked Pair)](https://www.sudokuoftheday.com/techniques/naked-pairs-triples/ "Naked Pairs/Triples")
+# [Ogoljeni par (engl. *Naked Pair*)](https://www.sudokuoftheday.com/techniques/naked-pairs-triples/ "Naked Pairs/Triples")
 U retku 9 skup ćelija (9, 2) i (9, 7) zajedno može sadržavati jedino vrijednosti iz skupa {1, 5}, pa se taj skup vrijednosti sigurno nalazi unutar tog skupa ćelija u tom retku.
 
 ![np1](images/np1.png)
@@ -9,12 +9,12 @@ Možemo ukloniti mogućnost 1 iz ćelija (9, 1) i (9, 8).
 
 Slično pravilo vrijedi i za stupce, ne samo za retke, te za skupove ćelija i vrijednosti veće od 2. Bitno je samo da je veličina skupa ćelija jednaka veličini skupa mogućih vrijednosti koje one zajedno pokrivaju.
 
-# [Ogoljena trojka (Naked Triple)](https://www.sudokuoftheday.com/techniques/naked-pairs-triples/ "Naked Pairs/Triples")
+# [Ogoljena trojka (engl. *Naked Triple*)](https://www.sudokuoftheday.com/techniques/naked-pairs-triples/ "Naked Pairs/Triples")
 Evo primjera sa skupom vrijednosti {1, 3, 8} u ćelijama (2, 2), (4, 2) i (7, 2). Vrijednost 1 se može ukloniti iz ćelija (1, 2) i (3, 2), a vrijednost 3 se može ukloniti iz ćelije (5, 2).
 
 ![nt](images/nt.png)
 
-# [Ogoljena četvorka (Naked Quad)](https://www.sudokuoftheday.com/techniques/naked-pairs-triples/ "Naked Pairs/Triples")
+# [Ogoljena četvorka (engl. *Naked Quad*)](https://www.sudokuoftheday.com/techniques/naked-pairs-triples/ "Naked Pairs/Triples")
 Slično pravilo vrijedi i za kutije. U kutiji 3 skup četiri vrijednosti {1, 3, 5, 7} pokriven je ćelijama (1, 7), (1, 8), (1, 9) i (3, 9). Mogućnost 3 se može ukloniti iz ćelije (3, 8), vrijednost 5 se može ukloniti iz ćelija (2, 7) i (2, 8), a vrijednost 7 iz ćelije (3, 7).
 
 
@@ -134,7 +134,7 @@ public int nakedSetForRow (int firstRow, int firstCol, Set<Integer> sameRowCells
 // Analogne funkcije postoje za traženje ogoljenog skupa u stupcima i kutijama
 ```
 
-# [Skriveni par (Hidden Pair)](https://www.sudokuoftheday.com/techniques/hidden-pairs-triples/ "Hidden Pairs/Triples")	
+# [Skriveni par (engl. *Hidden Pair*)](https://www.sudokuoftheday.com/techniques/hidden-pairs-triples/ "Hidden Pairs/Triples")	
 
 Ova tehnika slična je kao tehnike Ogoljenih skupova, ali razlika je u tome što je podskup vrijednosti koji pokrivaju u ćelije "skriven" ili "zašumljen" drugim mogućim vrijednostima. Ovo pravilo također vrijedi za retke, stupce i kutije, te skupove od 2 ili više ćelija i vrijednosti.
 
@@ -142,7 +142,7 @@ Ova tehnika slična je kao tehnike Ogoljenih skupova, ali razlika je u tome što
 
 ![hp1](images/hp1.png)
 
-# [Skrivena trojka (Hidden Triple)](https://www.sudokuoftheday.com/techniques/hidden-pairs-triples/ "Hidden Pairs/Triples")	
+# [Skrivena trojka (engl. *Hidden Triple*)](https://www.sudokuoftheday.com/techniques/hidden-pairs-triples/ "Hidden Pairs/Triples")	
 Ćelije (5, 1), (5, 6) i (5, 8) jedine sadržavaju vrijednosti {1, 2, 6} u retku 5 pa možemo ukloniti ostale mogućnosti iz tih ćelija, odnosno iz ćelije (5, 1) uklanjamo mogućnost 5 i 8, a iz ćelije (5, 6) mogućnost 5.
 
 ![ht2](images/ht2.png)

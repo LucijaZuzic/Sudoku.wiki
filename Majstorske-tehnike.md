@@ -1,4 +1,4 @@
-# [X-krilo (X-Wing)](https://www.sudokuoftheday.com/techniques/x-wings "X-Wing")
+# [X-krilo (engl. *X-Wing*)](https://www.sudokuoftheday.com/techniques/x-wings/ "X-Wings")
 
 
 X-krilo se sastoji od dva retka i dva stupca koji čine zatvoreni lanac ćelija, na način da prvo redak povezuje dvije ćelije, a onda stupac iduće dvije i tako naizmjenično dok se zadnja ćelija ponovno ne poveže s početnom. Sve te ćelije moraju sadržavati istu moguću vrijednost koja ih povezuje, a uz nju mogu sadržavati samo još jednu mogućnost da bi u lancu definiranje vrijednosti jedne ćelije jednoznačno odredilo i vrijednosti ostalih ćelija .
@@ -13,7 +13,7 @@ Možemo ukloniti mogućnost 6 iz desnog stupca, pa u jednoj od ćelija tog stupc
 
 ![xwing](images/xwing.png)
 
-# [Sabljarka (Swordfish)](https://www.sudokuoftheday.com/techniques/swordfish "Swordfish")
+# [Sabljarka (engl. *Swordfish*)](https://www.sudokuoftheday.com/techniques/swordfish/ "Swordfish")
 
 Sabljarka se sastoji od tri retka i tri stupca koji čine zatvoreni lanac ćelija, na način da prvo redak povezuje dvije ćelije, a onda stupac iduće dvije i tako naizmjenično dok se zadnja ćelija ponovno ne poveže s početnom. Sve te ćelije moraju sadržavati istu moguću vrijednost koja ih povezuje, a uz nju mogu sadržavati samo još jednu mogućnost da bi u lancu definiranje vrijednosti jedne ćelije jednoznačno odredilo i vrijednosti ostalih ćelija .
 
@@ -25,7 +25,7 @@ Možemo ukloniti mogućnost 4 iz tih ostalih ćelija stupaca i redova, pa uklanj
 
 ![swordfish](images/swordfish.png)
 
-Moguće je naći i zatvoreni lanac koji se sastoji od 4 retka i 4 stupca, koji se ponekad naziva Meduza (Jellyfish), ali obično ćemo prije primjene te tehnike usojeti rješiti zagonetku nekom jednostavnijom tehnikom.
+Moguće je naći i zatvoreni lanac koji se sastoji od 4 retka i 4 stupca, koji se ponekad naziva Meduza (engl. *Jellyfish*), ali obično ćemo prije primjene te tehnike usojeti rješiti zagonetku nekom jednostavnijom tehnikom.
 
 ```java
 // Tražimo zatvorene lance ćelija
@@ -175,7 +175,7 @@ public int closedChain(Stack<Integer> cells, int beginCell, int direction, int r
     return 0;
 }
 ```
-# [Forsiranje ulančavanjem (Forcing Chains)](https://www.sudokuoftheday.com/techniques/forcing-chains "Forcing Chains")
+# [Forsiranje ulančavanjem (engl. *Forcing Chains*)](https://www.sudokuoftheday.com/techniques/forcing-chains "Forcing Chains")
 
 Forsiranje ulančavanjem funkcionira slično kao pogađanje, ali razlika je u tome što ne definiramo vrijednost jedne ćelije nego gledamo koje su moguće vrijednosti drugih ćelija ovisno o našem izboru. Ako neovisno o izboru vrijednosti u jednoj ćeliji neka druga ćelija uvijek mora imati istu vrijednost, kažemo da prva ćelija forsira tu vrijednost u drugoj ćeliji. Ova tehnika zahtjeva mnogo pisanja i brisanja na papiru, kao i pogađanje, te su lanci ponekad dugački i izgubimo se u postupku, ali na računalu je lako implementirati ovu tehniku na način sličan pogađanju. 
 
