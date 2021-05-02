@@ -166,45 +166,50 @@ Nakon što smo upisali sve dozvoljene mogućnosti u sve ćelije mreže, možemo 
 
 ```java
 public int singleCandidate() {
-    for (int i = 0; i < rows; i++){
-        for (int j = 0; j < cols; j++) {
-            if (temporary[i * cols + j] == 0) {
-                int possibility = 0;
-                for (int k = 0; k < cols; k++) {
-                    possibility += possibilities[i * cols + j][k];
-                }
-                if (possibility == 1) {
-                    difficultyScore += 100 * 1;
-                    changed++;
-                    unset--;
-                    for (int k = 0; k < cols; k++) {
-                        if (possibilities[i * cols + j][k] == 1) {		
-                            solvingInstructions += "Number " + String.valueOf(k + 1) + " the only value possible in cell (" + String.valueOf(i + 1) + ", " + String.valueOf(j + 1) + ").\n";
-                            if (showSteps == true) {
-                                instructionArea.setText(solvingInstructions);
-                                print();
-                                InformationBox.infoBox("Number " + String.valueOf(k + 1) + " the only value possible in cell (" + String.valueOf(i + 1) + ", " + String.valueOf(j + 1) + ")", "Solver");
-                            }
-                            temporary[i * cols + j] = k + 1;
-                            field[i * cols + j].setForeground(Color.BLACK);
-                            field[i * cols + j].setText(String.valueOf(k + 1));
-                            fixPencilmarks();
-                            break;
-                        }
-                    }
-                    if (unset == 0) {
-                        difficulty.setText(String.valueOf(difficultyScore) + " Postoji jedinstveno rješenje");
-                        return 1;
-                    }
-                    if (sequence() == 1) {
-                        difficulty.setText(String.valueOf(difficultyScore) + " Postoji jedinstveno rješenje");
-                        return 1;
-                    }
-
-                }
-            }
-        }
-    }
-    return 0;
+		// Upisujemo konačne vrijednosti u ćelije koje imaju samo jednu mogućnost
+	    for (int row = 0; row < rows; row++){
+	    	for (int col = 0; col < cols; col++) {
+	    		// Ako je već upisana konačna vrijednost, preskačemo ćeliju
+	    		if (temporary[row * cols + col] == 0) {
+	    			int possibility = 0;
+			    	for (int val = 0; val < cols; val++) {
+			    		possibility += possibilities[row * cols + col][val];
+				    }
+			    	// Ako je preostala samo jedna mogućnost za ćeliju, možemo ju upisati
+			    	if (possibility == 1) {
+			    		// Ova metoda rješavanja ima trošak 100
+			    		difficultyScore += 100;
+			    		unset--;
+				    	for (int val = 0; val < cols; val++) {
+				    		if (possibilities[row * cols + col][val] == 1) {		
+				    			// Dodajemo novi red u tekst uputa
+				    			solvingInstructions += "Broj " + String.valueOf(val + 1) + " je jedina moguća vrijednost ćelije (" + String.valueOf(row + 1) + ", " + String.valueOf(col + 1) + ").\n";
+				    			// Ako se prikazuje rješavanje korak po korak otvaramo novi prozor s uputama
+				    			if (showSteps == true) {
+		    		    		    instructionArea.setText(solvingInstructions);
+			    		    		print();
+			    	    			InformationBox.infoBox("Broj " + String.valueOf(val + 1) + " je jedina moguća vrijednost ćelije (" + String.valueOf(row + 1) + ", " + String.valueOf(col + 1) + ")", "Rješavač");
+		    		    		}
+			    		    	temporary[row * cols + col] = val + 1;
+		    		    		field[row * cols + col].setText(String.valueOf(val + 1));
+		    		    		// Ažuriramo moguće vrijednosti ostalih ćelija
+		    		    		fixPencilmarks();
+		    		    		break;
+				    		}
+					    }
+				    	// Ako smo postavili sve ćelije, prekidamo rješavanje
+			    		if (unset == 0) {
+			    			return 1;
+			    		}
+			    		// Ako nismo postavili sve ćelije, pozivamo sekvencu metoda za rješavanje, ako ona uspije sve rješiti, prekidamo rješavanje
+						if (sequence() == 1) {
+			    			return 1;
+						}
+			    	}
+	    		}
+	    	}
+	    }
+	    return 0;
+	}
 }
 ```

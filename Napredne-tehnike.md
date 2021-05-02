@@ -22,312 +22,116 @@ Slično pravilo vrijedi i za kutije. U kutiji 3 skup četiri vrijednosti {1, 3, 
 
 
 ```java
-public int nakedSetForRow (int i, int j, Set<Integer> sameRow) {
-    int num = i * cols + j;
-    for (int k = j + 1; k < cols; k++) {
-        int num2 = i * cols + k;
-        if (numPossibilities[num2] <= 1) {
-            continue;
-        }
-        int match = 0;
-        for (int kh = 0; kh < k; kh++) {
-            int num3 = i * cols + kh;
-            if (numPossibilities[num3] <= 1) {
-                continue;
-            }
-            if (num3 == num || sameRow.contains(num3)) {
-                for (int hg = 0; hg < cols; hg++) {
-                    if (possibilities[num2][hg] == 1 && possibilities[num3][hg] == 1 && !sameRow.contains(num2) && num2 != num) {
-                        match++;
-                        break;
-                    }
-                }
-            }
-        }
-        if (match == sameRow.size() + 1) {
-            Set<Integer> sameRow2 = new HashSet<Integer>();
-            for (int kh = 0; kh < rows * cols; kh++) {
-                if (sameRow.contains(kh)) {
-                    sameRow2.add(kh);
-                }
-            }
-            sameRow2.add(num2);
-            if (nakedSetForRow(i, j, sameRow2) == 1) {
-                difficulty.setText(String.valueOf(difficultyScore) + " Postoji jedinstveno rješenje");
-                return 1;
-            }
-        }
-        int matchStringLen = 0;
-        String ms = "";
-        for (int hg = 0; hg < cols; hg++) {
-            String c = "0";
-            for (int kh = 0; kh < cols; kh++) {
-                int num3 = i * cols + kh;
-                if (sameRow.contains(num3) || num3 == num) {
-                    if (possibilities[num3][hg] == 1) {
-                        c = "1";
-                        matchStringLen++;
-                        break;
-                    }
-                }
-            }
-            ms += c;
-        }
-        if (sameRow.size() == matchStringLen - 1 && sameRow.size() > 0) {
-            int numRemoved = 0;
-            for (int fg = 0; fg < cols; fg++) {
-                int num3 = i * cols + fg;
-                if (!sameRow.contains(num3) && num3 != num) {
-                    for (int hg = 0; hg < cols; hg++) {
-                        if (ms.charAt(hg) == '1' && possibilities[num3][hg] == 1 && temporary[num3] == 0) {
-                            if (numRemoved == 0) {
-						    	// upiši pojavu ogoljenog skupa, dodaj odgovarajuću težinu i upute za rješavanje
-                            }
-                            solvingInstructions += "Removing possibility " + String.valueOf(hg + 1) + " from cell (" + String.valueOf(num3 / cols + 1) + ", " + String.valueOf(num3 % cols + 1) + ").\n";
-                            if (showSteps == true) {
-                                instructionArea.setText(solvingInstructions);
-                                print();
-                                InformationBox.infoBox("Removing possibility " + String.valueOf(hg + 1) + " from cell (" + String.valueOf(num3 / cols + 1) + ", " + String.valueOf(num3 % cols + 1) + ").", "Solver");
-                            }
-                            possibilities[num3][hg] = 0;
-                            numRemoved++;
-                        }
-                    }
-                }
-            }
-            if (numRemoved == 0) {
-                continue;
-            }
-            if (sequence() == 1) {
-                difficulty.setText(String.valueOf(difficultyScore) + " Postoji jedinstveno rješenje");
-                return 1;
-            }
-        }
-    }
-    return 0;
+// Tražimo ogoljeni skup u retcima
+// firstRow - redak u kojem se nalazi ishodišna ćelija kojoj smo tražili ćelije koje sadrže neku od istih mogućih vrijednosti kao i ona
+// firstCol - stupac u kojem se nalazi ishodišna ćelija kojoj smo tražili ćelije koje sadrže neku od istih mogućih vrijednosti kao i ona
+// sameRowCells - skup brojeva ćelija koje bi se mogle nalaziti u ogoljenom skupu
+public int nakedSetForRow (int firstRow, int firstCol, Set<Integer> sameRowCells) {
+	// Ako je skup veći od ograničene duljine, nastavljamo dalje
+	if (sameRowCells.size() >= depthLimit) {
+		return 0;
+	}
+	int firstCell = firstRow * cols + firstCol;
+	// Pretražujemo sve nove ćelije u istom redu kao ishodište, ali u većim stupcima, da izbjegnemo ponavljanje
+	for (int nextColInRow = firstCol + 1; nextColInRow < cols; nextColInRow++) {
+		int newToSet = firstRow * cols + nextColInRow;
+		if (numPossibilities[newToSet] <= 1) {
+			continue;
+		}
+		int match = 0;
+		// Pretražujemo sve ćelije koje su već u ogoljenom skupu, a one se nalaze prije ćelije koju dodajemo
+		for (int previousColInRow = 0; previousColInRow < nextColInRow; previousColInRow++) {
+			int alreadyInSet = firstRow * cols + previousColInRow;
+			if (numPossibilities[alreadyInSet] <= 1) {
+				continue;
+			}
+			if (alreadyInSet == firstCell || sameRowCells.contains(alreadyInSet)) {
+				for (int val = 0; val < cols; val++) {
+					// Provjeravamo podudara li se nova ćelija sa svakom od ćelija koje bi se mogle nalaziti u ogoljenom skupu i s ishodišnom ćelijom u barem jednoj od mogućih vrijednosti
+					if (possibilities[newToSet][val] == 1 && possibilities[alreadyInSet][val] == 1 && !sameRowCells.contains(newToSet) && newToSet != firstCell) {
+						match++;
+						break;
+					}
+				}
+			}
+		}
+		// Ako se nova ćelija podudara sa svim ćelijama u ogoljenom skupu i s ishodišnom ćelijom, možemo ju dodati u skriveni skup
+		if (match == sameRowCells.size() + 1) {
+			Set<Integer> sameRowCellsNextIteration = new HashSet<Integer>();
+			for (int numCell = 0; numCell < rows * cols; numCell++) {
+				if (sameRowCells.contains(numCell)) {
+					sameRowCellsNextIteration.add(numCell);
+				}
+			}
+			sameRowCellsNextIteration.add(newToSet);
+			// Za svaku ćeliju koju dodajemo u ogoljeni skup pokrećemo rekurziju, a u postojećemo pozivu funkcije nastavljamo bez da ju dodamo
+			if (nakedSetForRow(firstRow, firstCol, sameRowCellsNextIteration) == 1) {
+				return 1;
+			}
+		}
+		// Preborajavamo vrijednosti koje pokriva ogoljeni skup ćelija u obliku niza znakova 0 i 1
+		int matchStringLen = 0;
+		String matchString = "";
+		for (int val = 0; val < cols; val++) {
+			String containsVal = "0";
+			for (int col = 0; col < cols; col++) {
+				int alreadyInSet = firstRow * cols + col;
+				if (sameRowCells.contains(alreadyInSet) || alreadyInSet == firstCell) {
+					// Ako neka od ćelija u ogoljenom skupu pokriva vrijednost, dodajemo znak 1
+					if (possibilities[alreadyInSet][val] == 1) {
+						containsVal = "1";
+						matchStringLen++;
+						break;
+					}
+				}
+			}
+			matchString += containsVal;
+		}
+		// Ako ogoljeni skup pokriva jednako vrijednosti koliko sadrži ćelija te nije prazan skup, to je ispravan ogoljeni skup
+		if (sameRowCells.size() == matchStringLen - 1 && sameRowCells.size() > 0) {
+			int numRemoved = 0;
+			for (int col = 0; col < cols; col++) {
+				int notInSet = firstRow * cols + col;
+				// Ako ćelija nije u ogoljenom skupu možda joj možemo ukloniti neku od mogućnosti
+				if (!sameRowCells.contains(notInSet) && notInSet != firstCell) {
+					for (int val = 0; val < cols; val++) {
+						// Ako ćelija sadrži moguću vrijednost koju pokriva ogoljeni skup, možemo ukloniti tu mogućnost
+						if (matchString.charAt(val) == '1' && possibilities[notInSet][val] == 1 && temporary[notInSet] == 0) {
+							// Isti uočeni ogoljeni skup boduje se samo jednom, iako rezultira uklanjanjem više mogućnosti
+							if (numRemoved == 0) {
+								difficultySettingNaked(sameRowCells, matchString, firstRow, "redu", firstCell);
+							}
+							// Dodajemo novi red za uklanjanje mogućnosti u tekst uputa
+							solvingInstructions += "Uklanjam mogućnost " + String.valueOf(val + 1) + " iz ćelije (" + String.valueOf(notInSet / cols + 1) + ", " + String.valueOf(notInSet % cols + 1) + ").\n";
+							// Ako se prikazuje rješavanje korak po korak otvaramo novi prozor s uputama
+							if (showSteps == true) {
+								instructionArea.setText(solvingInstructions);
+								print();
+								InformationBox.infoBox("Uklanjam mogućnost " + String.valueOf(val + 1) + " iz ćelije (" + String.valueOf(notInSet / cols + 1) + ", " + String.valueOf(notInSet % cols + 1) + ").", "Rješavač");
+							}
+							possibilities[notInSet][val] = 0;
+							// Ukloni mogućnosti prema odnosima veće-manje
+							setMaxPossibility(notInSet);
+							// Ukloni mogućnosti prema odnosima manje-veće
+							setMinPossibility(notInSet);
+							// Ako nismo postavili sve ćelije, pozivamo sekvencu metoda za rješavanje, ako ona uspije sve rješiti, prekidamo rješavanje
+							if (sequence() == 1) {
+								return 1;
+							}
+							numRemoved++;
+						}
+					}
+				}
+			}
+			if (numRemoved == 0) {
+				continue;
+			}
+		}
+	}
+	return 0;
 }
 
-public int nakedSetForCol (int i, int j, Set<Integer> sameColumn) {
-    int num = i * cols + j;
-    for (int k = i + 1; k < rows; k++) {
-        int num2 = k * cols + j;
-        if (numPossibilities[num2] <= 1) {
-            continue;
-        }
-        int match = 0;
-        for (int kh = 0; kh < k; kh++) {
-            int num3 = kh * cols + j;
-            if (numPossibilities[num3] <= 1) {
-                continue;
-            }
-            if (num3 == num || sameColumn.contains(num3)) {
-                for (int hg = 0; hg < cols; hg++) {
-                    if (possibilities[num2][hg] == 1 && possibilities[num3][hg] == 1 && !sameColumn.contains(num2) && num2 != num) {
-                        match++;
-                        break;
-                    }
-                }
-            }
-        }
-        if (match == sameColumn.size() + 1) {
-            Set<Integer> sameColumn2 = new HashSet<Integer>();
-            for (int kh = 0; kh < rows * cols; kh++) {
-                if (sameColumn.contains(kh)) {
-                    sameColumn2.add(kh);
-                }
-            }
-            sameColumn2.add(num2);
-            if (nakedSetForCol(i, j, sameColumn2) == 1) {
-                difficulty.setText(String.valueOf(difficultyScore) + " Postoji jedinstveno rješenje");
-                return 1;
-            }
-        }
-        int matchStringLen = 0;
-        String ms = "";
-        for (int hg = 0; hg < cols; hg++) {
-            String c = "0";
-            for (int kh = 0; kh < rows; kh++) {
-                int num3 = kh * cols + j;
-                if (sameColumn.contains(num3) || num3 == num) {
-                    if (possibilities[num3][hg] == 1) {
-                        c = "1";
-                        matchStringLen++;
-                        break;
-                    }
-                }
-            }
-            ms += c;
-        }
-        if (sameColumn.size() == matchStringLen - 1 && sameColumn.size() > 0) {
-            int numRemoved = 0;
-            for (int fg = 0; fg < rows; fg++) {
-                int num3 = fg * cols + j;
-                if (!sameColumn.contains(num3) && num3 != num) {
-                    for (int hg = 0; hg < cols; hg++) {
-                        if (ms.charAt(hg) == '1' && possibilities[num3][hg] == 1 && temporary[num3] == 0) {
-                            if (numRemoved == 0) {
-						    	// upiši pojavu ogoljenog skupa, dodaj odgovarajuću težinu i upute za rješavanje
-                            }
-                            solvingInstructions += "Removing possibility " + String.valueOf(hg + 1) + " from cell (" + String.valueOf(num3 / cols + 1) + ", " + String.valueOf(num3 % cols + 1) + ").\n";
-                            if (showSteps == true) {
-                                instructionArea.setText(solvingInstructions);
-                                print();
-                                InformationBox.infoBox("Removing possibility " + String.valueOf(hg + 1) + " from cell (" + String.valueOf(num3 / cols + 1) + ", " + String.valueOf(num3 % cols + 1) + ").", "Solver");
-                            }
-                            possibilities[num3][hg] = 0;
-                            numRemoved++;
-                        }
-                    }
-                }
-            }
-            if (numRemoved == 0) {
-                continue;
-            }
-            if (sequence() == 1) {
-                difficulty.setText(String.valueOf(difficultyScore) + " Postoji jedinstveno rješenje");
-                return 1;
-            }
-        }
-    }
-    return 0;
-}
-
-public int nakedSetForBox(int i, int j, Set<Integer> sameBox) {
-    int num = i * cols + j;
-    for (int k = num + 1; k < rows * cols; k++) {
-        if (boxNumber[k] != boxNumber[num]) {
-            continue;
-        }
-        if (numPossibilities[k] <= 1) {
-            continue;
-        }
-        int match = 0;
-        for (int k2 = 0; k2 < k; k2++) {
-            if (boxNumber[k2] != boxNumber[num]) {
-                continue;
-            }
-            if (numPossibilities[k2] <= 1) {
-                continue;
-            }
-            if (k2 == num || sameBox.contains(k2)) {
-                for (int hg = 0; hg < cols; hg++) {
-                    if (possibilities[k][hg] == 1 && possibilities[k2][hg] == 1 && !sameBox.contains(k) && k != num) {
-                        match++;
-                        break;
-                    }
-                }
-            }
-        }
-        if (match == sameBox.size() + 1) {
-            Set<Integer> sameBox2 = new HashSet<Integer>();
-            for (int kh = 0; kh < rows * cols; kh++) {
-                if (sameBox.contains(kh)) {
-                    sameBox2.add(kh);
-                }
-            }
-            sameBox2.add(k);
-            if (nakedSetForBox(i, j, sameBox2) == 1) {
-                difficulty.setText(String.valueOf(difficultyScore) + " Postoji jedinstveno rješenje");
-                return 1;
-            }
-        }
-        int matchStringLen = 0;
-        String ms = "";
-        for (int hg = 0; hg < cols; hg++) {
-            String c = "0";
-            for (int kh = 0; kh < rows * cols; kh++) {
-                if (boxNumber[num] != boxNumber[kh]) {
-                    continue;
-                }
-                if (sameBox.contains(kh) || kh == num) {
-                    if (possibilities[kh][hg] == 1) {
-                        c = "1";
-                        matchStringLen++;
-                        break;
-                    }
-                }
-            }
-            ms += c;
-        }
-        if (sameBox.size() == matchStringLen - 1 && sameBox.size() > 0) {
-            int numRemoved = 0;
-            for (int fg = 0; fg < rows * cols; fg++) {
-                int num3 = fg;
-                if (boxNumber[num] != boxNumber[num3]) {
-                    continue;
-                }
-                if (!sameBox.contains(num3) && num3 != num) {
-                    for (int hg = 0; hg < cols; hg++) {
-                        if (ms.charAt(hg) == '1' && possibilities[num3][hg] == 1 && temporary[num3] == 0) {
-                            if (numRemoved == 0) {
-						    	// upiši pojavu ogoljenog skupa, dodaj odgovarajuću težinu i upute za rješavanje
-                            }
-                            solvingInstructions += "Removing possibility " + String.valueOf(hg + 1) + " from cell (" + String.valueOf(num3 / cols + 1) + ", " + String.valueOf(num3 % cols + 1) + ").\n";
-                            if (showSteps == true) {
-                                instructionArea.setText(solvingInstructions);
-                                print();
-                                InformationBox.infoBox("Removing possibility " + String.valueOf(hg + 1) + " from cell (" + String.valueOf(num3 / cols + 1) + ", " + String.valueOf(num3 % cols + 1) + ").", "Solver");
-                            }
-                            possibilities[num3][hg] = 0;
-                            numRemoved++;
-                        }
-                    }
-                }
-            }
-            if (numRemoved == 0) {
-                continue;
-            }
-            if (sequence() == 1) {
-                difficulty.setText(String.valueOf(difficultyScore) + " Postoji jedinstveno rješenje");
-                return 1;
-            }
-        }
-    }
-    return 0;
-}
-
-public int nakedSet() {
-    numPossibilities = new int[rows * cols];
-    
-    for (int i = 0; i < rows; i++){
-        for (int j = 0; j < cols; j++) {
-            int num = i * cols + j;
-            numPossibilities[num] = 0;
-            for (int k = 0; k < cols; k++) {
-                numPossibilities[num] += possibilities[i * cols + j][k];
-            }
-        }
-    }
-    for (int i = 0; i < rows; i++){
-        for (int j = 0; j < cols; j++) {
-            int num = i * cols + j;
-            if (numPossibilities[num] <= 1) {
-                continue;
-            }
-            if (temporary[num] != 0) {
-                continue;
-            }
-            Set<Integer> sameRow = new HashSet<Integer>();
-            if (nakedSetForRow(i, j, sameRow) == 1) {
-                difficulty.setText(String.valueOf(difficultyScore) + " Postoji jedinstveno rješenje");
-                return 1;
-            }
-
-            Set<Integer> sameColumn = new HashSet<Integer>();
-            if (nakedSetForCol(i, j, sameColumn) == 1) {
-                difficulty.setText(String.valueOf(difficultyScore) + " Postoji jedinstveno rješenje");
-                return 1;
-            }
-
-            Set<Integer> sameBox = new HashSet<Integer>();
-            if (nakedSetForBox(i, j, sameBox) == 1) {
-                difficulty.setText(String.valueOf(difficultyScore) + " Postoji jedinstveno rješenje");
-                return 1;
-            }
-        }
-    }
-    return 0;
-}
+// Analogne funkcije postoje za traženje ogoljenog skupa u stupcima i kutijama
 ```
 
 # [Skriveni par (Hidden Pair)](https://www.sudokuoftheday.com/techniques/hidden-pairs-triples/ "Hidden Pairs/Triples")	
@@ -344,327 +148,106 @@ Ova tehnika slična je kao tehnike Ogoljenih skupova, ali razlika je u tome što
 ![ht2](images/ht2.png)
 
 ```java
-public int hiddenSetForRow(int k1, int i, Set<Integer> sameRowValues) {
-		for (int k = k1 + 1; k < cols; k++) {
-			if (k == k1 || sameRowValues.contains(k)) {
-    			continue;
-    		}
-    		int match = 0;
-    		for (int kh = 0; kh < cols; kh++) {
-    			if (kh == k1 || sameRowValues.contains(kh)) {
-		    		for (int hg = 0; hg < cols; hg++) {
-		    			if (valuePos[k].charAt(hg) == '1' && valuePos[kh].charAt(hg) == '1') {
-		    				match++;
-		    				break;
-		    			}
-		    		}
-    			}
-    		}
-    		if (match == sameRowValues.size() + 1) {
-    			Set<Integer> sameRowValues2 = new HashSet<Integer>();
-        		for (int kh = 0; kh < cols; kh++) {
-        			if (sameRowValues.contains(kh)) {
-        				sameRowValues2.add(kh);
-        			}
-        		}
-				sameRowValues2.add(k);
-				if (hiddenSetForRow(k1, i, sameRowValues2) == 1) {
-	    			difficulty.setText(String.valueOf(difficultyScore) + " Postoji jedinstveno rješenje");
-	    			return 1;
-				}
-    		}
-	    	int matchStringLen = 0;
-	    	String ms = "";
-	    	for (int hg = 0; hg < cols; hg++) {
-	    		String c = "0";
-	    		for (int kh = 0; kh < cols; kh++) {
-	    			if (kh == k1 || sameRowValues.contains(kh)) {
-				    	if (valuePos[kh].charAt(hg) == '1') {
-				    		c = "1";
-				    		matchStringLen++;
-				    		break;
-				    	}
-	    			}
-	    		}
-	    		ms += c;
-    		}
-	    	if (sameRowValues.size() == matchStringLen - 1 && sameRowValues.size() > 0) {
-	    		int numRemoved = 0;
-				for (int q = 0; q < cols; q++) {
-					if (ms.charAt(q) == '1') {
-						 for (int k2 = 0; k2 < cols; k2++) {
-							if (!sameRowValues.contains(k2) && k2 != k1 && possibilities[i * cols + q][k2] == 1) {
-						    	if (numRemoved == 0) {
-						    		// upiši pojavu skrivenog skupa, dodaj odgovarajuću težinu i upute za rješavanje
-						    	}		    			    		
-								solvingInstructions += "Removing possibility " + String.valueOf(k2 + 1) + " from cell (" + String.valueOf(i + 1) + ", " + String.valueOf(q + 1) + ").\n" ;
-								if (showSteps == true) {
-					    		    instructionArea.setText(solvingInstructions);
-			    		    		print();
-			    	    			InformationBox.infoBox("Removing possibility " + String.valueOf(k2 + 1) + " from cell (" + String.valueOf(i + 1) + ", " + String.valueOf(q + 1) + ").", "Solver");
-					    		}
-			    				possibilities[i * cols + q][k2] = 0;
-					    		numRemoved++;
-							} 
-						}
-					}
-				}
-	    		if (numRemoved == 0) {
-	    			continue;
-	    		}
-				if (sequence() == 1) {
-	    			difficulty.setText(String.valueOf(difficultyScore) + " Postoji jedinstveno rješenje");
-	    			return 1;
-				}
-	    	}
-		}
+// Tražimo skriveni skup u retcima
+// firstVal - ishodišna vrijednost skrivenog skupa kojoj smo tražili vrijednosti koje se nalaze kao mogućnosti u nekoj od istih ćelija kao i ona
+// firstRow - redak u kojem tražimo skriveni skup
+// setRowValues - skup vrijednosti koji bi mogli biti pokrivene skrivenim skupom u redu
+public int hiddenSetForRow(int firstVal, int firstRow, Set<Integer> sameRowValues) {
+	// Ako je skup veći od ograničene duljine, nastavljamo dalje
+	if (sameRowValues.size() >= depthLimit) {
 		return 0;
 	}
-	
-	public int hiddenSetForCol(int k1, int i, Set<Integer> sameColValues) {	
-		for (int k = k1 + 1; k < cols; k++) {
-			if (k == k1 || sameColValues.contains(k)) {
+	// Pretražujemo sve nove vrijednosti veće od ishodišne, da izbjegnemo ponavljanje
+	for (int newToSet = firstVal + 1; newToSet < cols; newToSet++) {
+		if (newToSet == firstVal || sameRowValues.contains(newToSet)) {
+			continue;
+		}
+		int match = 0;
+		// Pretražujemo sve vrijednosti koje su već u skrivenom skupu
+		for (int alreadyInSet = 0; alreadyInSet < cols; alreadyInSet++) {
+			if (alreadyInSet == firstVal || sameRowValues.contains(alreadyInSet)) {
+				for (int positionInRow = 0; positionInRow < cols; positionInRow++) {
+					// Provjeravamo podudara li se nova vrijednost sa svakom od vrijednosti koje bi mogle biti pokrivene skrivenim skupom i s ishodišnom vrjednošću u barem jednoj od mogućih ćelija
+					if (valuePos[newToSet].charAt(positionInRow) == '1' && valuePos[alreadyInSet].charAt(positionInRow) == '1') {
+						match++;
+						break;
+					}
+				}
+			}
+		}
+		// Ako se nova vrijednost nalazi kao mogućnosti u zajedničkoj ćeliji sa svakom od vrijednosti u skrivenom skupu i s ishodišnom vrijednošću, možemo ju dodati u skriveni skup
+		if (match == sameRowValues.size() + 1) {
+			Set<Integer> sameRowValuesNextIteration = new HashSet<Integer>();
+			for (int val = 0; val < cols; val++) {
+				if (sameRowValues.contains(val)) {
+					sameRowValuesNextIteration.add(val);
+				}
+			}
+			sameRowValuesNextIteration.add(newToSet);
+			// Za svaku ćeliju koju dodajemo u skriveni skup pokrećemo rekurziju, a u postojećemo pozivu funkcije nastavljamo bez da ju dodamo
+			if (hiddenSetForRow(firstVal, firstRow, sameRowValuesNextIteration) == 1) {
+				return 1;
+			}
+		}
+		// Preborajavamo ćelije koje pokrivaju vrijednosti skrivenog skupa u obliku niza znakova 0 i 1
+		int matchStringLen = 0;
+		String matchString = "";
+		for (int col = 0; col < cols; col++) {
+			String containsCell = "0";
+			for (int val = 0; val < cols; val++) {
+				if (val == firstVal || sameRowValues.contains(val)) {
+					// Ako neka od vrijednosti u skrivenom skupu može biti u određenom stupcu unutar reda, dodajemo znak 1
+					if (valuePos[val].charAt(col) == '1') {
+						containsCell = "1";
+						matchStringLen++;
+						break;
+					}
+				}
+			}
+			matchString += containsCell;
+		}
+		// Ako skriveni skup pokriva jednako vrijednosti koliko sadrži ćelija te nije prazan skup, to je ispravan skriveni skup
+		if (sameRowValues.size() == matchStringLen - 1 && sameRowValues.size() > 0) {
+			int numRemoved = 0;
+			for (int col = 0; col < cols; col++) {
+				// Ako je ćelija u skrivenom skupu možda joj možemo ukloniti neku od mogućnosti
+				if (matchString.charAt(col) == '1') {
+						for (int val = 0; val < cols; val++) {
+						// Ako ćelija sadrži moguću vrijednost koju ne pokriva skriveni skup, možemo ukloniti tu mogućnost
+						if (!sameRowValues.contains(val) && val != firstVal && possibilities[firstRow * cols + col][val] == 1) {
+							// Isti uočeni skriveni skup boduje se samo jednom, iako rezultira uklanjanjem više mogućnosti
+							if (numRemoved == 0) {
+								difficultySettingHidden(sameRowValues, matchString, matchStringLen, firstRow, "redu", firstVal);
+							}		    			    		
+							// Dodajemo novi red za uklanjanje mogućnosti u tekst uputa
+							solvingInstructions += "Uklanjam mogućnost " + String.valueOf(val + 1) + " iz ćelije (" + String.valueOf(firstRow + 1) + ", " + String.valueOf(col + 1) + ").\n" ;
+							// Ako se prikazuje rješavanje korak po korak otvaramo novi prozor s uputama
+							if (showSteps == true) {
+								instructionArea.setText(solvingInstructions);
+								print();
+								InformationBox.infoBox("Uklanjam mogućnost " + String.valueOf(val + 1) + " iz ćelije (" + String.valueOf(firstRow + 1) + ", " + String.valueOf(col + 1) + ").", "Rješavač");
+							}
+							possibilities[firstRow * cols + col][val] = 0;
+							// Ukloni mogućnosti prema odnosima veće-manje
+							setMaxPossibility(firstRow * cols + col);
+							// Ukloni mogućnosti prema odnosima manje-veće
+							setMinPossibility(firstRow * cols + col);
+							// Ako nismo postavili sve ćelije, pozivamo sekvencu metoda za rješavanje, ako ona uspije sve rješiti, prekidamo rješavanje
+							if (sequence() == 1) {
+								return 1;
+							}
+							numRemoved++;
+						} 
+					}
+				}
+			}
+			if (numRemoved == 0) {
 				continue;
 			}
-			int match = 0;
-			for (int kh = 0; kh < cols; kh++) {
-				if (kh == k1 || sameColValues.contains(kh)) {
-		    		for (int hg = 0; hg < cols; hg++) {
-		    			if (valuePos[k].charAt(hg) == '1' && valuePos[kh].charAt(hg) == '1') {
-		    				match++;
-		    				break;
-		    			}
-		    		}
-				}
-			}
-    		if (match == sameColValues.size() + 1) {
-    			Set<Integer> sameColValues2 = new HashSet<Integer>();
-        		for (int kh = 0; kh < cols; kh++) {
-        			if (sameColValues.contains(kh)) {
-        				sameColValues2.add(kh);
-        			}
-        		}
-        		sameColValues2.add(k);
-				if (hiddenSetForCol(k1, i, sameColValues2) == 1) {
-	    			difficulty.setText(String.valueOf(difficultyScore) + " Postoji jedinstveno rješenje");
-	    			return 1;
-				}
-    		}
-	    	int matchStringLen = 0;
-	    	String ms = "";
-	    	for (int hg = 0; hg < cols; hg++) {
-	    		String c = "0";
-	    		for (int kh = 0; kh < cols; kh++) {
-	    			if (kh == k1 || sameColValues.contains(kh)) {
-				    	if (valuePos[kh].charAt(hg) == '1') {
-				    		c = "1";
-				    		matchStringLen++;
-				    		break;
-				    	}
-	    			}
-	    		}
-	    		ms += c;
-    		}
-	    	if (sameColValues.size() == matchStringLen - 1 && sameColValues.size() > 0) {
-				int numRemoved = 0;
-				for (int q = 0; q < rows; q++) {
-					if (ms.charAt(q) == '1') {
-						for (int k2 = 0; k2 < cols; k2++) {
-							if (!sameColValues.contains(k2) && k2 != k1 && possibilities[q * cols + i][k2] == 1) {
-						    	if (numRemoved == 0) {
-                                    // upiši pojavu skrivenog skupa, dodaj odgovarajuću težinu i upute za rješavanje
-						    	}		    			    	    		
-								solvingInstructions += "Removing possibility " + String.valueOf(k2 + 1) + " from cell (" + String.valueOf(q + 1) + ", " + String.valueOf(i + 1) + ").\n";
-								if (showSteps == true) {
-					    		    instructionArea.setText(solvingInstructions);
-			    		    		print();
-			    	    			InformationBox.infoBox("Removing possibility " + String.valueOf(k2 + 1) + " from cell (" + String.valueOf(q + 1) + ", " + String.valueOf(i + 1) + ").", "Solver");
-					    		}
-								possibilities[q * cols + i][k2] = 0;
-			    				numRemoved++;
-							}
-						}
-					}
-				}
-	    		if (numRemoved == 0) {
-	    			continue;
-	    		}
-				if (sequence() == 1) {
-	    			difficulty.setText(String.valueOf(difficultyScore) + " Postoji jedinstveno rješenje");
-	    			return 1;
-				}
-			}
 		}
-		return 0;
 	}
-	
-	public int hiddenSetForBox(int k1, int i, Set<Integer> sameBoxValues) {	
-		for (int k = k1 + 1; k < cols; k++) {
-			if (k == k1 || sameBoxValues.contains(k)) {
-				continue;
-			}
-			int match = 0;
-			for (int kh = 0; kh < cols; kh++) {
-				if (kh == k1 || sameBoxValues.contains(kh)) {
-		    		for (int hg = 0; hg < cols; hg++) {
-		    			if (valuePos[k].charAt(hg) == '1' && valuePos[kh].charAt(hg) == '1') {
-		    				match++;
-		    				break;
-		    			}
-		    		}
-				}
-			}
-    		if (match == sameBoxValues.size() + 1) {
-    			Set<Integer> sameBoxValues2 = new HashSet<Integer>();
-        		for (int kh = 0; kh < cols; kh++) {
-        			if (sameBoxValues.contains(kh)) {
-        				sameBoxValues2.add(kh);
-        			}
-        		}
-        		sameBoxValues2.add(k);
-				if (hiddenSetForBox(k1, i, sameBoxValues2) == 1) {
-	    			difficulty.setText(String.valueOf(difficultyScore) + " Postoji jedinstveno rješenje");
-	    			return 1;
-				}
-			}
-	    	int matchStringLen = 0;
-	    	String ms = "";
-	    	for (int hg = 0; hg < cols; hg++) {
-	    		String c = "0";
-	    		for (int kh = 0; kh < cols; kh++) {
-	    			if (kh == k1 || sameBoxValues.contains(kh)) {
-				    	if (valuePos[kh].charAt(hg) == '1') {
-				    		c = "1";
-				    		matchStringLen++;
-				    		break;
-				    	}
-	    			}
-	    		}
-	    		ms += c;
-    		}
-	    	if (sameBoxValues.size() == matchStringLen - 1 && sameBoxValues.size() > 0) {
-				int q = -1;
-				int numRemoved = 0;
-				for (int y = 0; y < rows * cols; y++) {
-		    		if (i != boxNumber[y]) {
-		    			continue;
-		    		} else {
-		    			q++;
-		    		}
-					if (ms.charAt(q) == '1') {
-						for (int k2 = 0; k2 < cols; k2++) {
-							if (!sameBoxValues.contains(k2) && k2 != k1 && possibilities[y][k2] == 1) {
-						    	if (numRemoved == 0) {
-						    		// upiši pojavu skrivenog skupa, dodaj odgovarajuću težinu i upute za rješavanje
-						    	}		 
-								solvingInstructions += "Removing possibility " + String.valueOf(k2 + 1) + " from cell (" + String.valueOf(y / cols + 1) + ", " + String.valueOf(y % cols + 1) + ").\n";
-								if (showSteps == true) {
-					    		    instructionArea.setText(solvingInstructions);
-			    		    		print();
-			    	    			InformationBox.infoBox("Removing possibility " + String.valueOf(k2 + 1) + " from cell (" + String.valueOf(y / cols + 1) + ", " + String.valueOf(y % cols + 1) + ").", "Solver");
-					    		}
-								possibilities[y][k2] = 0;
-			    				numRemoved++;
-							}
-						}
-					}
-				}
-	    		if (numRemoved == 0) {
-	    			continue;
-	    		}
-				if (sequence() == 1) {
-	    			difficulty.setText(String.valueOf(difficultyScore) + " Postoji jedinstveno rješenje");
-	    			return 1;
-				}
-			}
-		}
-		return 0;
-	}
-	
-	
-	public int hiddenSet() {
-	    for (int i = 0; i < rows; i++){
-    		for (int k = 0; k < cols; k++) {
-    			valuePos[k] = "";
-    			numPos[k] = 0;
-    		}
-	    	for (int j = 0; j < cols; j++) {
-	    		for (int k = 0; k < cols; k++) {
-	    			if (possibilities[i * cols + j][k] == 1 && temporary[i * cols + j] == 0) {
-	    				valuePos[k] += "1";
-	    				numPos[k]++;
-	    			} else {
-	    				valuePos[k] += "0";
-	    			}
-	    		}
-		    }
-			for (int k1 = 0; k1 < cols; k1++) {
-				Set<Integer> sameRowValues = new HashSet<Integer>();
-				if (hiddenSetForRow(k1, i, sameRowValues) == 1) {
-					if (sequence() == 1) {
-		    			difficulty.setText(String.valueOf(difficultyScore) + " Postoji jedinstveno rješenje");
-		    			return 1;
-					}
-				}
-			}
-		}
+	return 0;
+}
 
-	    for (int i = 0; i < cols; i++){
-    		for (int k = 0; k < rows; k++) {
-    			valuePos[k] = "";
-    			numPos[k] = 0;
-    		}
-	    	for (int j = 0; j < rows; j++) {
-	    		for (int k = 0; k < cols; k++) {
-	    			if (possibilities[j * cols + i][k] == 1 && temporary[j * cols + i] == 0) {
-	    				valuePos[k] += "1";
-	    				numPos[k]++;
-	    			} else {
-	    				valuePos[k] += "0";
-	    			}
-	    		}
-		    }
-			for (int k1 = 0; k1 < cols; k1++) {
-				Set<Integer> sameColValues = new HashSet<Integer>();
-				if (hiddenSetForCol(k1, i, sameColValues) == 1) {
-    				if (sequence() == 1) {
-    	    			difficulty.setText(String.valueOf(difficultyScore) + " Postoji jedinstveno rješenje");
-    	    			return 1;
-    				}
-				}
-			}
-		}
-
-	    for (int i = 0; i < cols; i++){
-			for (int k = 0; k < cols; k++) {
-				valuePos[k] = "";
-				numPos[k] = 0;
-			}
-	    	for (int j = 0; j < rows * cols; j++) {
-	    		if (i != boxNumber[j]) {
-	    			continue;
-	    		}
-	    		for (int k = 0; k < cols; k++) {
-	    			if (possibilities[j][k] == 1 && temporary[j] == 0) {
-	    				valuePos[k] += "1";
-	    				numPos[k]++;
-	    			} else {
-	    				valuePos[k] += "0";
-	    			}
-	    		}
-		    }
-	    	
-			for (int k1 = 0; k1 < cols; k1++) {
-				Set<Integer> sameBoxValues = new HashSet<Integer>();
-				if (hiddenSetForBox(k1, i, sameBoxValues) == 1) {
-    				if (sequence() == 1) {
-    	    			difficulty.setText(String.valueOf(difficultyScore) + " Postoji jedinstveno rješenje");
-    	    			return 1;
-    				}
-				}
-			}
-	    }
-
-		return 0;
-	}
+// Analogne funkcije postoje za traženje skrivenog skupa u stupcima i kutijama
 ```
