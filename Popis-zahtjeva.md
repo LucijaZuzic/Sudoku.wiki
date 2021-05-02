@@ -84,6 +84,10 @@ Alat za dizajn zagonetki zadane težine dodaje alatu za dizajn rješivih zagonet
 
 Korisnik, nakon odabira dimenzija mreže, dobiva sučelje koje sadrži navedenu mrežu podijeljenu na pravilne kutije, ali bez upisanih vrijednosti. Na raspolaganju ima odabir između više boja pa naizmjeničnim bojanjem pozadine ćelija odredi kutije u mreži. Trenutačno su na raspolaganju korisniku četiri boje pozadine, svaka sa pripadajućim gumbom. Boje su crna, siva, tamno siva i svjetlo siva. Ukoliko korisnik odredi premaleni ili preveliki broj kutija ili u nekoj kutiji ima premalo ili previše znamenki, bit će mu onemogućen nastavak dizajniranja zagonetke dok ne ispravi grešku. Novi prozor će se pojaviti i upozoriti ga na to. 
 
+Možemo i uključiti i isključiti uvjet jedinstvene dijagonale, koja će biti označena magenta bojom obruba.
+
+Možmo dodavati i uklanjati uvjet veće manje između bilo koje dvije susjedne ćelije, ali pri tome moramo paziti da je zagonetka koju smo stvorili još uvjek rješiva i da uvjeti nisu kontradiktorni. Uvjet je zabilježen strelicom na obrubu ćelije. Prvo se odabire veća, a onda manja ćelija. Odabir ili uklanjanje uvjeta veće-manje se prekida odabirom nekog drugog načina rada ili ponvnim pritiskom na gumb kojim smo se prebacili u taj način rada.
+
 ![box1](images/box1.jpg)
 
 
