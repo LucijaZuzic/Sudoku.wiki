@@ -18,22 +18,21 @@
 
 # Naknadni zahtjevi i zaduženja koja nisu uključena u navedeni WBS i PERT
 
-- [x] <img src="images/enhancement.jpg">Dodati uvjete veće-manje <img src="images/barbara.png" width="20">
+- [x] Dodati uvjete veće-manje <img src="images/enhancement.jpg"> <img src="images/barbara.png" width="20">
 @baobab1808 (Barbara Breš)
-- [x] <img src="images/enhancement.jpg">Dodati uvjet dijagonale <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
-- [x] <img src="images/enhancement.jpg">UML Class dijagram <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
-- [x] <img src="images/enhancement.jpg">Dodati algoritam Forcing Chains <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
-- [x] <img src="images/bug.jpg">Povećati font korisničkog sučelja i prilagoditi veličine elemenata <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
-- [x] <img src="images/enhancement.jpg">Dodati algoritme X-Wing i Swordfish <img src="images/lucija.jfif" width="20">@LucijaZuzic (Lucija Žužić)
-- [x] <img src="images/enhancement.jpg">Dodatak algoritma Double Pairs <img src="images/lucija.jfif" width="20">@LucijaZuzic (Lucija Žužić)
-- [x] <img src="images/enhancement.jpg">Dodati osjenčavanje znamenki koje su iskorištene maksimalan broj puta <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
-- [x] <img src="images/bug.jpg">Skaliranje aplikacije za različite veličine ekrana <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
-- [x] <img src="images/enhancement.jpg">Omogućavanje uključivanja/isključivanja automatskog pisanja bilješki pri rješavanju <img src="images/borna.png" width="20">@bsila (Borna Sila)
-- [x] <img src="images/enhancement.jpg">Isključivanje/uključivanje prikaza rezultata provjere ispravnosti prilikom rješavanja <img src="images/dorijan.png" width="20">@DJassassin4u (Dorian Janžetić)
-- [x] <img src="images/enhancement.jpg">Prijevod teksta uputa za rješavanje na hrvatski <img src="images/dorijan.png" width="20">@DJassassin4u (Dorian Janžetić)
-- [x] <img src="images/enhancement.jpg">Provjera rješivost metodama pokušavanja <img src="images/lucija.jfif" width="20">@LucijaZuzic (Lucija Žužić)
-- [x] <img src="images/bug.jpg">Ispraviti algoritam Hidden Set <img src="images/lucija.jfif" width="20">@LucijaZuzic (Lucija Žužić)
-# WBS
+- [x] Dodati uvjet dijagonale <img src="images/enhancement.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
+- [x] UML Class dijagram <img src="images/enhancement.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
+- [x] Dodati algoritam Forcing Chains <img src="images/enhancement.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
+- [x] Povećati font korisničkog sučelja i prilagoditi veličine elemenata <img src="images/bug.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
+- [x] Dodati algoritme X-Wing i Swordfish <img src="images/enhancement.jpg"> <img src="images/lucija.jfif" width="20">@LucijaZuzic (Lucija Žužić)
+- [x] Dodatak algoritma Double Pairs <img src="images/enhancement.jpg"> <img src="images/lucija.jfif" width="20">@LucijaZuzic (Lucija Žužić)
+- [x] Dodati osjenčavanje znamenki koje su iskorištene maksimalan broj puta <img src="images/enhancement.jpg"> <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
+- [x] Skaliranje aplikacije za različite veličine ekrana <img src="images/bug.jpg"> <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
+- [x] Omogućavanje uključivanja/isključivanja automatskog pisanja bilješki pri rješavanju <img src="images/enhancement.jpg"> <img src="images/borna.png" width="20">@bsila (Borna Sila)
+- [x] Isključivanje/uključivanje prikaza rezultata provjere ispravnosti prilikom rješavanja <img src="images/enhancement.jpg"> <img src="images/dorijan.png" width="20">@DJassassin4u (Dorian Janžetić)
+- [x] Prijevod teksta uputa za rješavanje na hrvatski <img src="images/enhancement.jpg"> <img src="images/dorijan.png" width="20">@DJassassin4u (Dorian Janžetić)
+- [x] Provjera rješivost metodama pokušavanja <img src="images/enhancement.jpg"> <img src="images/lucija.jfif" width="20">@LucijaZuzic (Lucija Žužić)
+- [x] Ispraviti algoritam Hidden Set <img src="images/bug.jpg"> <img src="images/lucija.jfif" width="20">@LucijaZuzic (Lucija Žužić)
 
 ![WBS](images/WBS.png)
 
