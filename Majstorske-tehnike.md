@@ -1,6 +1,5 @@
 # [X-krilo (engl. *X-Wing*)](https://www.sudokuoftheday.com/techniques/x-wings/ "X-Wings")
 
-
 X-krilo se sastoji od dva retka i dva stupca koji čine zatvoreni lanac ćelija, na način da prvo redak povezuje dvije ćelije, a onda stupac iduće dvije i tako naizmjenično dok se zadnja ćelija ponovno ne poveže s početnom. Sve te ćelije moraju sadržavati istu moguću vrijednost koja ih povezuje, a uz nju mogu sadržavati samo još jednu mogućnost da bi u lancu definiranje vrijednosti jedne ćelije jednoznačno odredilo i vrijednosti ostalih ćelija .
 
 Ako promatramo tamno zelene ćelije, koji god stupac zauzimao broj 6 u gornjem redu, suprotni stupac će sadržavati broj 6 u donjem redu.

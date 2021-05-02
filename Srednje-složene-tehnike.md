@@ -1,4 +1,5 @@
 # [Linija kandidata (engl. *Candidate Lines*)](https://www.sudokuoftheday.com/techniques/candidate-lines/ "Candidate Lines")
+Ako unutar kutije svi kandidati za određenu vrijednost leže u istom redu ili stupcu, možemo ukloniti mogućnosti za tu vrijednost iz istog reda ili stupca u drugim kutijama.
 
 U kutiji broj 9 (dolje desno, svjetlo zelena boja) svi kandidati za broj 4 (tamno zelene ćelije), a to su  (7, 8) i (8, 8), nalaze se stupcu 8. To znači da broj 4 mora nalaziti u stupcu 8 unutar kutije 9.,
 
@@ -165,13 +166,18 @@ public int candidateLines() {
 
 
 
-# [Dvostruki par (engl. *Double Pairs*)](https://www.sudokuoftheday.com/about/techniques/double-pairs "Double Pairs")
+# [Dvostruki par (engl. *Double Pairs*)](https://www.sudokuoftheday.com/techniques/double-pairs/ "Double Pairs")
+
+Ova tehnika se oslanja na uočavanje dva para kandidata za vrijednost u dvije kutije koji se nalaze u dva ista reda ili stupca, te na njihovo korištenje da bi se uklonili kandidati u ostalim kutijama. 
 
 Ćelije (1, 4) i (1, 6) u kutiji 2 te ćelije (5, 4) i (5, 6) u kutiji 5 sadrže skup vrijednosti {2, 7} (uz druge vrijednosti) i nalaze se u dva ista stupca (stupci 4 i 6) pa se vrijednosti 2 ili 
 
 ![dp1](images/dp1.png)
 ![dp2](images/dp2.png)
-# [Više linija (engl. *Multiple lines*)](https://www.sudokuoftheday.com/techniques/multiple-lines "Multiple Lines")
+# [Više linija (engl. *Multiple lines*)](https://www.sudokuoftheday.com/techniques/multiple-lines/ "Multiple Lines")
+
+Ova tehnika je slična kao dvostruki parovi, ali mogu postojati više od dva reda ili stupca koji sadrže ćelije kandidate za vrijednost, te svaka kutija može imati više od dvije ćelije kandidata.
+
 Svi kandidati za broj 5 (tamno zelena boja) u kutijama 1 i 7 (svjetlo zelena boja) nalaze se u stupcu 1 ili stupcu 2. To znači da broj 5 ne može biti unutar tih stupaca (stupca 1 ili 2) u nekoj kutiji osim kutije 1 ili kutije 7. 
 
 ![ml](images/ml.png)

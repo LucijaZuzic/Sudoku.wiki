@@ -2,6 +2,8 @@ Ove dvije jednostavne tehnike omogućavaju da rješimo većinu zagonetki, a ujed
 
 # [Jedina pozicija (engl. *Single Position*)](https://www.sudokuoftheday.com/techniques/single-position/ "Single Position")
 
+Promatramo redak, stupac, ćeliju ili dijagonalu i provjeravamo postoji li samo jedno mjesto na koje bi se moglo postaviti određenu vrijednost.
+
 U promatranu zelenu ćeliju (4, 8) može se upisati vrijednost 7 jer smo ju pomoću crveno označenih već poznatih vrijednosti 7 u drugim ćelijama eliminirali iz svih narančastih neispunjenih ćelija u istom retku (retku 4) kao i iz žutih neispunjenih ćelija koje se nalaze u drugim retcima. 
 
 ![sp](images/singleposition7.png)
@@ -372,6 +374,8 @@ public int singlePosition() {
 }
 ```
 # [Jedina znamenka (engl. *Single Candidate*)](https://www.sudokuoftheday.com/techniques/single-candidate/ "Single Candidate")
+
+Provjeravamo postoji li u mreži ćeliju u kojoj postoji samo jedna dozvoljena mogućnost.
 
 Nakon što smo upisali sve dozvoljene mogućnosti u sve ćelije mreže, možemo uočiti da se u svjetlo zelene ćelije na slici može upisati samo jedna vrijednost jer su sve ostale vrijednosti već upisane drugdje u isti redak, stupac ili kutiju.
 

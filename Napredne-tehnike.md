@@ -1,4 +1,7 @@
 # [Ogoljeni par (engl. *Naked Pair*)](https://www.sudokuoftheday.com/techniques/naked-pairs-triples/ "Naked Pairs/Triples")
+
+Tražimo skup ćelija koji pokriva skup vrijednosti jednako velik kao i skup ćelija te koji ne sadrži druge moguće vrijednosti izvan tog skupa. Onda iz ostalih ćelija unutar istog reda, stupca ili kutije u kojoj se nalazi skup možemo ukloniti moguće vrijednosti koje su pokrivene skupom. 
+
 U retku 9 skup ćelija (9, 2) i (9, 7) zajedno može sadržavati jedino vrijednosti iz skupa {1, 5}, pa se taj skup vrijednosti sigurno nalazi unutar tog skupa ćelija u tom retku.
 
 ![np1](images/np1.png)
@@ -136,7 +139,7 @@ public int nakedSetForRow (int firstRow, int firstCol, Set<Integer> sameRowCells
 
 # [Skriveni par (engl. *Hidden Pair*)](https://www.sudokuoftheday.com/techniques/hidden-pairs-triples/ "Hidden Pairs/Triples")	
 
-Ova tehnika slična je kao tehnike Ogoljenih skupova, ali razlika je u tome što je podskup vrijednosti koji pokrivaju u ćelije "skriven" ili "zašumljen" drugim mogućim vrijednostima. Ovo pravilo također vrijedi za retke, stupce i kutije, te skupove od 2 ili više ćelija i vrijednosti.
+Ova tehnika slična je kao tehnike ogoljenih skupova, ali razlika je u tome što je podskup vrijednosti koji pokrivaju u ćelije "skriven" ili "zašumljen" drugim mogućim vrijednostima, a vrijednosti koje su pokrivene skupom se ne pojavljuju drugdje u istom redu, stupcu ili kutiji gdje se nalazi skriveni skup. Nakon što nađemo skriveni skup, iz njega uklanjamo te mogućnosti koje su višak. Ovo pravilo također vrijedi za retke, stupce i kutije, te skupove od 2 ili više ćelija i vrijednosti.
 
 Ćelije (3, 6) i (3, 9) jedine sadržavaju vrijednosti {1, 3} u retku 3 pa možemo ukloniti ostle mogućnosti iz tih ćelija, odnosno iz ćelije (3, 9) uklanjamo mogućnost 2.
 
