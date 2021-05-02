@@ -1,5 +1,6 @@
 ## Rješeni problemi (sortirani padajuće po datumu otvaranja problema)
-
+- [x] Prevesti gumbe za potvrdu opcije na hrvatski <img src="images/bug.jpg"> <img src="images/borna.png" width="20">@bsila (Borna Sila)
+- [x] Dodati izbor iz definiranih raspona težina <img src="images/enhancement.jpg"> <img src="images/borna.png" width="20">@bsila (Borna Sila)
 - [x] Dodati uvjete veće-manje <img src="images/enhancement.jpg"> <img src="images/barbara.png" width="20">
 @baobab1808 (Barbara Breš)
 - [x] Dodati uvjet dijagonale <img src="images/enhancement.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
