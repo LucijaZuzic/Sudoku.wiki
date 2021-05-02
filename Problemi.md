@@ -1,76 +1,77 @@
 ## Rješeni problemi (sortirani padajuće po datumu otvaranja problema)
 
-- [x] <span class="text-white bg-blue">Dodati uvjete veće-manje</span> <span class="text-green">@baobab1808 (Barbara Breš)</span>
-- [x] <span class="text-white bg-blue">Dodati uvjet dijagonale</span> <span class="text-green">@baobab1808 (Barbara Breš)</span>
-- [x] <span class="text-white bg-blue">UML Class dijagram</span> <span class="text-green">@baobab1808 (Barbara Breš)</span>
-- [x] <span class="text-white bg-blue">Dodati algoritam Forcing Chains</span> <span class="text-green">@baobab1808 (Barbara Breš)</span>
-- [x] <span class="text-white bg-red">Povećati font korisničkog sučelja i prilagoditi veličine elemenata</span> <span class="text-green">@baobab1808 (Barbara Breš)</span>
-- [x] <span class="text-white bg-blue">Dodati algoritme X-Wing i Swordfish</span> <span class="text-blue">@LucijaZuzic (Lucija Žužić)</span>
-- [x] <span class="text-white bg-blue">Dodatak algoritma Double Pairs</span> <span class="text-blue">@LucijaZuzic (Lucija Žužić)</span>
-- [x] <span class="text-white bg-blue">Dodati osjenčavanje znamenki koje su iskorištene maksimalan broj puta</span> <span class="text-red">@MPetranovic (Mihael Petranović)</span>
-- [x] <span class="text-white bg-red">Skaliranje aplikacije za različite veličine ekrana</span> <span class="text-red">@MPetranovic (Mihael Petranović)</span>
-- [x] <span class="text-white bg-blue">Omogućavanje uključivanja/isključivanja automatskog pisanja bilješki pri rješavanju</span> <span class="text-orange">@bsila (Borna Sila)</span>
-- [x] <span class="text-white bg-blue">Isključivanje/uključivanje prikaza rezultata provjere ispravnosti prilikom rješavanja</span> <span class="text-yellow">@DJassassin4u (Dorian Janžetić)</span>
-- [x] <span class="text-white bg-blue">Prijevod teksta uputa za rješavanje na hrvatski</span> <span class="text-yellow">@DJassassin4u (Dorian Janžetić)</span>
-- [x] <span class="text-white bg-blue">Provjera rješivost metodama pokušavanja</span> <span class="text-blue">@LucijaZuzic (Lucija Žužić)</span>
-- [x] <span class="text-white bg-red">Ispraviti algoritam Hidden Set</span> <span class="text-blue">@LucijaZuzic (Lucija Žužić)</span>
-- [x] <span class="text-white bg-blue">Algoritam za bodovanje rješenja</span> <span class="text-yellow">@DJassassin4u (Dorian Janžetić)</span>
-- [x] <span class="text-white bg-blue">Algoritam za provjeru ispravnosti riješene zagonetke</span> <span class="text-red">@MPetranovic (Mihael Petranović)</span>
-- [x] <span class="text-white bg-blue">Sučelje za rješavanje zagonetke</span> <span class="text-yellow">@DJassassin4u (Dorian Janžetić)</span>
-- [x] <span class="text-white bg-blue">Algoritam za provjeru pripadnosti bloku</span> <span class="text-orange">@bsila (Borna Sila)</span>
-- [x] <span class="text-white bg-blue">Sučelje za definiranje granica blokova</span> <span class="text-green">@baobab1808 (Barbara Breš)</span>
-- [x] <span class="text-white bg-blue">Algoritam za uklanjanje i ponovno dodavanje polja</span> <span class="text-red">@MPetranovic (Mihael Petranović)</span>
-- [x] <span class="text-white bg-blue">Algoritam za ocjenu težine zagonetke</span> <span class="text-red">@MPetranovic (Mihael Petranović)</span>
-- [x] <span class="text-white bg-blue">Algoritmi za primjenu različitih tehnika rješavanja</span> <span class="text-blue">@LucijaZuzic (Lucija Žužić)</span>
-- [x] <span class="text-white bg-blue">Sučelje za zadavanje zagonetke</span> <span class="text-blue">@LucijaZuzic (Lucija Žužić)</span>
-- [x] <span class="text-white bg-blue">Sučelje za spremanje zagonetke</span> <span class="text-orange">@bsila (Borna Sila)</span>
-- [x] <span class="text-white bg-blue">Sučelje za učitavanje zagonetke</span> <span class="text-orange">@bsila (Borna Sila)</span>
-- [x] <span class="text-white bg-blue">Algoritmi za generiranje nasumične mreže</span> <span class="text-green">@baobab1808 (Barbara Breš)</span>
-- [x] <span class="text-white bg-blue">Algoritam za provjeru ispravnosti zadane zagonetke</span> <span class="text-yellow">@DJassassin4u (Dorian Janžetić)</span>
+- [x] <img src="images/enhancement.jpg">Dodati uvjete veće-manje <img src="images/barbara.png" width="20">
+@baobab1808 (Barbara Breš)
+- [x] <img src="images/enhancement.jpg">Dodati uvjet dijagonale <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
+- [x] <img src="images/enhancement.jpg">UML Class dijagram <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
+- [x] <img src="images/enhancement.jpg">Dodati algoritam Forcing Chains <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
+- [x] <img src="images/bug.jpg">Povećati font korisničkog sučelja i prilagoditi veličine elemenata <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
+- [x] <img src="images/enhancement.jpg">Dodati algoritme X-Wing i Swordfish <img src="images/lucija.jfif" width="20">@LucijaZuzic (Lucija Žužić)
+- [x] <img src="images/enhancement.jpg">Dodatak algoritma Double Pairs <img src="images/lucija.jfif" width="20">@LucijaZuzic (Lucija Žužić)
+- [x] <img src="images/enhancement.jpg">Dodati osjenčavanje znamenki koje su iskorištene maksimalan broj puta <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
+- [x] <img src="images/bug.jpg">Skaliranje aplikacije za različite veličine ekrana <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
+- [x] <img src="images/enhancement.jpg">Omogućavanje uključivanja/isključivanja automatskog pisanja bilješki pri rješavanju <img src="images/borna.png" width="20">@bsila (Borna Sila)
+- [x] <img src="images/enhancement.jpg">Isključivanje/uključivanje prikaza rezultata provjere ispravnosti prilikom rješavanja <img src="images/dorijan.png" width="20">@DJassassin4u (Dorian Janžetić)
+- [x] <img src="images/enhancement.jpg">Prijevod teksta uputa za rješavanje na hrvatski <img src="images/dorijan.png" width="20">@DJassassin4u (Dorian Janžetić)
+- [x] <img src="images/enhancement.jpg">Provjera rješivost metodama pokušavanja <img src="images/lucija.jfif" width="20">@LucijaZuzic (Lucija Žužić)
+- [x] <img src="images/bug.jpg">Ispraviti algoritam Hidden Set <img src="images/lucija.jfif" width="20">@LucijaZuzic (Lucija Žužić)
+- [x] <img src="images/enhancement.jpg">Algoritam za bodovanje rješenja <img src="images/dorijan.png" width="20">@DJassassin4u (Dorian Janžetić)
+- [x] <img src="images/enhancement.jpg">Algoritam za provjeru ispravnosti riješene zagonetke <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
+- [x] <img src="images/enhancement.jpg">Sučelje za rješavanje zagonetke <img src="images/dorijan.png" width="20">@DJassassin4u (Dorian Janžetić)
+- [x] <img src="images/enhancement.jpg">Algoritam za provjeru pripadnosti bloku <img src="images/borna.png" width="20">@bsila (Borna Sila)
+- [x] <img src="images/enhancement.jpg">Sučelje za definiranje granica blokova <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
+- [x] <img src="images/enhancement.jpg">Algoritam za uklanjanje i ponovno dodavanje polja <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
+- [x] <img src="images/enhancement.jpg">Algoritam za ocjenu težine zagonetke <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
+- [x] <img src="images/enhancement.jpg">Algoritmi za primjenu različitih tehnika rješavanja <img src="images/lucija.jfif" width="20">@LucijaZuzic (Lucija Žužić)
+- [x] <img src="images/enhancement.jpg">Sučelje za zadavanje zagonetke <img src="images/lucija.jfif" width="20">@LucijaZuzic (Lucija Žužić)
+- [x] <img src="images/enhancement.jpg">Sučelje za spremanje zagonetke <img src="images/borna.png" width="20">@bsila (Borna Sila)
+- [x] <img src="images/enhancement.jpg">Sučelje za učitavanje zagonetke <img src="images/borna.png" width="20">@bsila (Borna Sila)
+- [x] <img src="images/enhancement.jpg">Algoritmi za generiranje nasumične mreže <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
+- [x] <img src="images/enhancement.jpg">Algoritam za provjeru ispravnosti zadane zagonetke <img src="images/dorijan.png" width="20">@DJassassin4u (Dorian Janžetić)
 
 ## Problemi za rješavanje
 
-- [] <span class="text-white bg-red">Sporo generiranje zagonetke kada se uključi dijagonala ili uvjet veće manje</span>
-- [] <span class="text-white bg-red">Detektiranje nemogućih zadanih uvjeta veće-manje</span>
-- [] <span class="text-white bg-red">Zamjena fiksno definiranih pozicija i dimenzija elemenata layout managerom</span>
-- [] <span class="text-white bg-blue">Dodati skriveni i ogoljeni skup unutar dijagonale</span>
-- [] <span class="text-white bg-blue">Dodati spremanje i usporedbu rezultata korisnika</span>
-- [] <span class="text-white bg-blue">Dodati snačin za razmjenu zagonetki</span>
+- [ ] <img src="images/bug.jpg">Sporo generiranje zagonetke kada se uključi dijagonala ili uvjet veće manje
+- [ ] <img src="images/bug.jpg">Detektiranje nemogućih zadanih uvjeta veće-manje
+- [ ] <img src="images/bug.jpg">Zamjena fiksno definiranih pozicija i dimenzija elemenata layout managerom
+- [ ] <img src="images/enhancement.jpg">Dodati skriveni i ogoljeni skup unutar dijagonale
+- [ ] <img src="images/enhancement.jpg">Dodati spremanje i usporedbu rezultata korisnika
+- [ ] <img src="images/enhancement.jpg">Dodati snačin za razmjenu zagonetki
 
 ## Miljokazi (Milestones) (sortirani padajuće po datumu ažuriranja)
 
-- [x] Alat za dizajn različitih oblika zagonetki <span class="text-orange">@bsila (Borna Sila)</span>
-    - [x] <span class="text-white bg-blue">Dodati uvjete veće-manje</span> <span class="text-green">@baobab1808 (Barbara Breš)</span>
-    - [x] <span class="text-white bg-blue">Dodati uvjet dijagonale</span> <span class="text-green">@baobab1808 (Barbara Breš)</span>
-    - [x] <span class="text-white bg-blue">Algoritam za provjeru pripadnosti bloku</span> <span class="text-orange">@bsila (Borna Sila)</span>
-    - [x] <span class="text-white bg-blue">Sučelje za definiranje granica blokova</span> <span class="text-green">@baobab1808 (Barbara Breš)</span>
-- [x] Alat za rješavanje zagonetki <span class="text-yellow">@DJassassin4u (Dorian Janžetić)</span>
-    - [x] <span class="text-white bg-blue">UML Class dijagram</span> <span class="text-green">@baobab1808 (Barbara Breš)</span>
-    - [x] <span class="text-white bg-red">Povećati font korisničkog sučelja i prilagoditi veličine elemenata</span> <span class="text-green">@baobab1808 (Barbara Breš)</span>
-    - [x] <span class="text-white bg-blue">Dodati osjenčavanje znamenki koje su iskorištene maksimalan broj puta</span> <span class="text-red">@MPetranovic (Mihael Petranović)</span>
-    - [x] <span class="text-white bg-red">Skaliranje aplikacije za različite veličine ekrana</span> <span class="text-red">@MPetranovic (Mihael Petranović)</span>
-    - [x] <span class="text-white bg-blue">Algoritam za provjeru ispravnosti riješene zagonetke</span> <span class="text-red">@MPetranovic (Mihael Petranović)</span>
-    - [x] <span class="text-white bg-blue">Omogućavanje uključivanja/isključivanja automatskog pisanja bilješki pri rješavanju</span> <span class="text-orange">@bsila (Borna Sila)</span>
-    - [x] <span class="text-white bg-blue">Isključivanje/uključivanje prikaza rezultata provjere ispravnosti prilikom rješavanja</span> <span class="text-yellow">@DJassassin4u (Dorian Janžetić)</span>
-    - [x] <span class="text-white bg-blue">Prijevod teksta uputa za rješavanje na hrvatski</span> <span class="text-yellow">@DJassassin4u (Dorian Janžetić)</span>
-    - [x] <span class="text-white bg-blue">Algoritam za bodovanje rješenja</span> <span class="text-yellow">@DJassassin4u (Dorian Janžetić)</span>
-    - [x] <span class="text-white bg-blue">Sučelje za rješavanje zagonetke</span> <span class="text-yellow">@DJassassin4u (Dorian Janžetić)</span>
-- [x] Algoritam za pronalazak jedinstvenog rješenja <span class="text-blue">@LucijaZuzic (Lucija Žužić)</span>
-    - [x] <span class="text-white bg-blue">Dodati algoritam Forcing Chains</span> <span class="text-green">@baobab1808 (Barbara Breš)</span>
-    - [x] <span class="text-white bg-blue">Dodati algoritme X-Wing i Swordfish</span> <span class="text-blue">@LucijaZuzic (Lucija Žužić)</span>
-    - [x] <span class="text-white bg-blue">Algoritmi za primjenu različitih tehnika rješavanja</span> <span class="text-blue">@LucijaZuzic (Lucija Žužić)</span>
-    - [x] <span class="text-white bg-blue">Dodatak algoritma Double Pairs</span> <span class="text-blue">@LucijaZuzic (Lucija Žužić)</span>
-    - [x] <span class="text-white bg-red">Ispraviti algoritam Hidden Set</span> <span class="text-blue">@LucijaZuzic (Lucija Žužić)</span>
+- [x] Alat za dizajn različitih oblika zagonetki <img src="images/borna.png" width="20">@bsila (Borna Sila)
+    - [x] <img src="images/enhancement.jpg">Dodati uvjete veće-manje <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
+    - [x] <img src="images/enhancement.jpg">Dodati uvjet dijagonale <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
+    - [x] <img src="images/enhancement.jpg">Algoritam za provjeru pripadnosti bloku <img src="images/borna.png" width="20">@bsila (Borna Sila)
+    - [x] <img src="images/enhancement.jpg">Sučelje za definiranje granica blokova <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
+- [x] Alat za rješavanje zagonetki <img src="images/dorijan.png" width="20">@DJassassin4u (Dorian Janžetić)
+    - [x] <img src="images/enhancement.jpg">UML Class dijagram <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
+    - [x] <img src="images/bug.jpg">Povećati font korisničkog sučelja i prilagoditi veličine elemenata <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
+    - [x] <img src="images/enhancement.jpg">Dodati osjenčavanje znamenki koje su iskorištene maksimalan broj puta <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
+    - [x] <img src="images/bug.jpg">Skaliranje aplikacije za različite veličine ekrana <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
+    - [x] <img src="images/enhancement.jpg">Algoritam za provjeru ispravnosti riješene zagonetke <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
+    - [x] <img src="images/enhancement.jpg">Omogućavanje uključivanja/isključivanja automatskog pisanja bilješki pri rješavanju <img src="images/borna.png" width="20">@bsila (Borna Sila)
+    - [x] <img src="images/enhancement.jpg">Isključivanje/uključivanje prikaza rezultata provjere ispravnosti prilikom rješavanja <img src="images/dorijan.png" width="20">@DJassassin4u (Dorian Janžetić)
+    - [x] <img src="images/enhancement.jpg">Prijevod teksta uputa za rješavanje na hrvatski <img src="images/dorijan.png" width="20">@DJassassin4u (Dorian Janžetić)
+    - [x] <img src="images/enhancement.jpg">Algoritam za bodovanje rješenja <img src="images/dorijan.png" width="20">@DJassassin4u (Dorian Janžetić)
+    - [x] <img src="images/enhancement.jpg">Sučelje za rješavanje zagonetke <img src="images/dorijan.png" width="20">@DJassassin4u (Dorian Janžetić)
+- [x] Algoritam za pronalazak jedinstvenog rješenja <img src="images/lucija.jfif" width="20">@LucijaZuzic (Lucija Žužić)
+    - [x] <img src="images/enhancement.jpg">Dodati algoritam Forcing Chains <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
+    - [x] <img src="images/enhancement.jpg">Dodati algoritme X-Wing i Swordfish <img src="images/lucija.jfif" width="20">@LucijaZuzic (Lucija Žužić)
+    - [x] <img src="images/enhancement.jpg">Algoritmi za primjenu različitih tehnika rješavanja <img src="images/lucija.jfif" width="20">@LucijaZuzic (Lucija Žužić)
+    - [x] <img src="images/enhancement.jpg">Dodatak algoritma Double Pairs <img src="images/lucija.jfif" width="20">@LucijaZuzic (Lucija Žužić)
+    - [x] <img src="images/bug.jpg">Ispraviti algoritam Hidden Set <img src="images/lucija.jfif" width="20">@LucijaZuzic (Lucija Žužić)
 - [x] Alat za dizajn rješive zagonetke
-    - [x] <span class="text-white bg-blue">Provjera rješivost metodama pokušavanja</span> <span class="text-blue">@LucijaZuzic (Lucija Žužić)</span>
-- [x] Alat za dizajn zagonetki zadane težine <span class="text-red">@MPetranovic (Mihael Petranović)</span>
-    - [x] <span class="text-white bg-blue">Algoritam za ocjenu težine zagonetke</span> <span class="text-red">@MPetranovic (Mihael Petranović)</span>
-    - [x] <span class="text-white bg-blue">Algoritam za uklanjanje i ponovno dodavanje polja</span> <span class="text-red">@MPetranovic (Mihael Petranović)</span>
-- [x] Algoritam za nasumičnu nadopunu djelomično zadane mreže <span class="text-green">@baobab1808 (Barbara Breš)</span>
-    - [x] <span class="text-white bg-blue">Algoritmi za generiranje nasumične mreže</span> <span class="text-green">@baobab1808 (Barbara Breš)</span>
-    - [x] <span class="text-white bg-blue">Algoritam za provjeru ispravnosti zadane zagonetke</span> <span class="text-yellow">@DJassassin4u (Dorian Janžetić)</span>
-- [x] Alat za učitavanje i spremanje zagonetki <span class="text-orange">@bsila (Borna Sila)</span>
-    - [x] <span class="text-white bg-blue">Sučelje za spremanje zagonetke</span> <span class="text-orange">@bsila (Borna Sila)</span>
-    - [x] <span class="text-white bg-blue">Sučelje za učitavanje zagonetke</span> <span class="text-orange">@bsila (Borna Sila)</span>
-- [x] Alat za dizajn zagonetki <span class="text-green">@baobab1808 (Barbara Breš)</span>
-    - [x] <span class="text-white bg-blue">Sučelje za zadavanje zagonetke</span> <span class="text-blue">@LucijaZuzic (Lucija Žužić)</span>
+    - [x] <img src="images/enhancement.jpg">Provjera rješivost metodama pokušavanja <img src="images/lucija.jfif" width="20">@LucijaZuzic (Lucija Žužić)
+- [x] Alat za dizajn zagonetki zadane težine <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
+    - [x] <img src="images/enhancement.jpg">Algoritam za ocjenu težine zagonetke <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
+    - [x] <img src="images/enhancement.jpg">Algoritam za uklanjanje i ponovno dodavanje polja <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
+- [x] Algoritam za nasumičnu nadopunu djelomično zadane mreže <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
+    - [x] <img src="images/enhancement.jpg">Algoritmi za generiranje nasumične mreže <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
+    - [x] <img src="images/enhancement.jpg">Algoritam za provjeru ispravnosti zadane zagonetke <img src="images/dorijan.png" width="20">@DJassassin4u (Dorian Janžetić)
+- [x] Alat za učitavanje i spremanje zagonetki <img src="images/borna.png" width="20">@bsila (Borna Sila)
+    - [x] <img src="images/enhancement.jpg">Sučelje za spremanje zagonetke <img src="images/borna.png" width="20">@bsila (Borna Sila)
+    - [x] <img src="images/enhancement.jpg">Sučelje za učitavanje zagonetke <img src="images/borna.png" width="20">@bsila (Borna Sila)
+- [x] Alat za dizajn zagonetki <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
+    - [x] <img src="images/enhancement.jpg">Sučelje za zadavanje zagonetke <img src="images/lucija.jfif" width="20">@LucijaZuzic (Lucija Žužić)

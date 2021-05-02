@@ -18,21 +18,21 @@
 
 # Naknadni zahtjevi i zaduženja koja nisu uključena u navedeni WBS i PERT
 
-- [x] <span class="text-white bg-blue">Dodati uvjete veće-manje</span> <span class="text-green">@baobab1808 (Barbara Breš)</span>
-- [x] <span class="text-white bg-blue">Dodati uvjet dijagonale</span> <span class="text-green">@baobab1808 (Barbara Breš)</span>
-- [x] <span class="text-white bg-blue">UML Class dijagram</span> <span class="text-green">@baobab1808 (Barbara Breš)</span>
-- [x] <span class="text-white bg-blue">Dodati algoritam Forcing Chains</span> <span class="text-green">@baobab1808 (Barbara Breš)</span>
-- [x] <span class="text-white bg-red">Povećati font korisničkog sučelja i prilagoditi veličine elemenata</span> <span class="text-green">@baobab1808 (Barbara Breš)</span>
-- [x] <span class="text-white bg-blue">Dodati algoritme X-Wing i Swordfish</span> <span class="text-blue">@LucijaZuzic (Lucija Žužić)</span>
-- [x] <span class="text-white bg-blue">Dodatak algoritma Double Pairs</span> <span class="text-blue">@LucijaZuzic (Lucija Žužić)</span>
-- [x] <span class="text-white bg-blue">Dodati osjenčavanje znamenki koje su iskorištene maksimalan broj puta</span> <span class="text-red">@MPetranovic (Mihael Petranović)</span>
-- [x] <span class="text-white bg-red">Skaliranje aplikacije za različite veličine ekrana</span> <span class="text-red">@MPetranovic (Mihael Petranović)</span>
-- [x] <span class="text-white bg-blue">Omogućavanje uključivanja/isključivanja automatskog pisanja bilješki pri rješavanju</span> <span class="text-orange">@bsila (Borna Sila)</span>
-- [x] <span class="text-white bg-blue">Isključivanje/uključivanje prikaza rezultata provjere ispravnosti prilikom rješavanja</span> <span class="text-yellow">@DJassassin4u (Dorian Janžetić)</span>
-- [x] <span class="text-white bg-blue">Prijevod teksta uputa za rješavanje na hrvatski</span> <span class="text-yellow">@DJassassin4u (Dorian Janžetić)</span>
-- [x] <span class="text-white bg-blue">Provjera rješivost metodama pokušavanja</span> <span class="text-blue">@LucijaZuzic (Lucija Žužić)</span>
-- [x] <span class="text-white bg-red">Ispraviti algoritam Hidden Set</span> <span class="text-blue">@LucijaZuzic (Lucija Žužić)</span>
-
+- [x] <img src="images/enhancement.jpg">Dodati uvjete veće-manje <img src="images/barbara.png" width="20">
+@baobab1808 (Barbara Breš)
+- [x] <img src="images/enhancement.jpg">Dodati uvjet dijagonale <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
+- [x] <img src="images/enhancement.jpg">UML Class dijagram <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
+- [x] <img src="images/enhancement.jpg">Dodati algoritam Forcing Chains <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
+- [x] <img src="images/bug.jpg">Povećati font korisničkog sučelja i prilagoditi veličine elemenata <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
+- [x] <img src="images/enhancement.jpg">Dodati algoritme X-Wing i Swordfish <img src="images/lucija.jfif" width="20">@LucijaZuzic (Lucija Žužić)
+- [x] <img src="images/enhancement.jpg">Dodatak algoritma Double Pairs <img src="images/lucija.jfif" width="20">@LucijaZuzic (Lucija Žužić)
+- [x] <img src="images/enhancement.jpg">Dodati osjenčavanje znamenki koje su iskorištene maksimalan broj puta <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
+- [x] <img src="images/bug.jpg">Skaliranje aplikacije za različite veličine ekrana <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
+- [x] <img src="images/enhancement.jpg">Omogućavanje uključivanja/isključivanja automatskog pisanja bilješki pri rješavanju <img src="images/borna.png" width="20">@bsila (Borna Sila)
+- [x] <img src="images/enhancement.jpg">Isključivanje/uključivanje prikaza rezultata provjere ispravnosti prilikom rješavanja <img src="images/dorijan.png" width="20">@DJassassin4u (Dorian Janžetić)
+- [x] <img src="images/enhancement.jpg">Prijevod teksta uputa za rješavanje na hrvatski <img src="images/dorijan.png" width="20">@DJassassin4u (Dorian Janžetić)
+- [x] <img src="images/enhancement.jpg">Provjera rješivost metodama pokušavanja <img src="images/lucija.jfif" width="20">@LucijaZuzic (Lucija Žužić)
+- [x] <img src="images/bug.jpg">Ispraviti algoritam Hidden Set <img src="images/lucija.jfif" width="20">@LucijaZuzic (Lucija Žužić)
 # WBS
 
 ![WBS](images/WBS.png)
@@ -68,11 +68,13 @@ I -  Oznaka zadatka, T - Trajanje u radnim satima, K - Kritični vrhovi
 
 PAV - Početno apsolutno vrijeme, ZAV - Završno apsolutno vrijeme, EX - Izvršitelj zadatka
 
-<span class="text-green">BB - @baobab1808 (Barbara Breš)</span>, <span class="text-yellow">DJ - @DJassassin4u (Dorian Janžetić)</span>, <span class="text-red">MP - @MPetranovic (Mihael Petranović)</span>, <span class="text-orange">BS - @bsila (Borna Sila)</span>, <span class="text-blue">LŽ - @LucijaZuzic (Lucija Žužić)</span>
+BB - <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš), DJ - <img src="images/dorijan.png" width="20">@DJassassin4u (Dorian Janžetić), MP - <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović), BS - <img src="images/borna.png" width="20">@bsila (Borna Sila), LŽ - <img src="images/lucija.jfif" width="20">@LucijaZuzic (Lucija Žužić)
 
 D - Trajanje u radnim danima, PAD - Početno apsolutno vrijeme (dan), ZAD - Završno apsolutno vrijeme (dan)
 
 ![PERT](images/PERT.png)
+
+Napomena: crveni posovi traju 15 radnih sati, narančasti 12, žuti 9, a zeleni 6 
 # PERT nakon podjele rada po osobama
 
 | I | Opis zadatka | T | Preduvjet | K | PAV | ZAV | D | EX | PAD | ZAD |
@@ -104,7 +106,7 @@ I -  Oznaka zadatka, T - Trajanje u radnim satima, K - Kritični vrhovi
 
 PAV - Početno apsolutno vrijeme, ZAV - Završno apsolutno vrijeme, EX - Izvršitelj zadatka
 
-<span class="text-green">BB - @baobab1808 (Barbara Breš)</span>, <span class="text-yellow">DJ - @DJassassin4u (Dorian Janžetić)</span>, <span class="text-red">MP - @MPetranovic (Mihael Petranović)</span>, <span class="text-orange">BS - @bsila (Borna Sila)</span>, <span class="text-blue">LŽ - @LucijaZuzic (Lucija Žužić)</span>
+BB - <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš) (dolje zelena boja), DJ - <img src="images/dorijan.png" width="20">@DJassassin4u (Dorian Janžetić) (dolje žuta boja), MP - <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović) (dolje crvena boja), BS - <img src="images/borna.png" width="20">@bsila (Borna Sila) (dolje narančasta boja), LŽ - <img src="images/lucija.jfif" width="20">@LucijaZuzic (Lucija Žužić) (dolje plava boja)
 
 D - Trajanje u radnim danima, PAD - Početno apsolutno vrijeme (dan), ZAD - Završno apsolutno vrijeme (dan)
 
