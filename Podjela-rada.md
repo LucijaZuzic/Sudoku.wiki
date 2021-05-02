@@ -13,19 +13,25 @@
 - Datumi su određeni da implemetacija bude gotova do KT2, slijedi dokumentacija, testiranje i vraćanje u slučaju greški
 - Testiranje prije merge za pull request: @LucijaZuzic (Lucija Žužić) i @baobab1808 (Barbara Breš)
 - Merge za pull request i scrum master (daje assignments): @LucijaZuzic (Barbara Breš)
-- Dokumentacija: @everyone
+- Dokumentacija: @everyone na GitHubWiki i Discordu
+- Sastanci: Discord, termini po mogućnosti i po potrebi odnosno prema planu koji je izložen na PERT-u, prije nego treba commitati i kada se daje pull request, ne moraju uvijek svi biti prisutni, ali rewier odnosno tester i onaj koji je napisao dodani kod moraju biti
 
 # Naknadni zahtjevi i zaduženja koja nisu uključena u navedeni WBS i PERT
 
-- Prijevod teksta uputa za rješavanje na hrvatski @DJassassin4u (Dorian Janžetić)
-- Isključivanje/uključivanje prikaza rezultata provjere ispravnosti prilikom rješavanja @DJassassin4u (Dorian Janžetić)
-- Omogućavanje uključivanja/isključivanja automatskog pisanja bilješki pri rješavanju @bsila (Borna Sila)
-- Skaliranje aplikacije za različite veličine ekrana @MPetranovic (Mihael Petranović)
-- Dodati osjenčavanje znamenki koje su iskorištene maksimalan broj puta @MPetranovic (Mihael Petranović)
-- Povećati font korisničkog sučelja i prilagoditi veličine elemenata @baobab1808 (Barbara Breš)
-- UML Class dijagram @baobab1808 (Barbara Breš)
-- Dodati uvjet dijagonale @baobab1808 (Barbara Breš)
-- Dodati uvjete veće-manje @baobab1808 (Barbara Breš)
+- [x] <span style="color: rgb(0, 255, 255);">Dodati uvjete veće-manje</span> <span style="color: rgb(149,191,126);">@baobab1808 (Barbara Breš)</span>
+- [x] <span style="color: rgb(0, 255, 255);">Dodati uvjet dijagonale</span> <span style="color: rgb(149,191,126);">@baobab1808 (Barbara Breš)</span>
+- [x] <span style="color: rgb(0, 255, 255);">UML Class dijagram</span> <span style="color: rgb(149,191,126);">@baobab1808 (Barbara Breš)</span>
+- [x] <span style="color: rgb(0, 255, 255);">Dodati algoritam Forcing Chains</span> <span style="color: rgb(149,191,126);">@baobab1808 (Barbara Breš)</span>
+- [x] <span style="color: rgb(255,0,0);">Povećati font korisničkog sučelja i prilagoditi veličine elemenata</span> <span style="color: rgb(149,191,126);">@baobab1808 (Barbara Breš)</span>
+- [x] <span style="color: rgb(0, 255, 255);">Dodati algoritme X-Wing i Swordfish</span> <span style="color: rgb(131,160,202);">@LucijaZuzic (Lucija Žužić)</span>
+- [x] <span style="color: rgb(0, 255, 255);">Dodatak algoritma Double Pairs</span> <span style="color: rgb(131,160,202);">@LucijaZuzic (Lucija Žužić)</span>
+- [x] <span style="color: rgb(0, 255, 255);">Dodati osjenčavanje znamenki koje su iskorištene maksimalan broj puta</span> <span style="color: rgb(189,96,92);">@MPetranovic (Mihael Petranović)</span>
+- [x] <span style="color: rgb(255,0,0);">Skaliranje aplikacije za različite veličine ekrana</span> <span style="color: rgb(189,96,92);">@MPetranovic (Mihael Petranović)</span>
+- [x] <span style="color: rgb(0, 255, 255);">Omogućavanje uključivanja/isključivanja automatskog pisanja bilješki pri rješavanju</span> <span style="color: rgb(221,169,37);">@bsila (Borna Sila)</span>
+- [x] <span style="color: rgb(0, 255, 255);">Isključivanje/uključivanje prikaza rezultata provjere ispravnosti prilikom rješavanja</span> <span style="color: rgb(220,193,109);">@DJassassin4u (Dorian Janžetić)</span>
+- [x] <span style="color: rgb(0, 255, 255);">Prijevod teksta uputa za rješavanje na hrvatski</span> <span style="color: rgb(220,193,109);">@DJassassin4u (Dorian Janžetić)</span>
+- [x] <span style="color: rgb(0, 255, 255);">Provjera rješivost metodama pokušavanja</span> <span style="color: rgb(131,160,202);">@LucijaZuzic (Lucija Žužić)</span>
+- [x] <span style="color: rgb(255,0,0);">Ispraviti algoritam Hidden Set</span> <span style="color: rgb(131,160,202);">@LucijaZuzic (Lucija Žužić)</span>
 
 # WBS
 
@@ -62,7 +68,7 @@ I -  Oznaka zadatka, T - Trajanje u radnim satima, K - Kritični vrhovi
 
 PAV - Početno apsolutno vrijeme, ZAV - Završno apsolutno vrijeme, EX - Izvršitelj zadatka
 
-BB - Barbara Breš, DJ - Dorian Janžetić, MP - Mihael Petranović, BS - Borna Sila, LŽ - Lucija Žužić
+<span style="color: rgb(149,191,126);">BB - @baobab1808 (Barbara Breš)</span>, <span style="color: rgb(220,193,109);">DJ - @DJassassin4u (Dorian Janžetić)</span>, <span style="color: rgb(189,96,92);">MP - @MPetranovic (Mihael Petranović)</span>, <span style="color: rgb(221,169,37);">BS - @bsila (Borna Sila)</span>, <span style="color: rgb(131,160,202);">LŽ - @LucijaZuzic (Lucija Žužić)</span>
 
 D - Trajanje u radnim danima, PAD - Početno apsolutno vrijeme (dan), ZAD - Završno apsolutno vrijeme (dan)
 
@@ -98,7 +104,7 @@ I -  Oznaka zadatka, T - Trajanje u radnim satima, K - Kritični vrhovi
 
 PAV - Početno apsolutno vrijeme, ZAV - Završno apsolutno vrijeme, EX - Izvršitelj zadatka
 
-BB - Barbara Breš, DJ - Dorian Janžetić, MP - Mihael Petranović, BS - Borna Sila, LŽ - Lucija Žužić
+<span style="color: rgb(149,191,126);">BB - @baobab1808 (Barbara Breš)</span>, <span style="color: rgb(220,193,109);">DJ - @DJassassin4u (Dorian Janžetić)</span>, <span style="color: rgb(189,96,92);">MP - @MPetranovic (Mihael Petranović)</span>, <span style="color: rgb(221,169,37);">BS - @bsila (Borna Sila)</span>, <span style="color: rgb(131,160,202);">LŽ - @LucijaZuzic (Lucija Žužić)</span>
 
 D - Trajanje u radnim danima, PAD - Početno apsolutno vrijeme (dan), ZAD - Završno apsolutno vrijeme (dan)
 
