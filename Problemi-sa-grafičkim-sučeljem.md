@@ -289,7 +289,7 @@ UIManager.put("TextField.inactiveBackground", new ColorUIResource(Color.WHITE));
 
 # [Reagiranje na promjenu teksta u JTextField](https://stackoverflow.com/questions/3953208/value-change-listener-to-jtextfield)
 
-Moramo slušati promjene ne dokumentu, a ne stisan na područje, jer je moguće da radimo copy paste.
+Moramo slušati promjene na dokumentu, a ne stisak na područje, jer je moguće da radimo copy paste.
 
 ```java
 row.getDocument().addDocumentListener(new DocumentListener() {
@@ -333,7 +333,7 @@ row.getDocument().addDocumentListener(new DocumentListener() {
 # [Iznimka 'Attempt to mutate notification'](https://stackoverflow.com/questions/15206586/getting-attempt-to-mutate-notification-exception")
 
 Problem je što pokušavamo izmjeniti polje za tekst dok još traje prethodna izmjena i ono je zaključano (engl. *lock*). 
-Rješenje je odgoditi izršavanje. 
+Rješenje je odgoditi izvršavanje. 
 
 ```java
 private void highlight() {
