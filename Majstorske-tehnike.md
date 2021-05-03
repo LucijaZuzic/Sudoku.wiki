@@ -24,7 +24,7 @@ Možemo ukloniti mogućnost 4 iz tih ostalih ćelija stupaca i redova, pa uklanj
 
 ![swordfish](images/swordfish.png)
 
-Moguće je naći i zatvoreni lanac koji se sastoji od 4 retka i 4 stupca, koji se ponekad naziva Meduza (engl. *Jellyfish*), ali obično ćemo prije primjene te tehnike usojeti rješiti zagonetku nekom jednostavnijom tehnikom.
+Moguće je naći i zatvoreni lanac koji se sastoji od 4 retka i 4 stupca, koji se ponekad naziva Meduza (engl. *Jellyfish*), ali obično ćemo prije primjene te tehnike uspjeti rješiti zagonetku nekom jednostavnijom tehnikom.
 
 ```java
 // Tražimo zatvorene lance ćelija
