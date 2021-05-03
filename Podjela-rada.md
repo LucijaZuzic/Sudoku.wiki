@@ -14,7 +14,7 @@
 - Testiranje prije merge za pull request: @LucijaZuzic (Lucija Žužić) i @baobab1808 (Barbara Breš)
 - Merge za pull request i scrum master (daje assignments): @LucijaZuzic (Barbara Breš)
 - Dokumentacija: @everyone na GitHubWiki i Discordu
-- Sastanci: Discord, termini po mogućnosti i po potrebi odnosno prema planu koji je izložen na PERT-u, prije nego treba commitati i kada se daje pull request, ne moraju uvijek svi biti prisutni, ali rewier odnosno tester i onaj koji je napisao dodani kod moraju biti
+- Sastanci: Discord, termini po mogućnosti i po potrebi odnosno prema planu koji je izložen na PERT-u, prije nego treba commitati i kada se daje pull request, ne moraju uvijek svi biti prisutni, ali reviewer odnosno tester i onaj koji je napisao dodani kod moraju biti
 
 # Naknadni zahtjevi i zaduženja koja nisu uključena u navedeni WBS i PERT
 
