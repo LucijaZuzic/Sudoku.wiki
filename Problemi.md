@@ -1,4 +1,9 @@
 ## Rješeni problemi (sortirani padajuće po datumu otvaranja problema)
+- [x] Izbrisati pomoć koju je korisnik zatražio prije nego se prikazuje rješenje korak po korak <img src="images/bug.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
+- [x] Omogućiti prikaz rezultata koje je korisnik postigao prije nego se prikaže rješenje korak po korak <img src="images/bug.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
+- [x] Omogućiti odustajanje od prikaza rješenja korak po korak <img src="images/bug.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
+- [x] Onemogućiti pisanje bilješki kada se postavljaju automatske bilješke <img src="images/bug.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
+- [x] Onemogućiti unos neispravnih dimenzija mreže i kutije <img src="images/bug.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
 - [x] Prevesti gumbe za potvrdu opcije na hrvatski <img src="images/bug.jpg"> <img src="images/borna.png" width="20">@bsila (Borna Sila)
 - [x] Dodati izbor iz definiranih raspona težina <img src="images/enhancement.jpg"> <img src="images/borna.png" width="20">@bsila (Borna Sila)
 - [x] Dodati uvjete veće-manje <img src="images/enhancement.jpg"> <img src="images/barbara.png" width="20">

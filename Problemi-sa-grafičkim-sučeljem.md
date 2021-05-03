@@ -279,50 +279,71 @@ group.add(fiendish);
 group.add(diabolical);
 ```
 
-# Promjena pozadine JTextField gdje je onemogućen unos
+# [Promjena pozadine JTextField gdje je onemogućen unos](https://stackoverflow.com/questions/26255534/how-to-change-the-non-editable-foreground-for-jtextfield)
+
+UIManager ima popis zadanih vrijednosti koje se mogu mjenjati.
+
 ```java
 UIManager.put("TextField.inactiveBackground", new ColorUIResource(Color.WHITE));
 ```
 
-# Reagiranje na promjenu teksta u JTextField
+# [Reagiranje na promjenu teksta u JTextField](https://stackoverflow.com/questions/3953208/value-change-listener-to-jtextfield)
+
+Moramo slušati promjene ne dokumentu, a ne stisan na područje, jer je moguće da radimo copy paste.
 
 ```java
 row.getDocument().addDocumentListener(new DocumentListener() {
-                  public void changedUpdate(DocumentEvent e) {
-	      	    SwingUtilities.invokeLater(matchRowsAndCols);
-	      	  }
-	      	  public void removeUpdate(DocumentEvent e) {
-	      		SwingUtilities.invokeLater(matchRowsAndCols);
-	      	  }
-	      	  public void insertUpdate(DocumentEvent e) {
-	      		SwingUtilities.invokeLater(matchRowsAndCols);
-	      	  }
-	      	  Runnable matchRowsAndCols = new Runnable() {public void run() {
-	      		if (Integer.parseInt(row.getText()) < 4) {
-	  				InformationBox.infoBox("Najmanji broj redova u zagonetki je 4.", "Stvaranje zagonetke");
-    				row.setText("4");
-    				col.setText("4");
-    				xLimVal.setText("2");
-    				yLimVal.setText("2");
-    				return;
-    			}
-	      		col.setText(row.getText());
-	      		if (Integer.parseInt(row.getText()) % Integer.parseInt(xLimVal.getText()) != 0) {
-	      			InformationBox.infoBox("Broj redaka mreže mora biti djeljiv brojem redaka kutije.", "Stvaranje zagonetke");
-	      			int xLimitNew = 1;
-  					for (int xLimitPossible = 2; xLimitPossible <= Integer.parseInt(row.getText()); xLimitPossible++) {
-  						double differenceCurrent = Math.abs(Math.sqrt(Integer.parseInt(row.getText())) - xLimitNew);
-  						double differenceNew = Math.abs(Math.sqrt(Integer.parseInt(row.getText())) - xLimitPossible);
-  						if (Integer.parseInt(row.getText()) % xLimitPossible == 0 && differenceCurrent > differenceNew) {
-  							xLimitNew = xLimitPossible;
-  						}
-  					}
-  					xLimVal.setText(String.valueOf(xLimitNew));
-	  				return;
-	  			}
-				yLimVal.setText(String.valueOf(Integer.parseInt(row.getText()) / Integer.parseInt(xLimVal.getText())));
-	      	  }};
-	    });
-
+		public void changedUpdate(DocumentEvent e) {
+		SwingUtilities.invokeLater(matchRowsAndCols);
+		}
+		public void removeUpdate(DocumentEvent e) {
+		SwingUtilities.invokeLater(matchRowsAndCols);
+		}
+		public void insertUpdate(DocumentEvent e) {
+		SwingUtilities.invokeLater(matchRowsAndCols);
+		}
+		Runnable matchRowsAndCols = new Runnable() {public void run() {
+		if (Integer.parseInt(row.getText()) < 4) {
+			InformationBox.infoBox("Najmanji broj redova u zagonetki je 4.", "Stvaranje zagonetke");
+			row.setText("4");
+			col.setText("4");
+			xLimVal.setText("2");
+			yLimVal.setText("2");
+			return;
+		}
+		col.setText(row.getText());
+		if (Integer.parseInt(row.getText()) % Integer.parseInt(xLimVal.getText()) != 0) {
+			InformationBox.infoBox("Broj redaka mreže mora biti djeljiv brojem redaka kutije.", "Stvaranje zagonetke");
+			int xLimitNew = 1;
+			for (int xLimitPossible = 2; xLimitPossible <= Integer.parseInt(row.getText()); xLimitPossible++) {
+				double differenceCurrent = Math.abs(Math.sqrt(Integer.parseInt(row.getText())) - xLimitNew);
+				double differenceNew = Math.abs(Math.sqrt(Integer.parseInt(row.getText())) - xLimitPossible);
+				if (Integer.parseInt(row.getText()) % xLimitPossible == 0 && differenceCurrent > differenceNew) {
+					xLimitNew = xLimitPossible;
+				}
+			}
+			xLimVal.setText(String.valueOf(xLimitNew));
+			return;
+		}
+		yLimVal.setText(String.valueOf(Integer.parseInt(row.getText()) / Integer.parseInt(xLimVal.getText())));
+		}};
+});
 ```
 
+# [Iznimka 'Attempt to mutate notification'](https://stackoverflow.com/questions/15206586/getting-attempt-to-mutate-notification-exception")
+
+Problem je što pokušavamo izmjeniti polje za tekst dok još traje prethodna izmjena i ono je zaključano (engl. *lock*). 
+Rješenje je odgoditi izršavanje. 
+
+```java
+private void highlight() {
+
+    Runnable doHighlight = new Runnable() {
+        @Override
+        public void run() {
+            // your highlight code
+        }
+    };       
+    SwingUtilities.invokeLater(doHighlight);
+}
+```
