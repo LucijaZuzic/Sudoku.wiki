@@ -18,6 +18,10 @@
 
 # Naknadni zahtjevi i zaduženja koja nisu uključena u navedeni WBS i PERT
 
+- [x] Omogućiti početak stvaranja zagonetke od potpuno prazne mreže <img src="images/enhancement.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
+- [x] Omogućiti rješavanje zagonetke izravno iz sučelja za dizajn <img src="images/enhancement.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
+- [x] Omogućiti opciju da se pri spremanju i učitavanju ponovo koristi zadnja korištena datoteka <img src="images/enhancement.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
+- [x] Ispraviti preranu provjeru ispravnosti unosa u polja za unos težine i dimenzija <img src="images/bug.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
 - [x] Izbrisati pomoć koju je korisnik zatražio prije nego se prikazuje rješenje korak po korak <img src="images/bug.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
 - [x] Omogućiti prikaz rezultata koje je korisnik postigao prije nego se prikaže rješenje korak po korak <img src="images/bug.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
 - [x] Omogućiti odustajanje od prikaza rješenja korak po korak <img src="images/bug.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
