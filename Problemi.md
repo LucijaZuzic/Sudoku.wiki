@@ -1,4 +1,5 @@
 ## Rješeni problemi (sortirani padajuće po datumu otvaranja problema)
+- [x] Ispraviti grešku s prikazom rješenja nakon primjene algoritma Forcing Chains <img src="images/bug.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
 - [x] Omogućiti početak stvaranja zagonetke od potpuno prazne mreže <img src="images/enhancement.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
 - [x] Omogućiti rješavanje zagonetke izravno iz sučelja za dizajn <img src="images/enhancement.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
 - [x] Omogućiti opciju da se pri spremanju i učitavanju ponovo koristi zadnja korištena datoteka <img src="images/enhancement.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
@@ -80,6 +81,7 @@
     - [x] Dodatak algoritma Double Pairs <img src="images/enhancement.jpg"> <img src="images/lucija.jfif" width="20">@LucijaZuzic (Lucija Žužić)
     - [x] Ispraviti algoritam Hidden Set <img src="images/bug.jpg"> <img src="images/lucija.jfif" width="20">@LucijaZuzic (Lucija Žužić)
 - [x] Alat za dizajn rješive zagonetke
+    - [x] Ispraviti grešku s prikazom rješenja nakon primjene algoritma Forcing Chains <img src="images/bug.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
     - [x] Provjera rješivost metodama pokušavanja <img src="images/enhancement.jpg"> <img src="images/lucija.jfif" width="20">@LucijaZuzic (Lucija Žužić)
 - [x] Alat za dizajn zagonetki zadane težine <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
     - [x] Ispraviti preranu provjeru ispravnosti unosa u polja za unos težine i dimenzija <img src="images/bug.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
