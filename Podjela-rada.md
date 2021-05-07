@@ -18,6 +18,7 @@
 
 # Naknadni zahtjevi i zaduženja koja nisu uključena u navedeni WBS i PERT
 
+- [x] Dodati mogućnosti brisanja svih vrijednosti i bilješki kod rješavanja (odabir znamenke 0) <img src="images/enhancement.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
 - [x] Detektiranje nemogućih zadanih uvjeta veće-manje <img src="images/bug.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
 - [x] Dodati prikaz mogućih vrijednosti ćelija prilikom dizajna <img src="images/enhancement.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
 - [x] Dodati provjeru uvjeta veće-manje u provjeru ispravnosti <img src="images/enhancement.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)

@@ -1,4 +1,5 @@
 ## Rješeni problemi (sortirani padajuće po datumu otvaranja problema)
+- [x] Dodati mogućnosti brisanja svih vrijednosti i bilješki kod rješavanja (odabir znamenke 0) <img src="images/enhancement.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
 - [x] Detektiranje nemogućih zadanih uvjeta veće-manje <img src="images/bug.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
 - [x] Dodati prikaz mogućih vrijednosti ćelija prilikom dizajna <img src="images/enhancement.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
 - [x] Dodati provjeru uvjeta veće-manje u provjeru ispravnosti <img src="images/enhancement.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
@@ -46,11 +47,7 @@
 
 ## Problemi za rješavanje
 
-- [ ] Dodati prikaz mogućih vrijednosti ćelija prilikom dizajna <img src="images/enhancement.jpg">
-- [ ] Dodati provjeru dijagonale u provjeru ispravnosti <img src="images/enhancement.jpg">
-- [ ] Dodati provjeru uvjeta veće-manje u provjeru ispravnosti <img src="images/enhancement.jpg">
 - [ ] Sporo generiranje zagonetke kada se uključi dijagonala ili uvjet veće manje <img src="images/bug.jpg">
-- [ ] Detektiranje nemogućih zadanih uvjeta veće-manje <img src="images/bug.jpg">
 - [ ] Zamjena fiksno definiranih pozicija i dimenzija elemenata layout managerom <img src="images/bug.jpg">
 - [ ] Prilagoditi algoritme Hidden Set i Naked Set za dijagonale <img src="images/enhancement.jpg">
 - [ ] Dodati spremanje i usporedbu rezultata korisnika <img src="images/enhancement.jpg">
@@ -67,6 +64,7 @@
     - [x] Algoritam za provjeru pripadnosti bloku <img src="images/enhancement.jpg"> <img src="images/borna.png" width="20">@bsila (Borna Sila)
     - [x] Sučelje za definiranje granica blokova <img src="images/enhancement.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
 - [x] Alat za rješavanje zagonetki <img src="images/dorijan.png" width="20">@DJassassin4u (Dorian Janžetić)
+    - [x] Dodati mogućnosti brisanja svih vrijednosti i bilješki kod rješavanja (odabir znamenke 0) <img src="images/enhancement.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
     - [x] Omogućiti prikaz rezultata koje je korisnik postigao prije nego se prikaže rješenje korak po korak <img src="images/bug.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
     - [x] Izbrisati pomoć koju je korisnik zatražio prije nego se prikazuje rješenje korak po korak <img src="images/bug.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
     - [x] Onemogućiti pisanje bilješki kada se postavljaju automatske bilješke <img src="images/bug.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
