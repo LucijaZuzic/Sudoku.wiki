@@ -1,4 +1,8 @@
 ## Rješeni problemi (sortirani padajuće po datumu otvaranja problema)
+- [x] Detektiranje nemogućih zadanih uvjeta veće-manje <img src="images/bug.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
+- [x] Dodati prikaz mogućih vrijednosti ćelija prilikom dizajna <img src="images/enhancement.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
+- [x] Dodati provjeru uvjeta veće-manje u provjeru ispravnosti <img src="images/enhancement.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
+- [x] Dodati provjeru dijagonale u provjeru ispravnosti <img src="images/enhancement.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
 - [x] Ispraviti grešku s prikazom rješenja nakon primjene algoritma Forcing Chains <img src="images/bug.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
 - [x] Omogućiti početak stvaranja zagonetke od potpuno prazne mreže <img src="images/enhancement.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
 - [x] Omogućiti rješavanje zagonetke izravno iz sučelja za dizajn <img src="images/enhancement.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
@@ -42,10 +46,13 @@
 
 ## Problemi za rješavanje
 
+- [ ] Dodati prikaz mogućih vrijednosti ćelija prilikom dizajna <img src="images/enhancement.jpg">
+- [ ] Dodati provjeru dijagonale u provjeru ispravnosti <img src="images/enhancement.jpg">
+- [ ] Dodati provjeru uvjeta veće-manje u provjeru ispravnosti <img src="images/enhancement.jpg">
 - [ ] Sporo generiranje zagonetke kada se uključi dijagonala ili uvjet veće manje <img src="images/bug.jpg">
 - [ ] Detektiranje nemogućih zadanih uvjeta veće-manje <img src="images/bug.jpg">
 - [ ] Zamjena fiksno definiranih pozicija i dimenzija elemenata layout managerom <img src="images/bug.jpg">
-- [ ] Dodati skriveni i ogoljeni skup unutar dijagonale <img src="images/enhancement.jpg">
+- [ ] Prilagoditi algoritme Hidden Set i Naked Set za dijagonale <img src="images/enhancement.jpg">
 - [ ] Dodati spremanje i usporedbu rezultata korisnika <img src="images/enhancement.jpg">
 - [ ] Dodati način za razmjenu zagonetki <img src="images/enhancement.jpg">
 - [ ] Prilagoditi procjenu težina da se smanji varijacija od očekivane težine <img src="images/bug.jpg">
@@ -53,6 +60,7 @@
 ## Miljokazi (Milestones)
 
 - [x] Alat za dizajn različitih oblika zagonetki <img src="images/borna.png" width="20">@bsila (Borna Sila)
+    - [x] Detektiranje nemogućih zadanih uvjeta veće-manje <img src="images/bug.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
     - [x] Onemogućiti unos neispravnih dimenzija mreže i kutije <img src="images/bug.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
     - [x] Dodati uvjete veće-manje <img src="images/enhancement.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
     - [x] Dodati uvjet dijagonale <img src="images/enhancement.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
@@ -96,6 +104,9 @@
     - [x] Sučelje za spremanje zagonetke <img src="images/enhancement.jpg"> <img src="images/borna.png" width="20">@bsila (Borna Sila)
     - [x] Sučelje za učitavanje zagonetke <img src="images/enhancement.jpg"> <img src="images/borna.png" width="20">@bsila (Borna Sila)
 - [x] Alat za dizajn zagonetki <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
+    - [x] Dodati prikaz mogućih vrijednosti ćelija prilikom dizajna <img src="images/enhancement.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
+    - [x] Dodati provjeru uvjeta veće-manje u provjeru ispravnosti <img src="images/enhancement.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
+    - [x] Dodati provjeru dijagonale u provjeru ispravnosti <img src="images/enhancement.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
     - [x] Omogućiti početak stvaranja zagonetke od potpuno prazne mreže <img src="images/enhancement.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
     - [x] Omogućiti rješavanje zagonetke izravno iz sučelja za dizajn <img src="images/enhancement.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
     - [x] Sučelje za zadavanje zagonetke <img src="images/enhancement.jpg"> <img src="images/lucija.jfif" width="20">@LucijaZuzic (Lucija Žužić)

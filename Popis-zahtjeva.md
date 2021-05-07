@@ -37,7 +37,7 @@ Sučelje za zadavanje zagonetke sadrži opcije za odabir znamenke koju upisujemo
 
 Odabir znamenke vrši se klikom na odgovarajuće gumbe na ekranu ili pritiskom na tipke sa znamenkama na tipkovnici.
 
-Polja gdje je upisana 0 prilikom dizajniranja (prazno) označavaju se crvenom bojom teksta. Polja gdje je korisnik upisao broj koji ne krši pravila označuju se zelenom bojom teksta. Polja gdje je korisnik upisao broj koji krši pravila označuju se narančastom bojom teksta. 
+Polja gdje je upisana 0 prilikom dizajniranja (prazno) ispunjavaju se mogućim svim vrijednostima koja su označena žutom bojom. Polja gdje je korisnik upisao broj koji ne krši pravila označuju se bijelom bojom teksta. Polja gdje je korisnik upisao broj koji krši pravila označuju se narančastom bojom teksta. 
 
 Polje u koje smo zadnje upisali vrijednost, te polja u istom retku i stupcu, bit će označena nijansom sive boje u pozadini, a polja koja imaju istu vrijednost kao zadnja upisana vrijednost imat će **podebljani** i *ukošeni* tekst.
 
@@ -116,7 +116,7 @@ Moduli rada mijenjaju se pomoću gumba koji uključuje ili isključuje bilješke
 
 Kada se korisnik odluči na završetak igre, može zatražiti da mu se korak po korak postepeno objasni točno rješenje uz metode rješavanja te potvrdu za nastavak na idući korak, ali u tom slučaju rješenje korisnika se ne boduje. Kada se ova mogućnost odabere, više se ne može vršiti daljnje ispunjavanje zagonetke.
 
-Korisnik može odabrati i bodovanje svog rješenja, gdje mu se otkrije njegov rezultat, njegove greške i točno rješenje uz metode rješavanja, ali rješenje je vidljivo odjednom, a ne korak po korak. Polja koja su zadana imaju svjetlo plavi (cyan) tekst, polja koja su točno riješena imaju zeleni tekst, a polja koja su neispravno riješena imaju crvenitekst. Polja koja su ostala prazna (ako imaju sadržaj sadrže samo pretpostavke) imaju magenta (ljubičasti) tekst. Kao i kod rješavanja korak po korak, više se ne može vršiti daljnje ispunjavanje zagonetke.
+Korisnik može odabrati i bodovanje svog rješenja, gdje mu se otkrije njegov rezultat, njegove greške i točno rješenje uz metode rješavanja, ali rješenje je vidljivo odjednom, a ne korak po korak. Polja koja su zadana imaju svjetlo plavi (cyan) tekst, polja koja su točno riješena imaju zeleni tekst, a polja koja su neispravno riješena imaju crveni tekst. Polja koja su ostala prazna (ako imaju sadržaj sadrže samo pretpostavke) imaju magenta (ljubičasti) tekst. Kao i kod rješavanja korak po korak, više se ne može vršiti daljnje ispunjavanje zagonetke.
 
 ![box3](images/box3.jpg)
 
