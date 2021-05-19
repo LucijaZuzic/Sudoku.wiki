@@ -17,7 +17,17 @@
 - Sastanci: Discord, termini po mogućnosti i po potrebi odnosno prema planu koji je izložen na PERT-u, prije nego treba commitati i kada se daje pull request, ne moraju uvijek svi biti prisutni, ali reviewer odnosno tester i onaj koji je napisao dodani kod moraju biti
 
 # Naknadni zahtjevi i zaduženja koja nisu uključena u navedeni WBS i PERT
-
+- [x] Dodati mogućnost zamjene brojeva, redaka i stupaca kod dizajna <img src="images/enhancement.jpg"> <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
+- [x] Spriječiti da velike zagonetke izlaze iz ekrana <img src="images/enhancement.jpg"> <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
+- [x] Dodati zumiranje odabrane ćelije <img src="images/enhancement.jpg"> <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
+- [x] Zamjeniti brojke sa slovima kod zagonetki većih od 10 <img src="images/bug.jpg"> <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
+- [x] Popraviti određivanje veličine stabla i maksimalne mogućnosti kod uvjeta veće-manje <img src="images/bug.jpg"> <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
+- [x] Popraviti beskonačnu petlju uvjeta veće-manje <img src="images/bug.jpg"> <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
+- [x] Povećati rezoluciju pozadinske slike <img src="images/enhancement.jpg"> <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
+- [x] Zamjeniti znamenke veće od 10 slovima kod učitavanja i spremanja <img src="images/bug.jpg"> <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
+- [x] Smanjiti veličinu ćelija kod većih zagonetki <img src="images/bug.jpg"> <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
+- [x] Ispraviti beskonačnu petlju kod dodavanja uvjeta-veće manje <img src="images/bug.jpg"> <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
+- [x] Dodati prve testne slučajeve <img src="images/enhancement.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
 - [x] Dodati mogućnosti brisanja svih vrijednosti i bilješki kod rješavanja (odabir znamenke 0) <img src="images/enhancement.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
 - [x] Detektiranje nemogućih zadanih uvjeta veće-manje <img src="images/bug.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
 - [x] Dodati prikaz mogućih vrijednosti ćelija prilikom dizajna <img src="images/enhancement.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
