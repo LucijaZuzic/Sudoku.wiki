@@ -65,11 +65,11 @@
 
 ## Problemi za rješavanje
 
-- [ ] Sporo generiranje zagonetke kada se drastično poveća zagonetka i nema dovoljno dodatnih uvjeta <img src="images/bug.jpg">
-- [ ] Zamjena fiksno definiranih pozicija i dimenzija elemenata layout managerom <img src="images/bug.jpg">
-- [ ] Dodati spremanje i usporedbu rezultata korisnika <img src="images/enhancement.jpg">
-- [ ] Dodati način za razmjenu zagonetki <img src="images/enhancement.jpg">
-- [ ] Prilagoditi procjenu težina da se smanji varijacija od očekivane težine <img src="images/bug.jpg">
+- [ ] Dodati način za razmjenu zagonetki <img src="images/enhancement.jpg"> <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
+- [ ] Prilagoditi procjenu težina da se smanji varijacija od očekivane težine <img src="images/bug.jpg"> <img src="images/dorijan.png" width="20">@DJassassin4u (Dorian Janžetić)
+- [ ] Dodati spremanje i usporedbu rezultata korisnika <img src="images/enhancement.jpg"> <img src="images/borna.png" width="20">@bsila (Borna Sila)
+- [ ] Zamjena fiksno definiranih pozicija i dimenzija elemenata layout managerom <img src="images/bug.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
+- [ ] Sporo generiranje zagonetke kada se drastično poveća zagonetka i nema dovoljno dodatnih uvjeta <img src="images/bug.jpg"> <img src="images/lucija.jfif" width="20">@LucijaZuzic (Lucija Žužić)
 
 ## Miljokazi (Milestones)
 
