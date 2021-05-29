@@ -1,14 +1,20 @@
 ## Rješeni problemi (sortirani padajuće po datumu otvaranja problema)
+- [x] Prekinuti pogađanje kada je previše mogućnost da vrijeme izvođenja ostane prihvatljivo <img src="images/bug.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
+- [x] Dodati pomoć za točno određeno polje i pomoć samo za idući mogući korak <img src="images/enhancement.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
+- [x] Podjeliti testiranje u dvije klase <img src="images/enhancement.jpg"> <img src="images/borna.png" width="20">@bsila (Borna Sila)
+- [x] Dodati Killer Sudoku <img src="images/enhancement.jpg"> <img src="images/borna.png" width="20">@bsila (Borna Sila)
+- [x] Dodati zrcaljenje i transponiranje dizajna <img src="images/enhancement.jpg"> <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
+- [x] Dodati podršku za Toroidalni sudoku enhancement <img src="images/enhancement.jpg"> <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
 - [x] Dodati mogućnost zamjene brojeva, redaka i stupaca kod dizajna <img src="images/enhancement.jpg"> <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
-- [x] Spriječiti da velike zagonetke izlaze iz ekrana <img src="images/enhancement.jpg"> <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
+- [x] Spriječiti da velike zagonetke izlaze iz ekrana <img src="images/bug.jpg"> <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
 - [x] Dodati zumiranje odabrane ćelije <img src="images/enhancement.jpg"> <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
-- [x] Zamjeniti brojke sa slovima kod zagonetki većih od 10 <img src="images/bug.jpg"> <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
+- [x] Zamjeniti brojke sa slovima kod zagonetki većih od 10 <img src="images/enhancement.jpg"> <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
 - [x] Popraviti određivanje veličine stabla i maksimalne mogućnosti kod uvjeta veće-manje <img src="images/bug.jpg"> <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
-- [x] Popraviti beskonačnu petlju uvjeta veće-manje <img src="images/bug.jpg"> <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
+- [x] Popraviti beskonačnu petlju uvjeta veće-manje <img src="images/bug.jpg"> <img src="images/duplicate.jpg"> <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
 - [x] Povećati rezoluciju pozadinske slike <img src="images/enhancement.jpg"> <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
 - [x] Zamjeniti znamenke veće od 10 slovima kod učitavanja i spremanja <img src="images/bug.jpg"> <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
 - [x] Smanjiti veličinu ćelija kod većih zagonetki <img src="images/bug.jpg"> <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
-- [x] Ispraviti beskonačnu petlju kod dodavanja uvjeta-veće manje <img src="images/bug.jpg"> <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
+- [x] Ispraviti beskonačnu petlju kod dodavanja uvjeta-veće manje <img src="images/bug.jpg"> <img src="images/duplicate.jpg"> <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
 - [x] Dodati prve testne slučajeve <img src="images/enhancement.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
 - [x] Dodati mogućnosti brisanja svih vrijednosti i bilješki kod rješavanja (odabir znamenke 0) <img src="images/enhancement.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
 - [x] Detektiranje nemogućih zadanih uvjeta veće-manje <img src="images/bug.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
@@ -16,6 +22,7 @@
 - [x] Dodati provjeru uvjeta veće-manje u provjeru ispravnosti <img src="images/enhancement.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
 - [x] Dodati provjeru dijagonale u provjeru ispravnosti <img src="images/enhancement.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
 - [x] Ispraviti grešku s prikazom rješenja nakon primjene algoritma Forcing Chains <img src="images/bug.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
+- [x] Prilagoditi algoritme Hidden Set i Naked Set za dijagonale <img src="images/enhancement.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
 - [x] Omogućiti početak stvaranja zagonetke od potpuno prazne mreže <img src="images/enhancement.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
 - [x] Omogućiti rješavanje zagonetke izravno iz sučelja za dizajn <img src="images/enhancement.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
 - [x] Omogućiti opciju da se pri spremanju i učitavanju ponovo koristi zadnja korištena datoteka <img src="images/enhancement.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
@@ -58,9 +65,8 @@
 
 ## Problemi za rješavanje
 
-- [ ] Sporo generiranje zagonetke kada se uključi dijagonala ili uvjet veće manje <img src="images/bug.jpg">
+- [ ] Sporo generiranje zagonetke kada se drastično poveća zagonetka i nema dovoljno dodatnih uvjeta <img src="images/bug.jpg">
 - [ ] Zamjena fiksno definiranih pozicija i dimenzija elemenata layout managerom <img src="images/bug.jpg">
-- [ ] Prilagoditi algoritme Hidden Set i Naked Set za dijagonale <img src="images/enhancement.jpg">
 - [ ] Dodati spremanje i usporedbu rezultata korisnika <img src="images/enhancement.jpg">
 - [ ] Dodati način za razmjenu zagonetki <img src="images/enhancement.jpg">
 - [ ] Prilagoditi procjenu težina da se smanji varijacija od očekivane težine <img src="images/bug.jpg">
@@ -68,23 +74,27 @@
 ## Miljokazi (Milestones)
 
 - [x] Alat za dizajn različitih oblika zagonetki <img src="images/borna.png" width="20">@bsila (Borna Sila)
-    - [x] Detektiranje nemogućih zadanih uvjeta veće-manje <img src="images/bug.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
+    - [x] Dodati Killer Sudoku <img src="images/enhancement.jpg"> <img src="images/borna.png" width="20">@bsila (Borna Sila)
+    - [x] Dodati podršku za Toroidalni sudoku enhancement <img src="images/enhancement.jpg"> <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
+    - [x] Popraviti određivanje veličine stabla i maksimalne mogućnosti kod uvjeta veće-manje <img src="images/bug.jpg"> <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
+    - [x] Popraviti beskonačnu petlju uvjeta veće-manje <img src="images/bug.jpg"> <img src="images/duplicate.jpg"> <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
+    - [x] Povećati rezoluciju pozadinske slike <img src="images/enhancement.jpg"> <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
+    - [x] Ispraviti beskonačnu petlju kod dodavanja uvjeta-veće manje <img src="images/bug.jpg"> <img src="images/duplicate.jpg"> <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
+    - [x] Detektiranje nemogućih zadanih uvjeta veće-manje <img src="images/bug.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)  
+    - [x] Dodati provjeru uvjeta veće-manje u provjeru ispravnosti <img src="images/enhancement.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
+    - [x] Dodati provjeru dijagonale u provjeru ispravnosti <img src="images/enhancement.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
     - [x] Onemogućiti unos neispravnih dimenzija mreže i kutije <img src="images/bug.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
     - [x] Dodati uvjete veće-manje <img src="images/enhancement.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
     - [x] Dodati uvjet dijagonale <img src="images/enhancement.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
     - [x] Algoritam za provjeru pripadnosti bloku <img src="images/enhancement.jpg"> <img src="images/borna.png" width="20">@bsila (Borna Sila)
     - [x] Sučelje za definiranje granica blokova <img src="images/enhancement.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
 - [x] Alat za rješavanje zagonetki <img src="images/dorijan.png" width="20">@DJassassin4u (Dorian Janžetić)
+    - [x] Dodati pomoć za točno određeno polje i pomoć samo za idući mogući korak <img src="images/enhancement.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
     - [x] Dodati mogućnosti brisanja svih vrijednosti i bilješki kod rješavanja (odabir znamenke 0) <img src="images/enhancement.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
     - [x] Omogućiti prikaz rezultata koje je korisnik postigao prije nego se prikaže rješenje korak po korak <img src="images/bug.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
     - [x] Izbrisati pomoć koju je korisnik zatražio prije nego se prikazuje rješenje korak po korak <img src="images/bug.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
     - [x] Onemogućiti pisanje bilješki kada se postavljaju automatske bilješke <img src="images/bug.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
     - [x] Omogućiti odustajanje od prikaza rješenja korak po korak <img src="images/bug.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
-    - [x] Prevesti gumbe za potvrdu opcije na hrvatski <img src="images/bug.jpg"> <img src="images/borna.png" width="20">@bsila (Borna Sila)
-    - [x] UML Class dijagram <img src="images/enhancement.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
-    - [x] Povećati font korisničkog sučelja i prilagoditi veličine elemenata <img src="images/bug.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
-    - [x] Dodati osjenčavanje znamenki koje su iskorištene maksimalan broj puta <img src="images/enhancement.jpg"> <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
-    - [x] Skaliranje aplikacije za različite veličine ekrana <img src="images/bug.jpg"> <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
     - [x] Algoritam za provjeru ispravnosti riješene zagonetke <img src="images/enhancement.jpg"> <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
     - [x] Omogućavanje uključivanja/isključivanja automatskog pisanja bilješki pri rješavanju <img src="images/enhancement.jpg"> <img src="images/borna.png" width="20">@bsila (Borna Sila)
     - [x] Isključivanje/uključivanje prikaza rezultata provjere ispravnosti prilikom rješavanja <img src="images/enhancement.jpg"> <img src="images/dorijan.png" width="20">@DJassassin4u (Dorian Janžetić)
@@ -92,12 +102,14 @@
     - [x] Algoritam za bodovanje rješenja <img src="images/enhancement.jpg"> <img src="images/dorijan.png" width="20">@DJassassin4u (Dorian Janžetić)
     - [x] Sučelje za rješavanje zagonetke <img src="images/enhancement.jpg"> <img src="images/dorijan.png" width="20">@DJassassin4u (Dorian Janžetić)
 - [x] Algoritam za pronalazak jedinstvenog rješenja <img src="images/lucija.jfif" width="20">@LucijaZuzic (Lucija Žužić)
+    - [x] Prilagoditi algoritme Hidden Set i Naked Set za dijagonale <img src="images/enhancement.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
     - [x] Dodati algoritam Forcing Chains <img src="images/enhancement.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
     - [x] Dodati algoritme X-Wing i Swordfish <img src="images/enhancement.jpg"> <img src="images/lucija.jfif" width="20">@LucijaZuzic (Lucija Žužić)
     - [x] Algoritmi za primjenu različitih tehnika rješavanja <img src="images/enhancement.jpg"> <img src="images/lucija.jfif" width="20">@LucijaZuzic (Lucija Žužić)
     - [x] Dodatak algoritma Double Pairs <img src="images/enhancement.jpg"> <img src="images/lucija.jfif" width="20">@LucijaZuzic (Lucija Žužić)
     - [x] Ispraviti algoritam Hidden Set <img src="images/bug.jpg"> <img src="images/lucija.jfif" width="20">@LucijaZuzic (Lucija Žužić)
 - [x] Alat za dizajn rješive zagonetke
+    - [x] Prekinuti pogađanje kada je previše mogućnost da vrijeme izvođenja ostane prihvatljivo <img src="images/bug.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
     - [x] Ispraviti grešku s prikazom rješenja nakon primjene algoritma Forcing Chains <img src="images/bug.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
     - [x] Provjera rješivost metodama pokušavanja <img src="images/enhancement.jpg"> <img src="images/lucija.jfif" width="20">@LucijaZuzic (Lucija Žužić)
 - [x] Alat za dizajn zagonetki zadane težine <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
@@ -109,13 +121,31 @@
     - [x] Algoritmi za generiranje nasumične mreže <img src="images/enhancement.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
     - [x] Algoritam za provjeru ispravnosti zadane zagonetke <img src="images/enhancement.jpg"> <img src="images/dorijan.png" width="20">@DJassassin4u (Dorian Janžetić)
 - [x] Alat za učitavanje i spremanje zagonetki <img src="images/borna.png" width="20">@bsila (Borna Sila)
+    - [x] Zamjeniti znamenke veće od 10 slovima kod učitavanja i spremanja <img src="images/bug.jpg"> <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
     - [x] Omogućiti opciju da se pri spremanju i učitavanju ponovo koristi zadnja korištena datoteka <img src="images/enhancement.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
     - [x] Sučelje za spremanje zagonetke <img src="images/enhancement.jpg"> <img src="images/borna.png" width="20">@bsila (Borna Sila)
     - [x] Sučelje za učitavanje zagonetke <img src="images/enhancement.jpg"> <img src="images/borna.png" width="20">@bsila (Borna Sila)
 - [x] Alat za dizajn zagonetki <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
+    - [x] Dodati zrcaljenje i transponiranje dizajna <img src="images/enhancement.jpg"> <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
+    - [x] Dodati mogućnost zamjene brojeva, redaka i stupaca kod dizajna <img src="images/enhancement.jpg"> <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
+    - [x] Dodati zumiranje odabrane ćelije <img src="images/enhancement.jpg"> <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
+    - [x] Zamjeniti brojke sa slovima kod zagonetki većih od 10 <img src="images/enhancement.jpg"> <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
+    - [x] Spriječiti da velike zagonetke izlaze iz ekrana <img src="images/bug.jpg"> <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
+    - [x] Smanjiti veličinu ćelija kod većih zagonetki <img src="images/bug.jpg"> <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
     - [x] Dodati prikaz mogućih vrijednosti ćelija prilikom dizajna <img src="images/enhancement.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
-    - [x] Dodati provjeru uvjeta veće-manje u provjeru ispravnosti <img src="images/enhancement.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
-    - [x] Dodati provjeru dijagonale u provjeru ispravnosti <img src="images/enhancement.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
     - [x] Omogućiti početak stvaranja zagonetke od potpuno prazne mreže <img src="images/enhancement.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
     - [x] Omogućiti rješavanje zagonetke izravno iz sučelja za dizajn <img src="images/enhancement.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
+    - [x] Prevesti gumbe za potvrdu opcije na hrvatski <img src="images/bug.jpg"> <img src="images/borna.png" width="20">@bsila (Borna Sila)
+    - [x] UML Class dijagram <img src="images/enhancement.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
+    - [x] Povećati font korisničkog sučelja i prilagoditi veličine elemenata <img src="images/bug.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
+    - [x] Dodati osjenčavanje znamenki koje su iskorištene maksimalan broj puta <img src="images/enhancement.jpg"> <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
+    - [x] Skaliranje aplikacije za različite veličine ekrana <img src="images/bug.jpg"> <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
     - [x] Sučelje za zadavanje zagonetke <img src="images/enhancement.jpg"> <img src="images/lucija.jfif" width="20">@LucijaZuzic (Lucija Žužić)
+Testiranje
+
+
+Podjeliti testiranje u dvije klase enhancement
+#109 by LucijaZuzic was closed 7 days ago
+@bsila
+
+Dodati prve testne slučajeve enhancement

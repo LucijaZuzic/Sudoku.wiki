@@ -41,6 +41,17 @@ Polja gdje je upisana 0 prilikom dizajniranja (prazno) ispunjavaju se mogućim s
 
 Polje u koje smo zadnje upisali vrijednost, te polja u istom retku i stupcu, bit će označena nijansom sive boje u pozadini, a polja koja imaju istu vrijednost kao zadnja upisana vrijednost imat će **podebljani** i *ukošeni* tekst.
 
+Gumb "Povećaj" ima dvije zadane postavke, UKLJUČENO i ISKLJUČENO. Dok je povećanje uključeno, pritiskom na neku ćeliju u mreži ispod gumba "Povećaj" pojavi se uvećani prikaz bilješki navedene ćelije, što npr. olakšava rješavanje velikih zagonetki, gdje ponekad ne možemo dobro vidjeti sve bilješke neke ćelije. Dok je povećanje uključeno, ne može se upisivati vrijednosti u ćelije.
+
+6 ilustriranih gumba koristimo za transformacije većeg dijela mreže ili redaka / stupaca. Oni su redom, s lijeva na desno, od gore prema dolje:
+
+- Zamjena redaka zapisanih u polja "Broj 1" i "Broj 2"
+- Zamjena stupaca zapisanih u polja "Broj 1" i "Broj 2"
+- Zamjena vrijednosti; sve ćelije koje imaju vrijednost jednaku broju zapisanom u polje "Broj 1" poprimaju vrijednost broja zapisanog u polje "Broj 2" i obrnuto.
+- Zakretanje mreže za 90°
+- Zrcaljenje mreže vodoravno
+- Zrcaljenje mreže okomito
+
 Možemo provjeriti je li naša dizajnirana zagonetka rješiva i pročitati upute za rješavanje sve odjednom ili pratiti ih korak po korak uz stisak na gumb za nastavak.
 
 Možemo spremiti zagonetku na kojoj radimo da ju drugi rješavaju ili da mi ili netko drugi nastavimo rad kasnije, a možemo i učitati spremljene zagonetke. 
@@ -82,11 +93,16 @@ Alat za dizajn zagonetki zadane težine dodaje alatu za dizajn rješivih zagonet
 
 ## Sučelje za definiranje granica blokova 
 
-Korisnik, nakon odabira dimenzija mreže, dobiva sučelje koje sadrži navedenu mrežu podijeljenu na pravilne kutije, ali bez upisanih vrijednosti. Na raspolaganju ima odabir između više boja pa naizmjeničnim bojanjem pozadine ćelija odredi kutije u mreži. Trenutačno su na raspolaganju korisniku četiri boje pozadine, svaka sa pripadajućim gumbom. Boje su crna, siva, tamno siva i svjetlo siva. Ukoliko korisnik odredi premaleni ili preveliki broj kutija ili u nekoj kutiji ima premalo ili previše znamenki, bit će mu onemogućen nastavak dizajniranja zagonetke dok ne ispravi grešku. Novi prozor će se pojaviti i upozoriti ga na to. 
+Korisnik, nakon odabira dimenzija mreže, dobiva sučelje koje sadrži navedenu mrežu podijeljenu na pravilne kutije, ali bez upisanih vrijednosti. Na raspolaganju ima odabir između više boja pa naizmjeničnim bojanjem pozadine ćelija odredi kutije u mreži. Trenutačno je korisniku na raspolaganju sedam boja pozadine, odnosno nijansi crne i sive, svaka sa pripadajućim gumbom. Ukoliko korisnik odredi premaleni ili preveliki broj kutija ili u nekoj kutiji ima premalo ili previše znamenki, bit će mu onemogućen nastavak dizajniranja zagonetke dok ne ispravi grešku. Novi prozor će se pojaviti i upozoriti ga na to. 
 
 Možemo i uključiti i isključiti uvjet jedinstvene dijagonale, koja će biti označena magenta bojom obruba.
 
+Gumbi "Dodaj odnos >" i "Ukloni odnos >" koriste se za dodavanje odnosa veće-manje između 2 susjedne ćelije. Zahvaljujući algoritmima provjere, korisnik će biti obaviješten ukoliko za neke ćelije postavi odnos koji narušava ispravnost zagonetke.
 Možmo dodavati i uklanjati uvjet veće-manje između bilo koje dvije susjedne ćelije, ali pri tome moramo paziti da je zagonetka koju smo stvorili još uvijek rješiva i da uvjeti nisu kontradiktorni. Uvjet je zabilježen strelicom na obrubu ćelije. Prvo se odabire veća, a onda manja ćelija. Odabir ili uklanjanje uvjeta veće-manje se prekida odabirom nekog drugog načina rada ili ponovnim pritiskom na gumb kojim smo se prebacili u taj način rada.
+
+Gumb "Klasične kutije" služi za zamjenu iz običnog sudokua u Toroidalni sudoku i obratno. Pravila rješavanja Toroidalnog sudokua jednaka su klasičnome, no kod Toroidalnog sudokua kutije se mogu nastavljati sa jednog rubnog dijela na drugi te ovaj gumb služi za modifikaciju parametara kako bi ostali algoritmi (npr. algoritam za provjeru pripadnosti bloku) ispravno funkcionirali i u ovakvim slučajevima.
+
+Gumbi "Dodaj kutiju sume" i "Ukloni kutiju sume" namijenjeni su za dodavanje ili uklanjanje kutija čija suma mora odgovarati broju zadanom u polju "Suma kutije: ". Ovo je još jedna restrikcija unutar sudoku zagonetke, gdje rješavatelj mora imati na umu da zbroj svih ćelija koje spadaju pod jednu kutiju sume mora odgovarati vrijednosti koja je u kutiji zadana. Sudoku zagonetka koja sadrži ovakve kutije sume još se naziva i Killer sudoku. Kutije sa sumom označene su dodatnim bijelim obrubom i brojem koji označava sumu kutije koji se pojavljuje samo u prvoj ćeliji kutije, odnosno u ćeliji kutije koja ima najmanji broj reda te najmanji broj stupca ako je više ćelija iste kutije sa sumom u istom redu.
 
 ![box1](images/box1.jpg)
 
@@ -108,11 +124,19 @@ Ukoliko korisnik pokušava dodati znamenku kao pretpostavku, a ona već postoji 
 
 Korisnik tijekom rješavanja u svakom trenutku vidi težinu zagonetke koju rješava, vrijeme koje je proteklo od početka rješavanja, broj grešaka koje je učinio i broj polja za koja je zatražio pomoć. Greške su označene narančastom bojom teksta.
 
-Korisnik može i zatražiti pomoć u obliku otkrivanja jednog nasumičnog dodatnog polja ili dodatnog polja koje korisnik označi. Polje za koje tražimo pomoć mora biti jedno od polja u koje korisnik još nije upisao svoje konačno rješenje i koje nije zadano u početnoj zagonetki. Ovo je moguće samo prilikom rješavanja zagoentke, a ne prilikom zadavanja. Polja za koja je iskorišena pomoć imat će plavu pozadinu, a svjetlo plavi (cyan) tekst. Polja koja su zadana u početnoj zagonetki također imaju svjetlo plavi (cyan) tekst. 
+Korisnik može i zatražiti pomoć u obliku otkrivanja jednog nasumičnog dodatnog polja ili dodatnog polja koje korisnik označi. Polje za koje tražimo pomoć mora biti jedno od polja u koje korisnik još nije upisao svoje konačno rješenje i koje nije zadano u početnoj zagonetki. Ovo je moguće samo prilikom rješavanja zagonetke, a ne prilikom zadavanja. 
+
+Korisnik može pomoću gumba "Idući korak" zatražiti da mu se otkrije idući korak, odnosno pomoć u obliku otkrivanja uputa za rješavanje sve dok se ne zapiše konačna vrijednost u prvo polje gdje je to moguće. To polje za koje se prvo uspije otkriti konačna vrijednost onda se zapisuje na isti način kao da smo za njega zatražili pomoć u obliku otkrivanja vrijednosti, a ostala polja čije pretpostavke su se mijenjale u postupku rješavanja se vraćaju u stanje koje odgovara stanju mreže prije zatražene pomoći, uz uklanjanje mogućnosti koje je eliminiralo polje koje smo otkrili. 
+
+Pomoću gumba "Rješenje polja" može se odabrati polje za koje želimo saznati postupak i korake korake, odnosno dobiti pomoć u obliku otkrivanja uputa za rješavanje sve dok se ne zapiše konačna vrijednost u odabrano polje. Odabrano polje se nakon postupka rješavanja zapisuje na isti način kao da smo za njega zatražili pomoć u obliku otkrivanja vrijednosti, a ostala polja čije pretpostavke ili konačne vrijednosti su se mijenjale u postupku rješavanja se vraćaju u stanje koje odgovara stanju mreže prije zatražene pomoći, uz uklanjanje mogućnosti koje je eliminiralo polje koje smo otkrili. 
+
+Polja za koja je iskorišena pomoć imat će plavu pozadinu, a svjetlo plavi (cyan) tekst. Polja koja su zadana u početnoj zagonetki također imaju svjetlo plavi (cyan) tekst. 
 
 Korisnik tijekom rješavanja u svakom trenutku može uključiti ili isključiti automatsko ažuriranje pretpostavki u poljima bez konačnog rješenja prema poljima koja imaju zadanu vrijednost, koja su otkrivena traženjem pomoći te u koja je unesena konačna vrijednost.
 
-Moduli rada mijenjaju se pomoću gumba koji uključuje ili isključuje bilješke te gumba koji uključuje označavanje polja za koje tražimo pomoć. Svaki od modula ostaje aktivan dok ne uključimo drugi modul. 
+Moduli rada mijenjaju se pomoću gumba koji uključuje ili isključuje bilješke, gumba za povećanje, gumba koji uključuje označavanje polja za koje tražimo pomoć te gumba za označavanje polja za koje tražimo otkrivanje uputa za rješavanje. Svaki od modula ostaje aktivan dok ne uključimo drugi modul. 
+
+Gumb "Povećaj" ima dvije zadane postavke, UKLJUČENO i ISKLJUČENO. Dok je povećanje uključeno, pritiskom na neku ćeliju u mreži ispod gumba "Povećaj" pojavi se uvećani prikaz bilješki navedene ćelije, što npr. olakšava rješavanje velikih zagonetki, gdje ponekad ne možemo dobro vidjeti sve bilješke neke ćelije. Dok je povećanje uključeno, ne može se tražiti pomoć niti upisivati vrijednosti ili bilješke u ćelije.
 
 Kada se korisnik odluči na završetak igre, može zatražiti da mu se korak po korak postepeno objasni točno rješenje uz metode rješavanja te potvrdu za nastavak na idući korak, ali u tom slučaju rješenje korisnika se ne boduje. Kada se ova mogućnost odabere, više se ne može vršiti daljnje ispunjavanje zagonetke.
 
