@@ -107,7 +107,7 @@ D - Trajanje u radnim danima, PAD - Početno apsolutno vrijeme (dan), ZAD - Zavr
 
 ![PERT](images/PERT.png)
 
-Napomena: crveni posovi traju 15 radnih sati, narančasti 12, žuti 9, a zeleni 6 
+Napomena: crveni poslovi traju 15 radnih sati, narančasti 12, žuti 9, a zeleni 6 
 # PERT nakon podjele rada po osobama
 
 | I | Opis zadatka | T | Preduvjet | K | PAV | ZAV | D | EX | PAD | ZAD |
