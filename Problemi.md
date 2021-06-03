@@ -1,4 +1,5 @@
 ## Rješeni problemi (sortirani padajuće po datumu otvaranja problema)
+- [x] Popraviti označavanje zadnje korištene znamenke kod pretpostavki <img src="images/bug.jpg"> <img src="images/lucija.jfif" width="20">@LucijaZuzic (Lucija Žužić)
 - [x] Sprječiti brisanje korisničkog unosa prilikom otkrivanja koraka za rješavanje<img src="images/bug.jpg"> <img src="images/lucija.jfif" width="20">@LucijaZuzic (Lucija Žužić)
 - [x] Dodati gumb za spremanje prilikom rješavanja zagonetke <img src="images/enhancement.jpg"> <img src="images/lucija.jfif" width="20">@LucijaZuzic (Lucija Žužić)
 - [x] Prekinuti pogađanje kada je previše mogućnost da vrijeme izvođenja ostane prihvatljivo <img src="images/bug.jpg"> <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
@@ -130,6 +131,7 @@
     - [x] Sučelje za spremanje zagonetke <img src="images/enhancement.jpg"> <img src="images/borna.png" width="20">@bsila (Borna Sila)
     - [x] Sučelje za učitavanje zagonetke <img src="images/enhancement.jpg"> <img src="images/borna.png" width="20">@bsila (Borna Sila)
 - [x] Alat za dizajn zagonetki <img src="images/barbara.png" width="20">@baobab1808 (Barbara Breš)
+    - [x] Popraviti označavanje zadnje korištene znamenke kod pretpostavki <img src="images/bug.jpg"> <img src="images/lucija.jfif" width="20">@LucijaZuzic (Lucija Žužić)
     - [x] Dodati zrcaljenje i transponiranje dizajna <img src="images/enhancement.jpg"> <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
     - [x] Dodati mogućnost zamjene brojeva, redaka i stupaca kod dizajna <img src="images/enhancement.jpg"> <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
     - [x] Dodati zumiranje odabrane ćelije <img src="images/enhancement.jpg"> <img src="images/mihael.png" width="20">@MPetranovic (Mihael Petranović)
